@@ -1,5 +1,52 @@
 [
   {
+    "youtubeId": "gGLdCD0CBYI",
+    "title": "歌枠 ｜ 懐かし少女漫画作品を歌うカラオケ🐼💭",
+    "channel": "緑仙 / Ryushen",
+    "date": "2026-12-05",
+    "thumbnail": "https://i.ytimg.com/vi/gGLdCD0CBYI/mqdefault.jpg",
+    "category": [
+      "歌配信"
+    ],
+    "keywords": [
+      "歌配信"
+    ],
+    "tags": [],
+    "songs": [
+      {
+        "title": "歌枠 ｜ 懐かし少女漫画作品を歌うカラオケ🐼💭",
+        "artist": "",
+        "start": 0
+      }
+    ]
+  },
+  {
+    "youtubeId": "1NFbSweU3Zw",
+    "title": "「話がある」って一体どうしたのかな？",
+    "channel": "七次元生徒会",
+    "date": "2026-12-05",
+    "thumbnail": "https://i.ytimg.com/vi/1NFbSweU3Zw/mqdefault.jpg",
+    "category": [
+      "未分類"
+    ],
+    "keywords": [
+      "レオス・ヴィンセント",
+      "七次元生徒会",
+      "三枝明那",
+      "叶",
+      "周央サンゴ",
+      "樋口楓"
+    ],
+    "tags": [],
+    "songs": [
+      {
+        "title": "世界でいちばん熱い夏",
+        "artist": "PRINCESS PRINCESS",
+        "start": 0
+      }
+    ]
+  },
+  {
     "youtubeId": "Y_pY-MTKtsc",
     "title": "電話にでてよ！ #あとふろ",
     "channel": "緑仙 / Ryushen",
@@ -708,12 +755,11 @@
     "date": "2026-11-16",
     "thumbnail": "https://i.ytimg.com/vi/GdBIemmIo1k/mqdefault.jpg",
     "category": [
-      "歌動画"
+      "企画"
     ],
     "keywords": [
-      "オリジナル曲",
+      "企画",
       "弦月藤士郎",
-      "歌動画",
       "渚トラウト"
     ],
     "tags": [],
@@ -1116,7 +1162,7 @@
     "songs": [
       {
         "title": "おいで、七次元生徒会",
-        "artist": "七次元生徒会!",
+        "artist": "",
         "start": 0
       }
     ]
@@ -1717,7 +1763,7 @@
       },
       {
         "title": "おいで、七次元生徒会",
-        "artist": "七次元生徒会!",
+        "artist": "",
         "start": 229
       },
       {
@@ -1957,7 +2003,7 @@
       },
       {
         "title": "右肩の蝶 with VΔLZ,レヴィ・エリファ,健屋花那,弦月藤士郎,歌配信",
-        "artist": "めいちゃん",
+        "artist": "のりぴー",
         "start": 6820
       }
     ]
@@ -3115,7 +3161,7 @@
       },
       {
         "title": "ビビデバ with 星街すいせい",
-        "artist": "タカオカミズキ",
+        "artist": "失いP",
         "start": 2760
       },
       {
@@ -3292,7 +3338,7 @@
       },
       {
         "title": "イージュー★ライダー with えま★おうがすと",
-        "artist": "奥田民生",
+        "artist": "accord355",
         "start": 6267
       }
     ]
@@ -3393,22 +3439,22 @@
       },
       {
         "title": "からくりピエロ",
-        "artist": "40mP",
+        "artist": "",
         "start": 1741
       },
       {
         "title": "シリョクケンサ",
-        "artist": "40mP",
+        "artist": "40㍍P",
         "start": 1961
       },
       {
         "title": "ドレミファロンド",
-        "artist": "40mP",
+        "artist": "40㍍P",
         "start": 2227
       },
       {
         "title": "サリシノハラ",
-        "artist": "りぶ",
+        "artist": "みきとP",
         "start": 2498
       },
       {
@@ -3428,7 +3474,7 @@
       },
       {
         "title": "ワールドイズマイン",
-        "artist": "ryo (supercell), かぐや(cv.夏吉ゆうこ) & 月見ヤチヨ(cv.早見沙織)",
+        "artist": "",
         "start": 3619
       },
       {
@@ -3438,7 +3484,7 @@
       },
       {
         "title": "ブラック ロックシューター",
-        "artist": "mulmeyun",
+        "artist": "",
         "start": 4112
       }
     ]
@@ -5337,7 +5383,6 @@
       "歌動画"
     ],
     "keywords": [
-      "オリジナル曲",
       "歌動画"
     ],
     "tags": [],
@@ -7258,17 +7303,17 @@
       },
       {
         "title": "蜜ノ味",
-        "artist": "",
+        "artist": "Rain Drops",
         "start": 2319
       },
       {
         "title": "雨言葉",
-        "artist": "あいす, 小摘貶寝, もちっとあいす",
+        "artist": "Rain Drops",
         "start": 2504
       },
       {
         "title": "エンターテイナー",
-        "artist": "とくになし",
+        "artist": "イリーナ・メジューエワ",
         "start": 3162
       }
     ]
@@ -7811,7 +7856,6 @@
       "歌動画"
     ],
     "keywords": [
-      "オリジナル曲",
       "歌動画"
     ],
     "tags": [],
@@ -8542,7 +8586,6 @@
     "keywords": [
       "こじらせハラスメント",
       "ウィシェン",
-      "オリジナル曲",
       "弦月藤士郎",
       "歌動画",
       "相羽ういは"
@@ -9498,7 +9541,7 @@
       },
       {
         "title": "chocolate box with 水面まどか",
-        "artist": "一億円P",
+        "artist": "dezzy(一億円P)",
         "start": 2052
       },
       {
@@ -9762,34 +9805,6 @@
       {
         "title": "バチモリーナ",
         "artist": "iON!",
-        "start": 0
-      }
-    ]
-  },
-  {
-    "youtubeId": "QEUDYun_O_g",
-    "title": "こじハラfeat.魔界ノりりむ「#最強ぽえむ(ぁ、)」Music Video",
-    "channel": "弦月 藤士郎 / Genzuki Tojiro【にじさんじ】",
-    "date": "2026-02-22",
-    "thumbnail": "https://i.ytimg.com/vi/QEUDYun_O_g/mqdefault.jpg",
-    "category": [
-      "歌動画"
-    ],
-    "keywords": [
-      "VΔLZ",
-      "こじらせハラスメント",
-      "ウィシェン",
-      "オリジナル曲",
-      "弦月藤士郎",
-      "歌動画",
-      "相羽ういは",
-      "魔界ノりりむ"
-    ],
-    "tags": [],
-    "songs": [
-      {
-        "title": "弦月藤士郎",
-        "artist": "",
         "start": 0
       }
     ]
@@ -10220,7 +10235,6 @@
       "歌動画"
     ],
     "keywords": [
-      "オリジナル曲",
       "歌動画"
     ],
     "tags": [],
@@ -12152,7 +12166,6 @@
       "歌動画"
     ],
     "keywords": [
-      "オリジナル曲",
       "歌動画"
     ],
     "tags": [],
@@ -12164,7 +12177,7 @@
       },
       {
         "title": "終演",
-        "artist": "マスイ",
+        "artist": "5lack",
         "start": 720
       },
       {
@@ -12179,7 +12192,7 @@
       },
       {
         "title": "終演",
-        "artist": "マスイ",
+        "artist": "5lack",
         "start": 940
       },
       {
@@ -12939,7 +12952,7 @@
       },
       {
         "title": "東京テディベア",
-        "artist": "+α/あるふぁきゅん。",
+        "artist": "Neru, おればななP",
         "start": 2746
       },
       {
@@ -13892,28 +13905,6 @@
     ]
   },
   {
-    "youtubeId": "U07lJmbld-A",
-    "title": "あだち充『H2』×緑仙「青春の向こうへ」 コラボレーションMV",
-    "channel": "緑仙 / Ryushen",
-    "date": "2025-10-10",
-    "thumbnail": "https://i.ytimg.com/vi/U07lJmbld-A/mqdefault.jpg",
-    "category": [
-      "歌動画"
-    ],
-    "keywords": [
-      "オリジナル曲",
-      "歌動画"
-    ],
-    "tags": [],
-    "songs": [
-      {
-        "title": "あだち充『H2』×緑仙「青春の向こうへ」 コラボレーション",
-        "artist": "",
-        "start": 0
-      }
-    ]
-  },
-  {
     "youtubeId": "AfADkl7j7cE",
     "title": "あなたはヒーロー #にじさんじ #緑仙 #青春の向こうへ #あだち充 #H2 #shorts",
     "channel": "緑仙 / Ryushen",
@@ -14357,7 +14348,7 @@
       },
       {
         "title": "カサブランカ・ダンディ",
-        "artist": "沢田研二",
+        "artist": "",
         "start": 6260
       },
       {
@@ -15655,44 +15646,6 @@
     ]
   },
   {
-    "youtubeId": "2PHuxxGkT20",
-    "title": "俺たちがどじゃ青年だ。 #にじ甲2025",
-    "channel": "弦月 藤士郎 / Genzuki Tojiro【にじさんじ】",
-    "date": "2025-07-25",
-    "thumbnail": "https://i.ytimg.com/vi/2PHuxxGkT20/mqdefault.jpg",
-    "category": [
-      "歌動画"
-    ],
-    "keywords": [
-      "Millie Parfait",
-      "VΔLZ",
-      "オリジナル曲",
-      "ルイス・キャミー",
-      "一橋綾人",
-      "五十嵐梨花",
-      "先斗寧",
-      "夢追翔",
-      "弦月藤士郎",
-      "栞葉るり",
-      "歌動画",
-      "渚トラウト",
-      "石神のぞみ",
-      "笹木咲",
-      "綺沙良",
-      "舞元啓介",
-      "가온（ガオン）",
-      "소나기（ソ・ナギ）"
-    ],
-    "tags": [],
-    "songs": [
-      {
-        "title": "俺たちがどじゃ青年だ。 #にじ甲2025",
-        "artist": "",
-        "start": 0
-      }
-    ]
-  },
-  {
     "youtubeId": "N8ngXruFlT0",
     "title": "必ず叶える確証論",
     "channel": "緑仙 / Ryushen",
@@ -16731,7 +16684,7 @@
     "songs": [
       {
         "title": "さよならミッドナイト",
-        "artist": "大柴広己",
+        "artist": "もじゃ, れるりり",
         "start": 588
       },
       {
@@ -16746,12 +16699,12 @@
       },
       {
         "title": "シリョクケンサ",
-        "artist": "40mP",
+        "artist": "40㍍P",
         "start": 1788
       },
       {
         "title": "ドレミファロンド",
-        "artist": "40mP",
+        "artist": "40㍍P",
         "start": 2422
       },
       {
@@ -16788,28 +16741,6 @@
         "title": "吉原ラメント",
         "artist": "亜沙, 小山乃舞世",
         "start": 4979
-      }
-    ]
-  },
-  {
-    "youtubeId": "ObGB9fZHtu0",
-    "title": "【MV】確証論 / 緑仙　TVアニメ「ネクロノミ子のコズミックホラーショウ」オープニング主題歌",
-    "channel": "緑仙 / Ryushen",
-    "date": "2025-07-01",
-    "thumbnail": "https://i.ytimg.com/vi/ObGB9fZHtu0/mqdefault.jpg",
-    "category": [
-      "歌動画"
-    ],
-    "keywords": [
-      "オリジナル曲",
-      "歌動画"
-    ],
-    "tags": [],
-    "songs": [
-      {
-        "title": "確証論",
-        "artist": "緑仙　TVアニメ「ネクロノミ子のコズミックホラーショウ」オープニング主題歌",
-        "start": 0
       }
     ]
   },
@@ -16970,7 +16901,7 @@
       },
       {
         "title": "さぁ",
-        "artist": "SURFACE",
+        "artist": "松田トキ",
         "start": 5308
       },
       {
@@ -17142,7 +17073,6 @@
       "歌動画"
     ],
     "keywords": [
-      "オリジナル曲",
       "レオス・ヴィンセント",
       "七次元生徒会",
       "三枝明那",
@@ -18082,7 +18012,6 @@
       "歌動画"
     ],
     "keywords": [
-      "オリジナル曲",
       "レオス・ヴィンセント",
       "七次元生徒会",
       "三枝明那",
@@ -18865,7 +18794,7 @@
       },
       {
         "title": "ラブアトミック・トランスファー",
-        "artist": "Kradness",
+        "artist": "蝶々P",
         "start": 2865
       },
       {
@@ -18980,7 +18909,7 @@
       },
       {
         "title": "Ur-Style",
-        "artist": "DATEKEN",
+        "artist": "Pandamo-nium",
         "start": 8702
       },
       {
@@ -19019,34 +18948,6 @@
       {
         "title": "全部夢だった！",
         "artist": "緑仙×水槽",
-        "start": 0
-      }
-    ]
-  },
-  {
-    "youtubeId": "JL-T3vG78MU",
-    "title": "七次元生徒会！ 1st EP「即物的アンサンブル」XFD",
-    "channel": "七次元生徒会",
-    "date": "2025-04-30",
-    "thumbnail": "https://i.ytimg.com/vi/JL-T3vG78MU/mqdefault.jpg",
-    "category": [
-      "歌動画"
-    ],
-    "keywords": [
-      "オリジナル曲",
-      "レオス・ヴィンセント",
-      "七次元生徒会",
-      "三枝明那",
-      "叶",
-      "周央サンゴ",
-      "樋口楓",
-      "歌動画"
-    ],
-    "tags": [],
-    "songs": [
-      {
-        "title": "七次元生徒会！ 1st EP「即物的アンサンブル」XFD",
-        "artist": "",
         "start": 0
       }
     ]
@@ -19356,7 +19257,6 @@
       "歌動画"
     ],
     "keywords": [
-      "オリジナル曲",
       "レオス・ヴィンセント",
       "七次元生徒会",
       "三枝明那",
@@ -20051,32 +19951,6 @@
     "songs": []
   },
   {
-    "youtubeId": "vwz1dttBcvE",
-    "title": "【MV】Doubtful one chance / チームヘラクレス2024",
-    "channel": "緑仙 / Ryushen",
-    "date": "2025-04-03",
-    "thumbnail": "https://i.ytimg.com/vi/vwz1dttBcvE/mqdefault.jpg",
-    "category": [
-      "歌動画"
-    ],
-    "keywords": [
-      "オリジナル曲",
-      "チームヘラクレス",
-      "松本吉弘",
-      "歌動画",
-      "長尾景",
-      "龍惺ろたん"
-    ],
-    "tags": [],
-    "songs": [
-      {
-        "title": "Doubtful one chance",
-        "artist": "チームヘラクレス2024",
-        "start": 0
-      }
-    ]
-  },
-  {
     "youtubeId": "AiF19p2w_oE",
     "title": "#二十四時限生徒会 まであと3日！",
     "channel": "七次元生徒会",
@@ -20622,7 +20496,7 @@
       },
       {
         "title": "ポワゾンKISS 【うたの☆プリンスさまっ♪ マジLOVE2000％】",
-        "artist": "QUARTET NIGHT",
+        "artist": "",
         "start": 8976
       },
       {
@@ -20715,7 +20589,7 @@
       },
       {
         "title": "カブトムシ",
-        "artist": "aiko",
+        "artist": "yes",
         "start": 3436
       },
       {
@@ -21117,7 +20991,7 @@
       },
       {
         "title": "怪獣の花唄 with 企画,伊波ライ,尾丸ポルカ,律可,森カリオペ,長尾景,鷹嶺ルイ",
-        "artist": "えんがわおすし",
+        "artist": "Vaundy",
         "start": 10597
       }
     ]
@@ -21188,7 +21062,7 @@
       },
       {
         "title": "青いベンチ",
-        "artist": "合唱団P",
+        "artist": "サスケ",
         "start": 3130
       },
       {
@@ -21253,7 +21127,7 @@
       },
       {
         "title": "Pretender",
-        "artist": "Official髭男dism",
+        "artist": "DolphinE",
         "start": 6847
       },
       {
@@ -22702,7 +22576,7 @@
       },
       {
         "title": "怪獣の花唄(ウォーターポテト)",
-        "artist": "えんがわおすし",
+        "artist": "Vaundy",
         "start": 2476
       },
       {
@@ -22732,7 +22606,7 @@
       },
       {
         "title": "さくらんぼ(音色は紫)",
-        "artist": "大塚 愛",
+        "artist": "Holic",
         "start": 3795
       },
       {
@@ -22757,7 +22631,7 @@
       },
       {
         "title": "竹取オーバーナイトセンセーション(えるハジ)",
-        "artist": "HoneyWorks",
+        "artist": "ゴム, ハニーワークス",
         "start": 4919
       },
       {
@@ -22787,12 +22661,12 @@
       },
       {
         "title": "Desert Diamond(VOLTACTION)",
-        "artist": "VOLTACTION",
+        "artist": "",
         "start": 6403
       },
       {
         "title": "COOLEST(Ergk)",
-        "artist": "carnivalxenon",
+        "artist": "",
         "start": 6595
       },
       {
@@ -22832,12 +22706,12 @@
       },
       {
         "title": "More One Night(きらきら温泉)",
-        "artist": "チト(CV:水瀬いのり)、ユーリ(CV:久保ユリカ)",
+        "artist": "やきいも",
         "start": 8764
       },
       {
         "title": "ふ・れ・ん・ど・し・た・い(世怜音女学院演劇同好会)",
-        "artist": "学園生活部",
+        "artist": "Wais",
         "start": 8977
       },
       {
@@ -22847,12 +22721,12 @@
       },
       {
         "title": "どんないろがすき(みたらし団)",
-        "artist": "うたスタ",
+        "artist": "",
         "start": 9454
       },
       {
         "title": "PARTY☆NIGHT(文野環)",
-        "artist": "D.U.P.(真田アサミ・沢城みゆき・氷上恭子)",
+        "artist": "LN",
         "start": 9590
       },
       {
@@ -22862,7 +22736,7 @@
       },
       {
         "title": "狂乱 Hey Kids(Krisis)",
-        "artist": "THE ORAL CIGARETTES",
+        "artist": "",
         "start": 10063
       },
       {
@@ -22897,7 +22771,7 @@
       },
       {
         "title": "夜明けと蛍(デレム カド)",
-        "artist": "n-buna",
+        "artist": "ナブナ",
         "start": 11583
       },
       {
@@ -22917,7 +22791,7 @@
       },
       {
         "title": "Wonder Never Land",
-        "artist": "にじさんじ",
+        "artist": "",
         "start": 12942
       },
       {
@@ -23420,7 +23294,7 @@
     "songs": [
       {
         "title": "LADY CRAZY",
-        "artist": "HIMEHINA",
+        "artist": "Various artists",
         "start": 0
       }
     ]
@@ -23439,28 +23313,6 @@
     ],
     "tags": [],
     "songs": []
-  },
-  {
-    "youtubeId": "VvQBCj4z2dg",
-    "title": "【MV】緑仙『夜明けの詩』／小説『宵を待つ月の物語　一』（顎木あくみ）テーマソング",
-    "channel": "ふぇにっくすチャンネル",
-    "date": "2024-11-15",
-    "thumbnail": "https://i.ytimg.com/vi/VvQBCj4z2dg/mqdefault.jpg",
-    "category": [
-      "歌動画"
-    ],
-    "keywords": [
-      "オリジナル曲",
-      "歌動画"
-    ],
-    "tags": [],
-    "songs": [
-      {
-        "title": "『夜明けの詩』MV。",
-        "artist": "",
-        "start": 0
-      }
-    ]
   },
   {
     "youtubeId": "CIDAW9DJFGU",
@@ -23919,43 +23771,6 @@
     "songs": []
   },
   {
-    "youtubeId": "iRtAWmlf6JE",
-    "title": "緑仙 – 3rd MINI ALBUM『ゴチソウサマノススメ』XFD",
-    "channel": "緑仙 / Ryushen",
-    "date": "2024-11-02",
-    "thumbnail": "https://i.ytimg.com/vi/iRtAWmlf6JE/mqdefault.jpg",
-    "category": [
-      "歌動画"
-    ],
-    "keywords": [
-      "オリジナル曲",
-      "歌動画"
-    ],
-    "tags": [],
-    "songs": [
-      {
-        "title": "START",
-        "artist": "オワタP",
-        "start": 1020
-      },
-      {
-        "title": "電気ビルみらいホール（福岡）",
-        "artist": "",
-        "start": 1080
-      },
-      {
-        "title": "神田明神ホール（東京）",
-        "artist": "",
-        "start": 1080
-      },
-      {
-        "title": "仙台PIT（仙台）",
-        "artist": "",
-        "start": 1080
-      }
-    ]
-  },
-  {
     "youtubeId": "qErRvOJ6XkE",
     "title": "エピゴウネ / 緑仙 Cover",
     "channel": "緑仙 / Ryushen",
@@ -24027,7 +23842,8 @@
     ],
     "keywords": [
       "オリジナル曲",
-      "歌動画"
+      "歌動画",
+      "緑仙-最初の晩餐"
     ],
     "tags": [],
     "songs": [
@@ -24176,59 +23992,6 @@
     ],
     "tags": [],
     "songs": []
-  },
-  {
-    "youtubeId": "oxkOAZrYsmA",
-    "title": "こじらせハラスメント「我愛NEEDｰU」Music Video",
-    "channel": "弦月 藤士郎 / Genzuki Tojiro【にじさんじ】",
-    "date": "2024-10-20",
-    "thumbnail": "https://i.ytimg.com/vi/oxkOAZrYsmA/mqdefault.jpg",
-    "category": [
-      "歌動画"
-    ],
-    "keywords": [
-      "VΔLZ",
-      "こじらせハラスメント",
-      "ウィシェン",
-      "オリジナル曲",
-      "弦月藤士郎",
-      "歌動画",
-      "相羽ういは"
-    ],
-    "tags": [],
-    "songs": [
-      {
-        "title": "こじらせハラスメント「我愛NEEDｰU」Music Video",
-        "artist": "",
-        "start": 0
-      }
-    ]
-  },
-  {
-    "youtubeId": "oA7nC1s6HsE",
-    "title": "【MV】Rebirthday / こじらせハラスメント",
-    "channel": "緑仙 / Ryushen",
-    "date": "2024-10-20",
-    "thumbnail": "https://i.ytimg.com/vi/oA7nC1s6HsE/mqdefault.jpg",
-    "category": [
-      "歌動画"
-    ],
-    "keywords": [
-      "こじらせハラスメント",
-      "ウィシェン",
-      "オリジナル曲",
-      "弦月藤士郎",
-      "歌動画",
-      "相羽ういは"
-    ],
-    "tags": [],
-    "songs": [
-      {
-        "title": "Rebirthday",
-        "artist": "こじらせハラスメント",
-        "start": 0
-      }
-    ]
   },
   {
     "youtubeId": "I6sZTrPcLuc",
@@ -24422,7 +24185,7 @@
       },
       {
         "title": "怪獣の花唄",
-        "artist": "えんがわおすし",
+        "artist": "Vaundy",
         "start": 889
       },
       {
@@ -24447,7 +24210,7 @@
       },
       {
         "title": "Pretender",
-        "artist": "Official髭男dism",
+        "artist": "DolphinE",
         "start": 2097
       },
       {
@@ -24805,7 +24568,7 @@
       },
       {
         "title": "ビビデバ with 星街すいせい",
-        "artist": "タカオカミズキ",
+        "artist": "失いP",
         "start": 447
       },
       {
@@ -24891,6 +24654,7 @@
     ],
     "keywords": [
       "オリジナル曲",
+      "リリース",
       "レオス・ヴィンセント",
       "七次元生徒会",
       "三枝明那",
@@ -26361,43 +26125,6 @@
     ]
   },
   {
-    "youtubeId": "3usHqdYswSk",
-    "title": "緑仙 – 2nd MINI ALBUM『イタダキマスノススメ』XFD",
-    "channel": "緑仙 / Ryushen",
-    "date": "2024-06-25",
-    "thumbnail": "https://i.ytimg.com/vi/3usHqdYswSk/mqdefault.jpg",
-    "category": [
-      "歌動画"
-    ],
-    "keywords": [
-      "オリジナル曲",
-      "歌動画"
-    ],
-    "tags": [],
-    "songs": [
-      {
-        "title": "START",
-        "artist": "オワタP",
-        "start": 1020
-      },
-      {
-        "title": "電気ビルみらいホール（福岡）",
-        "artist": "",
-        "start": 1080
-      },
-      {
-        "title": "神田明神ホール（東京）",
-        "artist": "",
-        "start": 1080
-      },
-      {
-        "title": "仙台PIT（仙台）",
-        "artist": "",
-        "start": 1080
-      }
-    ]
-  },
-  {
     "youtubeId": "tzFu1XwZgqM",
     "title": "【#神域リーグ2024 第4節/牌譜検討】トップたくさん取れたよ～～‼【#松本焼肉夜露司苦レス】",
     "channel": "緑仙 / Ryushen",
@@ -26554,7 +26281,7 @@
       },
       {
         "title": "可愛いハート",
-        "artist": "",
+        "artist": "みずかげりんぶ",
         "start": 1530
       },
       {
@@ -26624,7 +26351,7 @@
       },
       {
         "title": "誕生日おめでとう！",
-        "artist": "アルミホイル",
+        "artist": "石原裕次郎",
         "start": 3843
       }
     ]
@@ -27206,7 +26933,8 @@
     ],
     "keywords": [
       "オリジナル曲",
-      "歌動画"
+      "歌動画",
+      "緑仙-最初の晩餐"
     ],
     "tags": [],
     "songs": [
@@ -27848,7 +27576,8 @@
     ],
     "keywords": [
       "オリジナル曲",
-      "歌動画"
+      "歌動画",
+      "緑仙-最初の晩餐"
     ],
     "tags": [],
     "songs": [
@@ -28675,7 +28404,6 @@
       "歌動画"
     ],
     "keywords": [
-      "オリジナル曲",
       "レオス・ヴィンセント",
       "七次元生徒会",
       "三枝明那",
@@ -29777,34 +29505,6 @@
     "songs": []
   },
   {
-    "youtubeId": "94Wti_qq4dg",
-    "title": "【MV】再結成 / 解散GIG",
-    "channel": "緑仙 / Ryushen",
-    "date": "2024-02-17",
-    "thumbnail": "https://i.ytimg.com/vi/94Wti_qq4dg/mqdefault.jpg",
-    "category": [
-      "歌動画"
-    ],
-    "keywords": [
-      "しかばねぱんだ",
-      "にじさんじレジスタンス",
-      "オリジナル曲",
-      "椎名唯華",
-      "歌動画",
-      "笹木咲",
-      "解散GIG",
-      "赤羽葉子"
-    ],
-    "tags": [],
-    "songs": [
-      {
-        "title": "渡辺壮亮(嘘とカメレオン)",
-        "artist": "",
-        "start": 0
-      }
-    ]
-  },
-  {
     "youtubeId": "N8DTaE9UnoI",
     "title": "【実写カメラ】新しいレシピを考えよう‼チョコフォンデュ対決‼【七次元生徒会】",
     "channel": "七次元生徒会",
@@ -30528,7 +30228,7 @@
     "songs": [
       {
         "title": "全力ブーメラン",
-        "artist": "キリカ",
+        "artist": "こじらせハラスメント",
         "start": 0
       }
     ]
@@ -30555,7 +30255,7 @@
     "songs": [
       {
         "title": "秘密のショコラ",
-        "artist": "",
+        "artist": "こじらせハラスメント",
         "start": 0
       }
     ]
@@ -32992,7 +32692,8 @@
     ],
     "keywords": [
       "オリジナル曲",
-      "歌動画"
+      "歌動画",
+      "緑仙-パラグラム"
     ],
     "tags": [],
     "songs": [
@@ -33108,28 +32809,6 @@
     ],
     "tags": [],
     "songs": []
-  },
-  {
-    "youtubeId": "5h0Trmvsb_A",
-    "title": "緑仙 - MAJOR 1st MINI ALBUM『パラグラム』XFD",
-    "channel": "緑仙 / Ryushen",
-    "date": "2023-09-28",
-    "thumbnail": "https://i.ytimg.com/vi/5h0Trmvsb_A/mqdefault.jpg",
-    "category": [
-      "歌動画"
-    ],
-    "keywords": [
-      "オリジナル曲",
-      "歌動画"
-    ],
-    "tags": [],
-    "songs": [
-      {
-        "title": "緑仙",
-        "artist": "MAJOR 1st MINI ALBUM『パラグラム』XFD",
-        "start": 0
-      }
-    ]
   },
   {
     "youtubeId": "234CAVhXMV0",
@@ -35273,7 +34952,8 @@
     ],
     "keywords": [
       "オリジナル曲",
-      "歌動画"
+      "歌動画",
+      "緑仙-パラグラム"
     ],
     "tags": [],
     "songs": [
@@ -35708,28 +35388,6 @@
     "songs": []
   },
   {
-    "youtubeId": "cD_-A5nhUfQ",
-    "title": "緑仙 - 「WE ARE YOU」2023年 ベガルタ仙台応援ソング",
-    "channel": "緑仙 / Ryushen",
-    "date": "2023-06-08",
-    "thumbnail": "https://i.ytimg.com/vi/cD_-A5nhUfQ/mqdefault.jpg",
-    "category": [
-      "歌動画"
-    ],
-    "keywords": [
-      "オリジナル曲",
-      "歌動画"
-    ],
-    "tags": [],
-    "songs": [
-      {
-        "title": "・編曲：eba",
-        "artist": "",
-        "start": 0
-      }
-    ]
-  },
-  {
     "youtubeId": "zn64C-iQzgU",
     "title": "おとせサンダー踊ってみた #shorts",
     "channel": "緑仙 / Ryushen",
@@ -36154,14 +35812,16 @@
     "date": "2023-05-15",
     "thumbnail": "https://i.ytimg.com/vi/G8yMXxscPFg/mqdefault.jpg",
     "category": [
+      "ゲーム実況",
       "歌動画"
     ],
     "keywords": [
       "みどねる",
-      "オリジナル曲",
+      "ゲーム実況",
       "因幡はねる",
       "弦月藤士郎",
-      "歌動画"
+      "歌動画",
+      "麻雀"
     ],
     "tags": [],
     "songs": [
@@ -36376,7 +36036,7 @@
       },
       {
         "title": "蜜ノ味",
-        "artist": "",
+        "artist": "Rain Drops",
         "start": 411
       },
       {
@@ -36406,7 +36066,7 @@
       },
       {
         "title": "白と嘘",
-        "artist": "",
+        "artist": "Rain Drops",
         "start": 1906
       },
       {
@@ -36416,12 +36076,12 @@
       },
       {
         "title": "Flowing, walking",
-        "artist": "",
+        "artist": "Rain Drops",
         "start": 2431
       },
       {
         "title": "エンターテイナー",
-        "artist": "とくになし",
+        "artist": "イリーナ・メジューエワ",
         "start": 2721
       },
       {
@@ -36476,7 +36136,7 @@
       },
       {
         "title": "雨言葉",
-        "artist": "あいす, 小摘貶寝, もちっとあいす",
+        "artist": "Rain Drops",
         "start": 5437
       },
       {
@@ -37218,7 +36878,8 @@
     ],
     "keywords": [
       "オリジナル曲",
-      "歌動画"
+      "歌動画",
+      "緑仙-パラグラム"
     ],
     "tags": [],
     "songs": [
@@ -38263,31 +37924,6 @@
     ]
   },
   {
-    "youtubeId": "1G_bzkVMcao",
-    "title": "mischief / cresc.",
-    "channel": "ドーラ",
-    "date": "2023-02-18",
-    "thumbnail": "https://i.ytimg.com/vi/1G_bzkVMcao/mqdefault.jpg",
-    "category": [
-      "歌動画"
-    ],
-    "keywords": [
-      "cresc.",
-      "オリジナル曲",
-      "シスター・クレア",
-      "ドーラ",
-      "歌動画"
-    ],
-    "tags": [],
-    "songs": [
-      {
-        "title": "s",
-        "artist": "",
-        "start": 0
-      }
-    ]
-  },
-  {
     "youtubeId": "9DvNIK-tii4",
     "title": "雑談だよ～～～ん✌",
     "channel": "緑仙 / Ryushen",
@@ -38369,12 +38005,12 @@
     "songs": [
       {
         "title": "全力ブーメラン",
-        "artist": "キリカ",
+        "artist": "こじらせハラスメント",
         "start": 66
       },
       {
         "title": "ポーズ！！",
-        "artist": "",
+        "artist": "岡崎体育",
         "start": 262
       },
       {
@@ -38394,7 +38030,7 @@
       },
       {
         "title": "バレンタイン・キッス",
-        "artist": "織子",
+        "artist": "国生 さゆり",
         "start": 575
       },
       {
@@ -38414,7 +38050,7 @@
       },
       {
         "title": "chocolate box (緑仙、弦月)",
-        "artist": "一億円P",
+        "artist": "dezzy(一億円P)",
         "start": 819
       },
       {
@@ -38434,7 +38070,7 @@
       },
       {
         "title": "すきっ！ (ういはちゃん)",
-        "artist": "",
+        "artist": "ときめき♡宣伝部",
         "start": 1056
       },
       {
@@ -38529,7 +38165,7 @@
       },
       {
         "title": "大切なお知らせ (スペシャルゲスト ジョー･力一)",
-        "artist": "ぴぼ",
+        "artist": "こじらせハラスメント",
         "start": 2798
       },
       {
@@ -38559,7 +38195,7 @@
       },
       {
         "title": "秘密のショコラ",
-        "artist": "",
+        "artist": "こじらせハラスメント",
         "start": 3499
       },
       {
@@ -38569,7 +38205,7 @@
       },
       {
         "title": "わーお！",
-        "artist": "波とオルゴールのα WAVE",
+        "artist": "",
         "start": 3560
       },
       {
@@ -39255,7 +38891,7 @@
       },
       {
         "title": "Day3",
-        "artist": "taku",
+        "artist": "",
         "start": 8925
       },
       {
@@ -39285,12 +38921,12 @@
       },
       {
         "title": "OBSYDIA",
-        "artist": "Jo Blankenburg",
+        "artist": "",
         "start": 9721
       },
       {
         "title": "Ethyria",
-        "artist": "Enna Alouette",
+        "artist": "Meutiny",
         "start": 9752
       },
       {
@@ -39300,7 +38936,7 @@
       },
       {
         "title": "Noctyx",
-        "artist": "PHYNXR",
+        "artist": "",
         "start": 9851
       }
     ]
@@ -39682,7 +39318,7 @@
       },
       {
         "title": "さぁ",
-        "artist": "SURFACE",
+        "artist": "松田トキ",
         "start": 12397
       },
       {
@@ -42879,7 +42515,7 @@
       },
       {
         "title": "ポワゾンKISS",
-        "artist": "QUARTET NIGHT",
+        "artist": "",
         "start": 8164
       },
       {
@@ -44212,7 +43848,7 @@
     "songs": [
       {
         "title": "【#SEEDs24 OP】Wonder NeverLand",
-        "artist": "にじさんじ",
+        "artist": "",
         "start": 0
       }
     ]
@@ -45552,7 +45188,7 @@
     ],
     "keywords": [
       "アザミ",
-      "オリジナル曲",
+      "カバー曲",
       "歌動画"
     ],
     "tags": [],
@@ -45618,28 +45254,6 @@
     ],
     "tags": [],
     "songs": []
-  },
-  {
-    "youtubeId": "eaZ1vBTvgC4",
-    "title": "【MV】エンダー / 緑仙",
-    "channel": "緑仙 / Ryushen",
-    "date": "2022-04-16",
-    "thumbnail": "https://i.ytimg.com/vi/eaZ1vBTvgC4/mqdefault.jpg",
-    "category": [
-      "歌動画"
-    ],
-    "keywords": [
-      "オリジナル曲",
-      "歌動画"
-    ],
-    "tags": [],
-    "songs": [
-      {
-        "title": "エンダー",
-        "artist": "緑仙",
-        "start": 0
-      }
-    ]
   },
   {
     "youtubeId": "NXzf_UdRtW8",
@@ -46912,12 +46526,12 @@
       },
       {
         "title": "エンターテイナー",
-        "artist": "とくになし",
+        "artist": "イリーナ・メジューエワ",
         "start": 2215
       },
       {
         "title": "雨言葉",
-        "artist": "あいす, 小摘貶寝, もちっとあいす",
+        "artist": "Rain Drops",
         "start": 2613
       },
       {
@@ -47798,7 +47412,7 @@
       },
       {
         "title": "白と嘘",
-        "artist": "",
+        "artist": "Rain Drops",
         "start": 122
       },
       {
@@ -47808,7 +47422,7 @@
       },
       {
         "title": "キャットアイメイク",
-        "artist": "奏音69",
+        "artist": "しゅーず",
         "start": 179
       },
       {
@@ -47823,7 +47437,7 @@
       },
       {
         "title": "Flowing,walking",
-        "artist": "",
+        "artist": "Rain Drops",
         "start": 257
       },
       {
@@ -47962,31 +47576,6 @@
     ],
     "tags": [],
     "songs": []
-  },
-  {
-    "youtubeId": "qUpMMwG13aQ",
-    "title": "【MV】殺屋中毒 / cresc.",
-    "channel": "緑仙 / Ryushen",
-    "date": "2021-12-17",
-    "thumbnail": "https://i.ytimg.com/vi/qUpMMwG13aQ/mqdefault.jpg",
-    "category": [
-      "歌動画"
-    ],
-    "keywords": [
-      "cresc.",
-      "オリジナル曲",
-      "シスター・クレア",
-      "ドーラ",
-      "歌動画"
-    ],
-    "tags": [],
-    "songs": [
-      {
-        "title": "殺屋中毒",
-        "artist": "cresc.",
-        "start": 0
-      }
-    ]
   },
   {
     "youtubeId": "bjcsQGT5kk8",
@@ -48622,7 +48211,7 @@
     ],
     "keywords": [
       "cresc.",
-      "オリジナル曲",
+      "カバー曲",
       "シスター・クレア",
       "ドーラ",
       "歌動画"
@@ -49230,31 +48819,6 @@
     "songs": []
   },
   {
-    "youtubeId": "BF_FmInMcgU",
-    "title": "Viking / le jouet (Official Animation MV)",
-    "channel": "夢追翔のJUKE BOX",
-    "date": "2021-11-02",
-    "thumbnail": "https://i.ytimg.com/vi/BF_FmInMcgU/mqdefault.jpg",
-    "category": [
-      "歌動画"
-    ],
-    "keywords": [
-      "le jouet",
-      "オリジナル曲",
-      "加賀美ハヤト",
-      "夢追翔",
-      "歌動画"
-    ],
-    "tags": [],
-    "songs": [
-      {
-        "title": "のMusic Videoはコチラ / Music Video",
-        "artist": "",
-        "start": 0
-      }
-    ]
-  },
-  {
     "youtubeId": "nhZhg9LNU9Q",
     "title": "【スマブラSP】みんなのカズヤと戦いたい！！【にじさんじ/緑仙】",
     "channel": "緑仙の遊び場",
@@ -49392,7 +48956,7 @@
       },
       {
         "title": "怪物",
-        "artist": "わたしのココ",
+        "artist": "YOASOBI",
         "start": 1019
       },
       {
@@ -49432,12 +48996,12 @@
       },
       {
         "title": "Pretender",
-        "artist": "Official髭男dism",
+        "artist": "DolphinE",
         "start": 4076
       },
       {
         "title": "白日",
-        "artist": "King Gnu",
+        "artist": "澤田空海理",
         "start": 4416
       },
       {
@@ -49890,7 +49454,7 @@
     "songs": [
       {
         "title": "救急戦隊ゴーゴーファイブ",
-        "artist": "石原慎一",
+        "artist": "特撮ボカロチャンネル",
         "start": 58
       },
       {
@@ -50045,7 +49609,7 @@
       },
       {
         "title": "特捜戦隊デカレンジャー",
-        "artist": "サイキックラバー",
+        "artist": "特撮ボカロチャンネル",
         "start": 3555
       },
       {
@@ -51310,7 +50874,7 @@
     "songs": [
       {
         "title": "エンターテイナー",
-        "artist": "とくになし",
+        "artist": "イリーナ・メジューエワ",
         "start": 1
       },
       {
@@ -51340,7 +50904,7 @@
       },
       {
         "title": "蜜ノ味（Re:ver）",
-        "artist": "",
+        "artist": "Rain Drops",
         "start": 88
       },
       {
@@ -51767,28 +51331,6 @@
     ]
   },
   {
-    "youtubeId": "NMS2WvqCkQU",
-    "title": "【MV】藍ヨリ青ク / 緑仙",
-    "channel": "緑仙 / Ryushen",
-    "date": "2021-08-28",
-    "thumbnail": "https://i.ytimg.com/vi/NMS2WvqCkQU/mqdefault.jpg",
-    "category": [
-      "歌動画"
-    ],
-    "keywords": [
-      "オリジナル曲",
-      "歌動画"
-    ],
-    "tags": [],
-    "songs": [
-      {
-        "title": "📺￤活動情報",
-        "artist": "",
-        "start": 0
-      }
-    ]
-  },
-  {
     "youtubeId": "RuKGfoREGeg",
     "title": "Rain Drops『エンターテイナー 』Music Video(9/22発売『バイオグラフィ』収録曲)",
     "channel": "にじさんじ",
@@ -51799,9 +51341,11 @@
     ],
     "keywords": [
       "Rain Drops",
+      "Rain Drops-バイオグラフィ",
       "える",
       "オリジナル曲",
       "ジョー・力一",
+      "リリース",
       "三枝明那",
       "歌動画",
       "童田明治",
@@ -52177,9 +51721,11 @@
     ],
     "keywords": [
       "Rain Drops",
+      "Rain Drops-バイオグラフィ",
       "える",
       "オリジナル曲",
       "ジョー・力一",
+      "リリース",
       "三枝明那",
       "歌動画",
       "童田明治",
@@ -52336,7 +51882,7 @@
       },
       {
         "title": "フラジール",
-        "artist": "ぬゆり",
+        "artist": "椎名もた",
         "start": 711
       },
       {
@@ -52351,7 +51897,7 @@
       },
       {
         "title": "Prayer  X",
-        "artist": "King Gnu",
+        "artist": "うにまろ",
         "start": 1440
       },
       {
@@ -52416,7 +51962,7 @@
       },
       {
         "title": "東京テディベア",
-        "artist": "+α/あるふぁきゅん。",
+        "artist": "Neru, おればななP",
         "start": 4475
       },
       {
@@ -52426,7 +51972,7 @@
       },
       {
         "title": "スイートマジック",
-        "artist": "ろん",
+        "artist": "じゃんきー",
         "start": 4876
       },
       {
@@ -52451,7 +51997,7 @@
       },
       {
         "title": "右肩の蝶",
-        "artist": "めいちゃん",
+        "artist": "のりぴー",
         "start": 6045
       },
       {
@@ -52530,7 +52076,7 @@
       },
       {
         "title": "サムライハート（みどりのことだから銀魂やろなぁ…）（みどりのことだからSPYAIRやろなぁ…）",
-        "artist": "SPYAIR",
+        "artist": "아피넴",
         "start": 644
       },
       {
@@ -53234,7 +52780,7 @@
       },
       {
         "title": "嵐の中で輝いて",
-        "artist": "米倉千尋",
+        "artist": "合唱団P",
         "start": 1907
       },
       {
@@ -53279,7 +52825,7 @@
       },
       {
         "title": "そのままの君でいて",
-        "artist": "岡本真夜",
+        "artist": "7na*",
         "start": 3434
       },
       {
@@ -53329,7 +52875,7 @@
       },
       {
         "title": "IN MY DREAM",
-        "artist": "VocaPanda",
+        "artist": "七五三",
         "start": 5028
       },
       {
@@ -53449,7 +52995,8 @@
     ],
     "keywords": [
       "オリジナル曲",
-      "歌動画"
+      "歌動画",
+      "緑仙-It'sLie"
     ],
     "tags": [],
     "songs": [
@@ -53843,7 +53390,7 @@
       },
       {
         "title": "フラジール 【2019.06.30】",
-        "artist": "ぬゆり",
+        "artist": "椎名もた",
         "start": 3577
       },
       {
@@ -53853,7 +53400,7 @@
       },
       {
         "title": "蜜ノ味 【2020.05.26】",
-        "artist": "",
+        "artist": "Rain Drops",
         "start": 4062
       },
       {
@@ -54207,7 +53754,7 @@
       },
       {
         "title": "Black diamond",
-        "artist": "DOUBLE & 安室奈美恵",
+        "artist": "DAISUKE",
         "start": 2747
       },
       {
@@ -55185,7 +54732,7 @@
     "songs": [
       {
         "title": "Flowing, Walking",
-        "artist": "",
+        "artist": "Rain Drops",
         "start": 0
       }
     ]
@@ -56657,28 +56204,6 @@
     "songs": []
   },
   {
-    "youtubeId": "SdTExfobtBA",
-    "title": "緑仙 1st EP「It'sLie」クロスフェード (2021.2.14 On Sale)",
-    "channel": "緑仙 / Ryushen",
-    "date": "2021-02-13",
-    "thumbnail": "https://i.ytimg.com/vi/SdTExfobtBA/mqdefault.jpg",
-    "category": [
-      "歌動画"
-    ],
-    "keywords": [
-      "オリジナル曲",
-      "歌動画"
-    ],
-    "tags": [],
-    "songs": [
-      {
-        "title": "配信中",
-        "artist": "",
-        "start": 0
-      }
-    ]
-  },
-  {
     "youtubeId": "JnKCPwTRKaQ",
     "title": "【 #うごけないおれたち図鑑​ 】第３回：舞元さんと！足つぼ大縄跳び勝負！？【にじさんじ/緑仙・星川サラ・葉加瀬冬雪】",
     "channel": "星川サラ / Sara Hoshikawa",
@@ -57638,7 +57163,8 @@
     ],
     "keywords": [
       "オリジナル曲",
-      "歌動画"
+      "歌動画",
+      "緑仙-It'sLie"
     ],
     "tags": [],
     "songs": [
@@ -57676,9 +57202,11 @@
     ],
     "keywords": [
       "Rain Drops",
+      "Rain Drops-オントロジー",
       "える",
       "オリジナル曲",
       "ジョー・力一",
+      "リリース",
       "三枝明那",
       "歌動画",
       "童田明治",
@@ -58009,8 +57537,8 @@
     "tags": [],
     "songs": [
       {
-        "title": "【海外の反応】理不尽すぎる日本語にブチギレ",
-        "artist": "発狂する外国人ライバーまとめ【森カリオペ／アルバーン・ノックス／FUWAMOCO／サニー・ブリスコー／古石ビジュ―／ホロライブ／にじさんじ／切り抜き】",
+        "title": "【社長モノマネ】高い店にゴハンへ行って高い水を出された話３人の視点まとめ【にじさんじ切り抜き",
+        "artist": "社築・加賀美ハヤト・緑仙】【非公式ぷちさんじ・漫画】",
         "start": 0
       }
     ]
@@ -58185,34 +57713,13 @@
     ],
     "keywords": [
       "オリジナル曲",
-      "歌動画"
+      "歌動画",
+      "緑仙-It'sLie"
     ],
     "tags": [],
     "songs": [
       {
         "title": "Welcome☆Greeny night",
-        "artist": "緑仙",
-        "start": 0
-      }
-    ]
-  },
-  {
-    "youtubeId": "Yw_x4BwzzGk",
-    "title": "【MV】エヴァーグリーン 2020 ver. / 緑仙",
-    "channel": "緑仙 / Ryushen",
-    "date": "2020-10-27",
-    "thumbnail": "https://i.ytimg.com/vi/Yw_x4BwzzGk/mqdefault.jpg",
-    "category": [
-      "歌動画"
-    ],
-    "keywords": [
-      "オリジナル曲",
-      "歌動画"
-    ],
-    "tags": [],
-    "songs": [
-      {
-        "title": "エヴァーグリーン 2020 ver.",
         "artist": "緑仙",
         "start": 0
       }
@@ -58293,9 +57800,11 @@
     ],
     "keywords": [
       "Rain Drops",
+      "Rain Drops-バイオグラフィ",
       "える",
       "オリジナル曲",
       "ジョー・力一",
+      "リリース",
       "三枝明那",
       "歌動画",
       "童田明治",
@@ -60921,7 +60430,7 @@
       },
       {
         "title": "夜明けと蛍",
-        "artist": "n-buna",
+        "artist": "ナブナ",
         "start": 508
       },
       {
@@ -61063,7 +60572,8 @@
     ],
     "keywords": [
       "オリジナル曲",
-      "歌動画"
+      "歌動画",
+      "緑仙-It'sLie"
     ],
     "tags": [],
     "songs": [
@@ -61333,9 +60843,11 @@
     ],
     "keywords": [
       "Rain Drops",
+      "Rain Drops-シナスタジア",
       "える",
       "オリジナル曲",
       "ジョー・力一",
+      "リリース",
       "三枝明那",
       "歌動画",
       "童田明治",
@@ -62110,7 +61622,8 @@
     ],
     "keywords": [
       "オリジナル曲",
-      "歌動画"
+      "歌動画",
+      "緑仙-It'sLie"
     ],
     "tags": [],
     "songs": [
@@ -62191,9 +61704,11 @@
     ],
     "keywords": [
       "Rain Drops",
+      "Rain Drops-シナスタジア",
       "える",
       "オリジナル曲",
       "ジョー・力一",
+      "リリース",
       "三枝明那",
       "歌動画",
       "童田明治",
@@ -62578,7 +62093,8 @@
     ],
     "keywords": [
       "オリジナル曲",
-      "歌動画"
+      "歌動画",
+      "緑仙-It'sLie"
     ],
     "tags": [],
     "songs": [
@@ -62951,31 +62467,6 @@
     ],
     "tags": [],
     "songs": []
-  },
-  {
-    "youtubeId": "7nzeZYlZVFs",
-    "title": "【MV】P.F.M.  / le jouet",
-    "channel": "緑仙 / Ryushen",
-    "date": "2020-03-14",
-    "thumbnail": "https://i.ytimg.com/vi/7nzeZYlZVFs/mqdefault.jpg",
-    "category": [
-      "歌動画"
-    ],
-    "keywords": [
-      "le jouet",
-      "オリジナル曲",
-      "加賀美ハヤト",
-      "夢追翔",
-      "歌動画"
-    ],
-    "tags": [],
-    "songs": [
-      {
-        "title": "P.F.M.",
-        "artist": "le jouet",
-        "start": 0
-      }
-    ]
   },
   {
     "youtubeId": "OabudG3xvdU",
@@ -64779,12 +64270,12 @@
       },
       {
         "title": "白日",
-        "artist": "King Gnu",
+        "artist": "澤田空海理",
         "start": 702
       },
       {
         "title": "Pretender",
-        "artist": "Official髭男dism",
+        "artist": "DolphinE",
         "start": 1067
       },
       {
@@ -65059,7 +64550,7 @@
       },
       {
         "title": "ポワゾンKISS",
-        "artist": "QUARTET NIGHT",
+        "artist": "",
         "start": 3848
       },
       {
@@ -65650,7 +65141,7 @@
     "songs": [
       {
         "title": "フラジール",
-        "artist": "ぬゆり",
+        "artist": "椎名もた",
         "start": 186
       },
       {
@@ -65836,7 +65327,7 @@
       },
       {
         "title": "白日",
-        "artist": "King Gnu",
+        "artist": "澤田空海理",
         "start": 1041
       },
       {
@@ -65920,28 +65411,6 @@
     ],
     "tags": [],
     "songs": []
-  },
-  {
-    "youtubeId": "D9s7Bdpc1-8",
-    "title": "【MV】エヴァーグリーン / 緑仙",
-    "channel": "緑仙 / Ryushen",
-    "date": "2019-11-22",
-    "thumbnail": "https://i.ytimg.com/vi/D9s7Bdpc1-8/mqdefault.jpg",
-    "category": [
-      "歌動画"
-    ],
-    "keywords": [
-      "オリジナル曲",
-      "歌動画"
-    ],
-    "tags": [],
-    "songs": [
-      {
-        "title": "エヴァーグリーン",
-        "artist": "緑仙",
-        "start": 0
-      }
-    ]
   },
   {
     "youtubeId": "5Ec0SFw0agw",
@@ -66555,7 +66024,7 @@
       },
       {
         "title": "ファントムペイン",
-        "artist": "Royal Scandal",
+        "artist": "奏音69, n.k, Royal Scandal",
         "start": 6796
       },
       {
@@ -67449,12 +66918,12 @@
       },
       {
         "title": "右肩の蝶",
-        "artist": "めいちゃん",
+        "artist": "のりぴー",
         "start": 1395
       },
       {
         "title": "ファントムペイン",
-        "artist": "Royal Scandal",
+        "artist": "奏音69, n.k, Royal Scandal",
         "start": 1720
       },
       {
@@ -67489,7 +66958,7 @@
       },
       {
         "title": "スイートマジック",
-        "artist": "ろん",
+        "artist": "じゃんきー",
         "start": 3615
       },
       {
@@ -67645,7 +67114,7 @@
       },
       {
         "title": "カサブランカ ダンディ",
-        "artist": "沢田研二",
+        "artist": "",
         "start": 3925
       },
       {
@@ -69477,7 +68946,7 @@
       },
       {
         "title": "恋のフーガ",
-        "artist": "ザ・ピーナッツ",
+        "artist": "liure",
         "start": 1108
       },
       {
@@ -69492,7 +68961,7 @@
       },
       {
         "title": "カサブランカ・ダンディ",
-        "artist": "沢田研二",
+        "artist": "",
         "start": 1655
       },
       {
@@ -69502,12 +68971,12 @@
       },
       {
         "title": "寂しい熱帯魚",
-        "artist": "Akusa",
+        "artist": "",
         "start": 2290
       },
       {
         "title": "雨にキッスの花束を",
-        "artist": "今井美樹",
+        "artist": "スペースP",
         "start": 2575
       },
       {
@@ -69517,7 +68986,7 @@
       },
       {
         "title": "夏にご用心",
-        "artist": "桜田淳子",
+        "artist": "",
         "start": 3134
       },
       {
@@ -70483,7 +69952,7 @@
       },
       {
         "title": "サリシノハラ",
-        "artist": "りぶ",
+        "artist": "みきとP",
         "start": 468
       },
       {
@@ -70779,7 +70248,7 @@
       },
       {
         "title": "夏にご用心",
-        "artist": "桜田淳子",
+        "artist": "",
         "start": 5867
       },
       {
@@ -70892,12 +70361,12 @@
       },
       {
         "title": "東京テディベア",
-        "artist": "+α/あるふぁきゅん。",
+        "artist": "Neru, おればななP",
         "start": 995
       },
       {
         "title": "東京テディベア (+3)",
-        "artist": "+α/あるふぁきゅん。",
+        "artist": "Neru, おればななP",
         "start": 1095
       },
       {
@@ -70922,7 +70391,7 @@
       },
       {
         "title": "Prayer X",
-        "artist": "King Gnu",
+        "artist": "うにまろ",
         "start": 2394
       },
       {
@@ -70937,12 +70406,12 @@
       },
       {
         "title": "ガランド",
-        "artist": "96猫",
+        "artist": "ピコン",
         "start": 3815
       },
       {
         "title": "デリヘル呼んだら君が来た",
-        "artist": "島爺",
+        "artist": "ナナホシ管弦楽団",
         "start": 4054
       },
       {
@@ -71033,7 +70502,7 @@
     "songs": [
       {
         "title": "白日",
-        "artist": "King Gnu",
+        "artist": "澤田空海理",
         "start": 389
       },
       {
@@ -71073,7 +70542,7 @@
       },
       {
         "title": "フラジール",
-        "artist": "ぬゆり",
+        "artist": "椎名もた",
         "start": 2069
       },
       {
@@ -71151,12 +70620,12 @@
       },
       {
         "title": "淋しい熱帯魚",
-        "artist": "Wink",
+        "artist": "しえろP",
         "start": 1745
       },
       {
         "title": "キャンディ・キャンディ",
-        "artist": "堀江美都子",
+        "artist": "legata",
         "start": 1893
       },
       {
@@ -71176,12 +70645,12 @@
       },
       {
         "title": "革命デュアリズム(T.M.Revolutionパート)",
-        "artist": "水樹奈々×T.M.Revolution",
+        "artist": "レフティーモンスターP, たるとP",
         "start": 2947
       },
       {
         "title": "革命デュアリズム",
-        "artist": "水樹奈々×T.M.Revolution",
+        "artist": "レフティーモンスターP, たるとP",
         "start": 3054
       },
       {
@@ -71283,7 +70752,7 @@
     "songs": [
       {
         "title": "白日",
-        "artist": "King Gnu",
+        "artist": "澤田空海理",
         "start": 352
       },
       {
@@ -71328,7 +70797,7 @@
       },
       {
         "title": "さよならミッドナイト",
-        "artist": "大柴広己",
+        "artist": "もじゃ, れるりり",
         "start": 2449
       },
       {
@@ -71338,7 +70807,7 @@
       },
       {
         "title": "ファントムペイン",
-        "artist": "Royal Scandal",
+        "artist": "奏音69, n.k, Royal Scandal",
         "start": 3045
       },
       {
@@ -71368,7 +70837,7 @@
       },
       {
         "title": "Ur-Style-",
-        "artist": "DATEKEN",
+        "artist": "Pandamo-nium",
         "start": 4600
       },
       {
@@ -71403,7 +70872,7 @@
       },
       {
         "title": "桜キッス",
-        "artist": "河辺千恵子",
+        "artist": "iuiuri",
         "start": 6364
       }
     ]
@@ -72119,7 +71588,7 @@
       },
       {
         "title": "嵐の中で輝いて",
-        "artist": "米倉千尋",
+        "artist": "合唱団P",
         "start": 4917
       },
       {
@@ -73235,7 +72704,7 @@
       },
       {
         "title": "ポワゾンKISS with 前野智昭",
-        "artist": "QUARTET NIGHT",
+        "artist": "",
         "start": 6942
       },
       {
@@ -74225,7 +73694,7 @@
       },
       {
         "title": "めぐりあい",
-        "artist": "井上大輔",
+        "artist": "はおう丸",
         "start": 4746
       },
       {
@@ -74280,17 +73749,17 @@
       },
       {
         "title": "Wild Flowers",
-        "artist": "岸尾だいすけ",
+        "artist": "フライゴンP",
         "start": 5850
       },
       {
         "title": "そのままの君でいて(機動警察パトレイバー)",
-        "artist": "岡本真夜",
+        "artist": "7na*",
         "start": 5942
       },
       {
         "title": "輝きは君の中に",
-        "artist": "鈴木結女",
+        "artist": "",
         "start": 6115
       },
       {
@@ -74315,7 +73784,7 @@
       },
       {
         "title": "特捜戦隊デカレンジャー",
-        "artist": "サイキックラバー",
+        "artist": "特撮ボカロチャンネル",
         "start": 6795
       },
       {
@@ -74330,7 +73799,7 @@
       },
       {
         "title": "電車かもしれない",
-        "artist": "macaroomと知久寿焼",
+        "artist": "SouthSoilHome",
         "start": 7250
       },
       {
@@ -74360,7 +73829,7 @@
       },
       {
         "title": "エジプトは領地を広げている",
-        "artist": "宝塚歌劇団・礼 真琴",
+        "artist": "",
         "start": 8395
       },
       {
@@ -74380,7 +73849,7 @@
       },
       {
         "title": "flamingo",
-        "artist": "米津玄師",
+        "artist": "DolphinE",
         "start": 8822
       }
     ]
@@ -74962,7 +74431,7 @@
       },
       {
         "title": "救急戦隊ゴーゴーファイブ",
-        "artist": "石原慎一",
+        "artist": "特撮ボカロチャンネル",
         "start": 1117
       },
       {
@@ -74972,7 +74441,7 @@
       },
       {
         "title": "特捜戦隊デカレンジャー",
-        "artist": "サイキックラバー",
+        "artist": "特撮ボカロチャンネル",
         "start": 1279
       },
       {
@@ -75142,7 +74611,7 @@
       },
       {
         "title": "キャンディ・キャンディ",
-        "artist": "堀江美都子",
+        "artist": "legata",
         "start": 4214
       },
       {
@@ -75247,7 +74716,7 @@
       },
       {
         "title": "Wild Flowers",
-        "artist": "岸尾だいすけ",
+        "artist": "フライゴンP",
         "start": 5715
       },
       {
@@ -75347,7 +74816,7 @@
       },
       {
         "title": "雨にキッスの花束を",
-        "artist": "今井美樹",
+        "artist": "スペースP",
         "start": 7665
       },
       {
@@ -75437,7 +74906,7 @@
       },
       {
         "title": "淋しい熱帯魚",
-        "artist": "Wink",
+        "artist": "しえろP",
         "start": 9252
       },
       {
@@ -75452,7 +74921,7 @@
       },
       {
         "title": "バレンタイン・キッス",
-        "artist": "織子",
+        "artist": "国生 さゆり",
         "start": 9526
       },
       {
@@ -75718,12 +75187,12 @@
       },
       {
         "title": "ドレミファロンド",
-        "artist": "40mP",
+        "artist": "40㍍P",
         "start": 2844
       },
       {
         "title": "シリョクケンサ",
-        "artist": "40mP",
+        "artist": "40㍍P",
         "start": 2924
       },
       {
@@ -75733,7 +75202,7 @@
       },
       {
         "title": "からくりピエロ",
-        "artist": "40mP",
+        "artist": "",
         "start": 3498
       },
       {
@@ -75873,7 +75342,7 @@
       },
       {
         "title": "え？あぁ、そう。",
-        "artist": "Vivid BAD SQUAD",
+        "artist": "蝶々P",
         "start": 14735
       },
       {
@@ -76379,7 +75848,7 @@
       },
       {
         "title": "イージュー★ライダー with えま★おうがすと",
-        "artist": "奥田民生",
+        "artist": "accord355",
         "start": 16649
       }
     ]
@@ -77020,7 +76489,7 @@
       },
       {
         "title": "蝶々結び",
-        "artist": "Aimer",
+        "artist": "桜庭とも",
         "start": 10171
       },
       {
@@ -77070,7 +76539,7 @@
       },
       {
         "title": "今夜はブギー・バック",
-        "artist": "小沢健二",
+        "artist": "mayrock",
         "start": 11906
       },
       {
@@ -77569,7 +77038,7 @@
       },
       {
         "title": "仮面ライダーBLACK",
-        "artist": "倉田てつを",
+        "artist": "高野麻里佳",
         "start": 3194
       },
       {
@@ -77584,12 +77053,12 @@
       },
       {
         "title": "さぁ",
-        "artist": "SURFACE",
+        "artist": "松田トキ",
         "start": 3315
       },
       {
         "title": "神様のヒマ潰し",
-        "artist": "GO!GO!7188",
+        "artist": "",
         "start": 3336
       },
       {
@@ -77599,7 +77068,7 @@
       },
       {
         "title": "人間が大好きなこわれた妖怪の唄",
-        "artist": "COOL&CREATE",
+        "artist": "rwm",
         "start": 3463
       },
       {
@@ -77629,7 +77098,7 @@
       },
       {
         "title": "革命デュアリズム",
-        "artist": "水樹奈々×T.M.Revolution",
+        "artist": "レフティーモンスターP, たるとP",
         "start": 3896
       },
       {
@@ -77649,7 +77118,7 @@
       },
       {
         "title": "嵐の中で輝いて",
-        "artist": "米倉千尋",
+        "artist": "合唱団P",
         "start": 4052
       },
       {
@@ -77694,7 +77163,7 @@
       },
       {
         "title": "サムライハート",
-        "artist": "SPYAIR",
+        "artist": "아피넴",
         "start": 4491
       },
       {
@@ -77714,7 +77183,7 @@
       },
       {
         "title": "シリョクケンサ",
-        "artist": "40mP",
+        "artist": "40㍍P",
         "start": 4605
       },
       {
@@ -77724,7 +77193,7 @@
       },
       {
         "title": "え？あぁ、そう。",
-        "artist": "Vivid BAD SQUAD",
+        "artist": "蝶々P",
         "start": 4628
       },
       {
@@ -77744,7 +77213,7 @@
       },
       {
         "title": "儚くも永久のカナシ",
-        "artist": "UVERworld",
+        "artist": "",
         "start": 4886
       },
       {
@@ -77759,12 +77228,12 @@
       },
       {
         "title": "本能",
-        "artist": "うどんゲルゲ",
+        "artist": "椎名林檎",
         "start": 4974
       },
       {
         "title": "Slayers 4 the future",
-        "artist": "林原めぐみ, 松本 保典, 緑川光 & 鈴木 真仁",
+        "artist": "",
         "start": 5047
       },
       {
@@ -77774,7 +77243,7 @@
       },
       {
         "title": "夜の踊り子",
-        "artist": "サカナクション",
+        "artist": "eevee音楽ストリーマー",
         "start": 5113
       },
       {
@@ -77784,12 +77253,12 @@
       },
       {
         "title": "蝶々結び",
-        "artist": "Aimer",
+        "artist": "桜庭とも",
         "start": 5175
       },
       {
         "title": "ヒプノシスマイク Division Battle Anthem",
-        "artist": "ヒプノシスマイク -D.R.B- (Division All Stars)",
+        "artist": "",
         "start": 5291
       },
       {
@@ -77804,7 +77273,7 @@
       },
       {
         "title": "元カレ殺ス",
-        "artist": "ゴールデンボンバー",
+        "artist": "",
         "start": 5428
       },
       {
@@ -77824,12 +77293,12 @@
       },
       {
         "title": "愛のメモリー",
-        "artist": "松崎しげる",
+        "artist": "宇宙的町",
         "start": 5620
       },
       {
         "title": "今夜はブギーバック",
-        "artist": "小沢健二",
+        "artist": "mayrock",
         "start": 5627
       },
       {
@@ -77844,7 +77313,7 @@
       },
       {
         "title": "デリヘル呼んだら君が来た",
-        "artist": "島爺",
+        "artist": "ナナホシ管弦楽団",
         "start": 5713
       },
       {
@@ -77864,7 +77333,7 @@
       },
       {
         "title": "唯一人",
-        "artist": "爆弾ジョニー",
+        "artist": "",
         "start": 5866
       },
       {
@@ -77874,7 +77343,7 @@
       },
       {
         "title": "愛のうた",
-        "artist": "倖田來未",
+        "artist": "みろんP",
         "start": 5952
       },
       {
@@ -77884,12 +77353,12 @@
       },
       {
         "title": "Magia",
-        "artist": "Kalafina",
+        "artist": "けいえむ",
         "start": 6040
       },
       {
         "title": "裏切りの夕焼け",
-        "artist": "シアターブルック",
+        "artist": "みくれれP",
         "start": 6070
       },
       {
@@ -77904,7 +77373,7 @@
       },
       {
         "title": "ルパン三世主題歌1",
-        "artist": "チャーリー コーセー",
+        "artist": "",
         "start": 6169
       },
       {
@@ -77914,7 +77383,7 @@
       },
       {
         "title": "助演女優症2",
-        "artist": "DAMカラオケ",
+        "artist": "",
         "start": 6293
       },
       {
@@ -77974,7 +77443,7 @@
       },
       {
         "title": "電車かもしれない",
-        "artist": "macaroomと知久寿焼",
+        "artist": "SouthSoilHome",
         "start": 6910
       },
       {
@@ -78024,7 +77493,7 @@
       },
       {
         "title": "東京テディベア",
-        "artist": "+α/あるふぁきゅん。",
+        "artist": "Neru, おればななP",
         "start": 7471
       },
       {
@@ -78099,7 +77568,7 @@
       },
       {
         "title": "愛、テキサス",
-        "artist": "歌っちゃ王",
+        "artist": "",
         "start": 8764
       },
       {
@@ -78109,12 +77578,12 @@
       },
       {
         "title": "ポワゾンKISS",
-        "artist": "QUARTET NIGHT",
+        "artist": "",
         "start": 9098
       },
       {
         "title": "IN MY DREAM",
-        "artist": "VocaPanda",
+        "artist": "七五三",
         "start": 9159
       },
       {
@@ -78379,7 +77848,7 @@
       },
       {
         "title": "輝きは君の中に",
-        "artist": "鈴木結女",
+        "artist": "",
         "start": 11402
       },
       {
@@ -78669,7 +78138,7 @@
       },
       {
         "title": "Black Diamond",
-        "artist": "DOUBLE & 安室奈美恵",
+        "artist": "DAISUKE",
         "start": 14322
       },
       {
@@ -78684,7 +78153,7 @@
       },
       {
         "title": "Journey through the Decade",
-        "artist": "GACKT",
+        "artist": "久城",
         "start": 14644
       },
       {
@@ -78704,12 +78173,12 @@
       },
       {
         "title": "特警ウインスペクター",
-        "artist": "宮内タカユキ",
+        "artist": "えんどりP",
         "start": 14987
       },
       {
         "title": "重甲ビーファイター",
-        "artist": "石原慎一",
+        "artist": "なーがいん",
         "start": 15087
       },
       {
@@ -78719,17 +78188,17 @@
       },
       {
         "title": "救急戦隊ゴーゴーファイブ",
-        "artist": "石原慎一",
+        "artist": "特撮ボカロチャンネル",
         "start": 15172
       },
       {
         "title": "牙狼 SAVIOR IN THE DARK",
-        "artist": "JAM Project",
+        "artist": "",
         "start": 15192
       },
       {
         "title": "一輪の花",
-        "artist": "HIGH AND MIGHTY COLOR",
+        "artist": "ふみP",
         "start": 15243
       },
       {
@@ -78744,12 +78213,12 @@
       },
       {
         "title": "ステップアップLOVE",
-        "artist": "DAOKO×岡村靖幸",
+        "artist": "",
         "start": 15381
       },
       {
         "title": "ぼくはくま",
-        "artist": "宇多田ヒカル",
+        "artist": "hiro",
         "start": 15401
       },
       {

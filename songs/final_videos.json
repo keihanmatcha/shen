@@ -1,5 +1,30 @@
 [
     {
+        "youtubeId": "7ARj_TzoweI",
+        "title": "ヤラララ / 緑仙 Cover",
+        "channel": "緑仙 / Ryushen",
+        "date": "2026-12-19",
+        "thumbnail": "https://i.ytimg.com/vi/7ARj_TzoweI/mqdefault.jpg",
+        "category": [
+            "歌動画"
+        ],
+        "keywords": [
+            "カバー曲",
+            "歌動画"
+        ],
+        "tags": [],
+        "songs": [
+            {
+                "title": "ヤラララ",
+                "artist": "緑仙",
+                "start": 0,
+                "tags": [
+                    "オリジナル"
+                ]
+            }
+        ]
+    },
+    {
         "youtubeId": "gGLdCD0CBYI",
         "title": "歌枠 ｜ 懐かし少女漫画作品を歌うカラオケ🐼💭",
         "channel": "緑仙 / Ryushen",
@@ -472,6 +497,313 @@
         "songs": []
     },
     {
+        "youtubeId": "h3M32HhvhUs",
+        "title": "【オフ歌枠】シェアハウスからカラオケ配信をお届けします🎤【ATELIER FLOSってなに？】",
+        "channel": "緑仙 / Ryushen",
+        "date": "2026-11-18",
+        "thumbnail": "https://i.ytimg.com/vi/h3M32HhvhUs/mqdefault.jpg",
+        "category": [
+            "歌配信"
+        ],
+        "keywords": [
+            "弦月藤士郎",
+            "歌配信",
+            "渚トラウト"
+        ],
+        "tags": [],
+        "songs": [
+            {
+                "title": "画面入り・ATELIER FLOSとは？",
+                "artist": "",
+                "start": 118,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "*ATELIER FLOSとは？*",
+                "artist": "",
+                "start": 132,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "ハラハラ＆こじハラ＆あとふろ誕生話",
+                "artist": "",
+                "start": 160,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "住人達のそれぞれの役割・担当",
+                "artist": "",
+                "start": 278,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "03号室の天真爛漫な彼女💎🍮",
+                "artist": "",
+                "start": 350,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "活動のコンセプト",
+                "artist": "",
+                "start": 370,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "住人達の生活スタイル",
+                "artist": "",
+                "start": 441,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "フィジカルアイドルが拳で開けた穴",
+                "artist": "",
+                "start": 521,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "ハッシュタグは「# あとふろ」",
+                "artist": "",
+                "start": 650,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "ハッシュタグを付けてツイートすると……？",
+                "artist": "",
+                "start": 776,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "インターネットは最悪",
+                "artist": "こじらせハラスメン",
+                "start": 866,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "アフターダーク",
+                "artist": "ASIAN KUNG-FU GENERATION",
+                "start": 1158,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "晴る",
+                "artist": "ヨルシカ",
+                "start": 1365,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "季節は次々死んでいく",
+                "artist": "amazarashi",
+                "start": 1651,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "鏡に恋して",
+                "artist": "礼賛",
+                "start": 2256,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "あなたに出会わなければ〜夏雪冬花〜",
+                "artist": "Aimer",
+                "start": 2494,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "バーベキューはしますか？",
+                "artist": "",
+                "start": 2848,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "春雷",
+                "artist": "米津玄師",
+                "start": 2867,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "活動頻度はどれくらい？",
+                "artist": "",
+                "start": 3154,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "若者のすべて",
+                "artist": "フジファブリック",
+                "start": 3168,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "SNOBBISM",
+                "artist": "Neru＆z’5",
+                "start": 3496,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "冬は好きですか？",
+                "artist": "",
+                "start": 3733,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "Fairytale,",
+                "artist": "buzzG",
+                "start": 3791,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "ラグトレイン",
+                "artist": "稲葉曇",
+                "start": 4112,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "部屋の間取り・イメージ図",
+                "artist": "",
+                "start": 4402,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "キッチンには調理器具がいっぱい",
+                "artist": "",
+                "start": 4462,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "ペテン師が笑う頃に",
+                "artist": "majiko",
+                "start": 4532,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "盛れた自撮りも軽率に投稿(フースーヤと儚い女)",
+                "artist": "",
+                "start": 4745,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "明日晴れるかな",
+                "artist": "桑田佳祐",
+                "start": 4820,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "また泣く🐟🍴＆₹˝ｬʓ🎻🛵＆おかん🐼 with 弦月藤士郎,文野環,渚トラウト",
+                "artist": "",
+                "start": 5129,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "フラジール",
+                "artist": "ぬゆり",
+                "start": 5177,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "ファンアートタグは「# あとふろ + # あーとふろ」を両方付ける",
+                "artist": "",
+                "start": 5446,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "月が綺麗ねと言われたい！",
+                "artist": "柿崎ユウタ",
+                "start": 5539,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "ファンマークは「☘️🏡」、ファンネームは「となりえさん」",
+                "artist": "",
+                "start": 5689,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "3人のメガネ動画収録話",
+                "artist": "",
+                "start": 6350,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "全力ブーメラン",
+                "artist": "こじらせハラスメント",
+                "start": 6600,
+                "tags": [
+                    "オリジナル",
+                    "こじらせハラスメント"
+                ]
+            }
+        ]
+    },
+    {
         "youtubeId": "DoVjyqpA5l4",
         "title": "おいで、七次元生徒会 #七次元生徒会 ！『 #七次元回廊 』収録",
         "channel": "七次元生徒会",
@@ -512,6 +844,7 @@
             "歌動画"
         ],
         "keywords": [
+            "カバー曲",
             "樋口楓",
             "歌動画",
             "鷹嶺ルイ"
@@ -921,7 +1254,17 @@
             "踊り動画"
         ],
         "tags": [],
-        "songs": []
+        "songs": [
+            {
+                "title": "にじたうんでまちあわせ",
+                "artist": "にじさんじ \\u0026 シェリン・バーガンディ",
+                "start": 0,
+                "tags": [
+                    "オリジナル",
+                    "にじさんじ"
+                ]
+            }
+        ]
     },
     {
         "youtubeId": "_iiTXK7Ztpw",
@@ -1332,116 +1675,6 @@
         ]
     },
     {
-        "youtubeId": "_Fk8b85h7fQ",
-        "title": "【全曲試聴動画】七次元生徒会！ 『七次元回廊』2026/11/11(水)発売【XFD】",
-        "channel": "七次元生徒会",
-        "date": "2026-10-20",
-        "thumbnail": "https://i.ytimg.com/vi/_Fk8b85h7fQ/mqdefault.jpg",
-        "category": [
-            "歌配信"
-        ],
-        "keywords": [
-            "レオス・ヴィンセント",
-            "七次元生徒会",
-            "三枝明那",
-            "叶",
-            "周央サンゴ",
-            "樋口楓",
-            "歌配信"
-        ],
-        "tags": [],
-        "songs": [
-            {
-                "title": "トゥルーエンドは誰の夢？",
-                "artist": "",
-                "start": 15,
-                "tags": [
-                    "カバー"
-                ]
-            },
-            {
-                "title": "叡智よ、爆ぜろ　〜レオス・ヴィンセントの行進〜",
-                "artist": "",
-                "start": 54,
-                "tags": [
-                    "カバー"
-                ]
-            },
-            {
-                "title": "永久不可逆ディストピア",
-                "artist": "",
-                "start": 87,
-                "tags": [
-                    "カバー"
-                ]
-            },
-            {
-                "title": "ねぇ、このまま",
-                "artist": "",
-                "start": 122,
-                "tags": [
-                    "カバー"
-                ]
-            },
-            {
-                "title": "オンリー愛",
-                "artist": "",
-                "start": 166,
-                "tags": [
-                    "カバー"
-                ]
-            },
-            {
-                "title": "あなたの声を聞かせて",
-                "artist": "",
-                "start": 200,
-                "tags": [
-                    "カバー"
-                ]
-            },
-            {
-                "title": "おいで、七次元生徒会",
-                "artist": "",
-                "start": 229,
-                "tags": [
-                    "カバー"
-                ]
-            },
-            {
-                "title": "SEVEN-TOGETHER!",
-                "artist": "",
-                "start": 270,
-                "tags": [
-                    "カバー"
-                ]
-            },
-            {
-                "title": "カーテンコールは生徒会のあとで！",
-                "artist": "",
-                "start": 292,
-                "tags": [
-                    "カバー"
-                ]
-            },
-            {
-                "title": "START",
-                "artist": "オワタP",
-                "start": 1020,
-                "tags": [
-                    "カバー"
-                ]
-            },
-            {
-                "title": "会場",
-                "artist": "ぴあアリーナMM",
-                "start": 1080,
-                "tags": [
-                    "カバー"
-                ]
-            }
-        ]
-    },
-    {
         "youtubeId": "wQk5h-tCT7U",
         "title": "歌枠 ｜ メロい曲を歌っていくカラオケ配信🐼💭",
         "channel": "緑仙 / Ryushen",
@@ -1587,6 +1820,117 @@
         ]
     },
     {
+        "youtubeId": "_Fk8b85h7fQ",
+        "title": "【全曲試聴動画】七次元生徒会！ 『七次元回廊』2026/11/11(水)発売【XFD】",
+        "channel": "七次元生徒会",
+        "date": "2026-10-20",
+        "thumbnail": "https://i.ytimg.com/vi/_Fk8b85h7fQ/mqdefault.jpg",
+        "category": [
+            "歌配信"
+        ],
+        "keywords": [
+            "レオス・ヴィンセント",
+            "七次元生徒会",
+            "三枝明那",
+            "叶",
+            "周央サンゴ",
+            "樋口楓",
+            "歌配信"
+        ],
+        "tags": [],
+        "songs": [
+            {
+                "title": "トゥルーエンドは誰の夢？",
+                "artist": "",
+                "start": 15,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "叡智よ、爆ぜろ　〜レオス・ヴィンセントの行進〜",
+                "artist": "",
+                "start": 54,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "永久不可逆ディストピア",
+                "artist": "",
+                "start": 87,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "ねぇ、このまま",
+                "artist": "七次元生徒会!",
+                "start": 122,
+                "tags": [
+                    "七次元生徒会",
+                    "オリジナル"
+                ]
+            },
+            {
+                "title": "オンリー愛",
+                "artist": "",
+                "start": 166,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "あなたの声を聞かせて",
+                "artist": "",
+                "start": 200,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "おいで、七次元生徒会",
+                "artist": "",
+                "start": 229,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "SEVEN-TOGETHER!",
+                "artist": "",
+                "start": 270,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "カーテンコールは生徒会のあとで！",
+                "artist": "",
+                "start": 292,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "START",
+                "artist": "オワタP",
+                "start": 1020,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "会場",
+                "artist": "ぴあアリーナMM",
+                "start": 1080,
+                "tags": [
+                    "カバー"
+                ]
+            }
+        ]
+    },
+    {
         "youtubeId": "scZd7VJvGNs",
         "title": "1925 / 緑仙 Cover",
         "channel": "緑仙 / Ryushen",
@@ -1723,6 +2067,7 @@
             "歌動画"
         ],
         "keywords": [
+            "カバー曲",
             "歌動画",
             "歌衣メイカ"
         ],
@@ -1737,6 +2082,51 @@
                 ]
             }
         ]
+    },
+    {
+        "youtubeId": "0Xt9PluqFaI",
+        "title": "ザムザをVtuberが歌ってみた",
+        "channel": "緑仙 / Ryushen",
+        "date": "2026-09-17",
+        "thumbnail": "https://i.ytimg.com/vi/0Xt9PluqFaI/mqdefault.jpg",
+        "category": [
+            "歌動画"
+        ],
+        "keywords": [
+            "歌動画"
+        ],
+        "tags": [],
+        "songs": []
+    },
+    {
+        "youtubeId": "Mc0Khvq1xvg",
+        "title": "もう恋なんてしないをVtuberが歌ってみた",
+        "channel": "緑仙 / Ryushen",
+        "date": "2026-09-16",
+        "thumbnail": "https://i.ytimg.com/vi/Mc0Khvq1xvg/mqdefault.jpg",
+        "category": [
+            "歌動画"
+        ],
+        "keywords": [
+            "歌動画"
+        ],
+        "tags": [],
+        "songs": []
+    },
+    {
+        "youtubeId": "C6un-V2f3so",
+        "title": "ダンス・デカダンスをVtuberが歌ってみた",
+        "channel": "緑仙 / Ryushen",
+        "date": "2026-09-15",
+        "thumbnail": "https://i.ytimg.com/vi/C6un-V2f3so/mqdefault.jpg",
+        "category": [
+            "歌動画"
+        ],
+        "keywords": [
+            "歌動画"
+        ],
+        "tags": [],
+        "songs": []
     },
     {
         "youtubeId": "_HngCyBJtT0",
@@ -2007,22 +2397,6 @@
         ]
     },
     {
-        "youtubeId": "-hqbTT_4qOY",
-        "title": "【踊ってみた】緑仙先輩と 罪と罰と雨とキス 踊ってみた🐼❤️‍🔥｜緑仙/レイン・パターソン",
-        "channel": "レイン・パターソン／Lain Paterson【にじさんじ】",
-        "date": "2026-09-08",
-        "thumbnail": "https://i.ytimg.com/vi/-hqbTT_4qOY/mqdefault.jpg",
-        "category": [
-            "踊り動画"
-        ],
-        "keywords": [
-            "レイン・パターソン",
-            "踊り動画"
-        ],
-        "tags": [],
-        "songs": []
-    },
-    {
         "youtubeId": "aHrZ6WNiV88",
         "title": "歌枠 ｜ 懐かしのロボットアニメソングを歌いまくります🐼💭",
         "channel": "緑仙 / Ryushen",
@@ -2237,6 +2611,22 @@
                 ]
             }
         ]
+    },
+    {
+        "youtubeId": "-hqbTT_4qOY",
+        "title": "【踊ってみた】緑仙先輩と 罪と罰と雨とキス 踊ってみた🐼❤️‍🔥｜緑仙/レイン・パターソン",
+        "channel": "レイン・パターソン／Lain Paterson【にじさんじ】",
+        "date": "2026-09-08",
+        "thumbnail": "https://i.ytimg.com/vi/-hqbTT_4qOY/mqdefault.jpg",
+        "category": [
+            "踊り動画"
+        ],
+        "keywords": [
+            "レイン・パターソン",
+            "踊り動画"
+        ],
+        "tags": [],
+        "songs": []
     },
     {
         "youtubeId": "QlaGDL69HjY",
@@ -2673,21 +3063,6 @@
         ]
     },
     {
-        "youtubeId": "sjDMjE_XfVI",
-        "title": "結婚しましょう",
-        "channel": "緑仙 / Ryushen",
-        "date": "2026-08-23",
-        "thumbnail": "https://i.ytimg.com/vi/sjDMjE_XfVI/mqdefault.jpg",
-        "category": [
-            "歌動画"
-        ],
-        "keywords": [
-            "歌動画"
-        ],
-        "tags": [],
-        "songs": []
-    },
-    {
         "youtubeId": "V1jBiCaK5tg",
         "title": "歌枠 ｜ 女性ボーカルを歌いあげます、朝なのに🐼💭",
         "channel": "緑仙 / Ryushen",
@@ -2814,6 +3189,21 @@
                 ]
             }
         ]
+    },
+    {
+        "youtubeId": "sjDMjE_XfVI",
+        "title": "結婚しましょう",
+        "channel": "緑仙 / Ryushen",
+        "date": "2026-08-23",
+        "thumbnail": "https://i.ytimg.com/vi/sjDMjE_XfVI/mqdefault.jpg",
+        "category": [
+            "歌動画"
+        ],
+        "keywords": [
+            "歌動画"
+        ],
+        "tags": [],
+        "songs": []
     },
     {
         "youtubeId": "wmz7SN1sFmY",
@@ -3020,118 +3410,6 @@
         ]
     },
     {
-        "youtubeId": "Wl8q6ezHzX4",
-        "title": "歌枠 ｜季節を感じる歌をたくさん歌います、おはよ～🌞🐼💭",
-        "channel": "緑仙 / Ryushen",
-        "date": "2026-08-17",
-        "thumbnail": "https://i.ytimg.com/vi/Wl8q6ezHzX4/mqdefault.jpg",
-        "category": [
-            "歌配信"
-        ],
-        "keywords": [
-            "歌配信"
-        ],
-        "tags": [],
-        "songs": [
-            {
-                "title": "なんでもないよ、",
-                "artist": "マカロニえんぴつ",
-                "start": 727,
-                "tags": [
-                    "カバー"
-                ]
-            },
-            {
-                "title": "瞳をとじて",
-                "artist": "平井堅",
-                "start": 955,
-                "tags": [
-                    "カバー"
-                ]
-            },
-            {
-                "title": "粉雪",
-                "artist": "レミオロメン",
-                "start": 1296,
-                "tags": [
-                    "カバー"
-                ]
-            },
-            {
-                "title": "ゴールデンタイムラバー",
-                "artist": "スキマスイッチ",
-                "start": 1618,
-                "tags": [
-                    "カバー"
-                ]
-            },
-            {
-                "title": "僕のこと",
-                "artist": "Mrs. GREEN APPLE",
-                "start": 1952,
-                "tags": [
-                    "カバー"
-                ]
-            },
-            {
-                "title": "気まぐれロマンティック",
-                "artist": "いきものがかり",
-                "start": 3265,
-                "tags": [
-                    "カバー"
-                ]
-            },
-            {
-                "title": "SAKURA",
-                "artist": "いきものがかり",
-                "start": 3509,
-                "tags": [
-                    "カバー"
-                ]
-            },
-            {
-                "title": "車輪の唄",
-                "artist": "BUMP OF CHICKEN",
-                "start": 3864,
-                "tags": [
-                    "カバー"
-                ]
-            },
-            {
-                "title": "真っ赤な空を見ただろうか",
-                "artist": "BUMP OF CHICKEN",
-                "start": 4131,
-                "tags": [
-                    "カバー"
-                ]
-            },
-            {
-                "title": "Rolling star",
-                "artist": "YUI",
-                "start": 5611,
-                "tags": [
-                    "カバー"
-                ]
-            },
-            {
-                "title": "君と夏フェス",
-                "artist": "SHISHAMO",
-                "start": 5798,
-                "tags": [
-                    "カバー"
-                ]
-            },
-            {
-                "title": "空も飛べるはず",
-                "artist": "スピッツ",
-                "start": 6347,
-                "tags": [
-                    "カバー"
-                ]
-            }
-        ]
-    },
-    {
         "youtubeId": "-tplhu_nV6w",
         "title": "歌枠 ｜ ノンストップでボカロを歌いまくります🎤🐼💭",
         "channel": "緑仙 / Ryushen",
@@ -3268,6 +3546,118 @@
         ]
     },
     {
+        "youtubeId": "Wl8q6ezHzX4",
+        "title": "歌枠 ｜季節を感じる歌をたくさん歌います、おはよ～🌞🐼💭",
+        "channel": "緑仙 / Ryushen",
+        "date": "2026-08-17",
+        "thumbnail": "https://i.ytimg.com/vi/Wl8q6ezHzX4/mqdefault.jpg",
+        "category": [
+            "歌配信"
+        ],
+        "keywords": [
+            "歌配信"
+        ],
+        "tags": [],
+        "songs": [
+            {
+                "title": "なんでもないよ、",
+                "artist": "マカロニえんぴつ",
+                "start": 727,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "瞳をとじて",
+                "artist": "平井堅",
+                "start": 955,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "粉雪",
+                "artist": "レミオロメン",
+                "start": 1296,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "ゴールデンタイムラバー",
+                "artist": "スキマスイッチ",
+                "start": 1618,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "僕のこと",
+                "artist": "Mrs. GREEN APPLE",
+                "start": 1952,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "気まぐれロマンティック",
+                "artist": "いきものがかり",
+                "start": 3265,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "SAKURA",
+                "artist": "いきものがかり",
+                "start": 3509,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "車輪の唄",
+                "artist": "BUMP OF CHICKEN",
+                "start": 3864,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "真っ赤な空を見ただろうか",
+                "artist": "BUMP OF CHICKEN",
+                "start": 4131,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "Rolling star",
+                "artist": "YUI",
+                "start": 5611,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "君と夏フェス",
+                "artist": "SHISHAMO",
+                "start": 5798,
+                "tags": [
+                    "カバー"
+                ]
+            },
+            {
+                "title": "空も飛べるはず",
+                "artist": "スピッツ",
+                "start": 6347,
+                "tags": [
+                    "カバー"
+                ]
+            }
+        ]
+    },
+    {
         "youtubeId": "U2uVhaLjlTk",
         "title": "うー",
         "channel": "緑仙 / Ryushen",
@@ -3280,7 +3670,16 @@
             "踊り動画"
         ],
         "tags": [],
-        "songs": []
+        "songs": [
+            {
+                "title": "熱帯夜",
+                "artist": "RIP SLYME",
+                "start": 0,
+                "tags": [
+                    "カバー"
+                ]
+            }
+        ]
     },
     {
         "youtubeId": "siHt_6FEAT4",
@@ -3506,34 +3905,6 @@
         ]
     },
     {
-        "youtubeId": "DOGAwEmMSXU",
-        "title": "私なんて、イイんじゃない？ #girlfriend  #avrillavigne",
-        "channel": "七次元生徒会",
-        "date": "2026-08-08",
-        "thumbnail": "https://i.ytimg.com/vi/DOGAwEmMSXU/mqdefault.jpg",
-        "category": [
-            "踊り動画"
-        ],
-        "keywords": [
-            "レオス・ヴィンセント",
-            "七次元生徒会",
-            "三枝明那",
-            "叶",
-            "周央サンゴ",
-            "樋口楓"
-        ],
-        "songs": [
-            {
-                "title": "Girlfriend",
-                "artist": "Avril Lavigne",
-                "start": 0,
-                "tags": [
-                    "カバー"
-                ]
-            }
-        ]
-    },
-    {
         "youtubeId": "qWf1qcm23d4",
         "title": "駄菓子屋商売 / 緑仙 Cover",
         "channel": "緑仙 / Ryushen",
@@ -3558,11 +3929,11 @@
         ]
     },
     {
-        "youtubeId": "VG3JoVorfDY",
-        "title": "道を譲りすぎて新宝島になってる人を発見",
+        "youtubeId": "DOGAwEmMSXU",
+        "title": "私なんて、イイんじゃない？ #girlfriend  #avrillavigne",
         "channel": "七次元生徒会",
-        "date": "2026-08-03",
-        "thumbnail": "https://i.ytimg.com/vi/VG3JoVorfDY/mqdefault.jpg",
+        "date": "2026-08-08",
+        "thumbnail": "https://i.ytimg.com/vi/DOGAwEmMSXU/mqdefault.jpg",
         "category": [
             "踊り動画"
         ],
@@ -3576,8 +3947,8 @@
         ],
         "songs": [
             {
-                "title": "新宝島",
-                "artist": "サカナクション",
+                "title": "Girlfriend",
+                "artist": "Avril Lavigne",
                 "start": 0,
                 "tags": [
                     "カバー"
@@ -3675,6 +4046,34 @@
                 "title": "変わらないもの",
                 "artist": "奥華子",
                 "start": 3408,
+                "tags": [
+                    "カバー"
+                ]
+            }
+        ]
+    },
+    {
+        "youtubeId": "VG3JoVorfDY",
+        "title": "道を譲りすぎて新宝島になってる人を発見",
+        "channel": "七次元生徒会",
+        "date": "2026-08-03",
+        "thumbnail": "https://i.ytimg.com/vi/VG3JoVorfDY/mqdefault.jpg",
+        "category": [
+            "踊り動画"
+        ],
+        "keywords": [
+            "レオス・ヴィンセント",
+            "七次元生徒会",
+            "三枝明那",
+            "叶",
+            "周央サンゴ",
+            "樋口楓"
+        ],
+        "songs": [
+            {
+                "title": "新宝島",
+                "artist": "サカナクション",
+                "start": 0,
                 "tags": [
                     "カバー"
                 ]
@@ -4969,6 +5368,30 @@
         ]
     },
     {
+        "youtubeId": "SuS23yoRKJY",
+        "title": "もう恋なんてしない / 緑仙 Cover",
+        "channel": "緑仙 / Ryushen",
+        "date": "2026-06-28",
+        "thumbnail": "https://i.ytimg.com/vi/SuS23yoRKJY/mqdefault.jpg",
+        "category": [
+            "歌動画"
+        ],
+        "keywords": [
+            "カバー曲",
+            "歌動画"
+        ],
+        "songs": [
+            {
+                "title": "もう恋なんてしない",
+                "artist": "槇原敬之",
+                "start": 0,
+                "tags": [
+                    "カバー"
+                ]
+            }
+        ]
+    },
+    {
         "youtubeId": "GmBkxMRlr6I",
         "title": "キュートかもしれない！",
         "channel": "緑仙 / Ryushen",
@@ -4991,30 +5414,6 @@
             {
                 "title": "キュートなキューたい",
                 "artist": "CUTIE STREET",
-                "start": 0,
-                "tags": [
-                    "カバー"
-                ]
-            }
-        ]
-    },
-    {
-        "youtubeId": "SuS23yoRKJY",
-        "title": "もう恋なんてしない / 緑仙 Cover",
-        "channel": "緑仙 / Ryushen",
-        "date": "2026-06-28",
-        "thumbnail": "https://i.ytimg.com/vi/SuS23yoRKJY/mqdefault.jpg",
-        "category": [
-            "歌動画"
-        ],
-        "keywords": [
-            "カバー曲",
-            "歌動画"
-        ],
-        "songs": [
-            {
-                "title": "もう恋なんてしない",
-                "artist": "槇原敬之",
                 "start": 0,
                 "tags": [
                     "カバー"
@@ -5084,21 +5483,6 @@
         ]
     },
     {
-        "youtubeId": "8kFx1TyN3t0",
-        "title": "女の子？",
-        "channel": "緑仙 / Ryushen",
-        "date": "2026-06-26",
-        "thumbnail": "https://i.ytimg.com/vi/8kFx1TyN3t0/mqdefault.jpg",
-        "category": [
-            "踊り動画"
-        ],
-        "keywords": [
-            "踊り動画"
-        ],
-        "tags": [],
-        "songs": []
-    },
-    {
         "youtubeId": "xl2Aq-E4kN8",
         "title": "【Music Video】機械仕掛けのワルツ / 緑仙",
         "channel": "緑仙 / Ryushen",
@@ -5122,6 +5506,30 @@
                 "start": 0,
                 "tags": [
                     "オリジナル"
+                ]
+            }
+        ]
+    },
+    {
+        "youtubeId": "8kFx1TyN3t0",
+        "title": "女の子？",
+        "channel": "緑仙 / Ryushen",
+        "date": "2026-06-26",
+        "thumbnail": "https://i.ytimg.com/vi/8kFx1TyN3t0/mqdefault.jpg",
+        "category": [
+            "踊り動画"
+        ],
+        "keywords": [
+            "踊り動画"
+        ],
+        "tags": [],
+        "songs": [
+            {
+                "title": "さよならいちごちゃん",
+                "artist": "Serani Poji",
+                "start": 0,
+                "tags": [
+                    "カバー"
                 ]
             }
         ]
@@ -5472,6 +5880,21 @@
                 ]
             }
         ]
+    },
+    {
+        "youtubeId": "JX8t2g3EBbM",
+        "title": "緑仙が「爆裂愛してる」を歌うと…？ #shorts #vtuber #歌ってみた #M!LK",
+        "channel": "緑仙 / Ryushen",
+        "date": "2026-06-09",
+        "thumbnail": "https://i.ytimg.com/vi/JX8t2g3EBbM/mqdefault.jpg",
+        "category": [
+            "歌動画"
+        ],
+        "keywords": [
+            "歌動画"
+        ],
+        "tags": [],
+        "songs": []
     },
     {
         "youtubeId": "1Du7Oc7StD0",
@@ -6916,8 +7339,8 @@
                 "artist": "Rain Drops",
                 "start": 98,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -6925,8 +7348,8 @@
                 "artist": "Rain Drops",
                 "start": 502,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -6934,8 +7357,8 @@
                 "artist": "Rain Drops",
                 "start": 747,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -6943,8 +7366,8 @@
                 "artist": "Rain Drops",
                 "start": 765,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -6952,8 +7375,8 @@
                 "artist": "Rain Drops",
                 "start": 993,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -6961,8 +7384,8 @@
                 "artist": "Rain Drops",
                 "start": 1177,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -6970,8 +7393,8 @@
                 "artist": "Rain Drops",
                 "start": 1368,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -6979,8 +7402,8 @@
                 "artist": "Rain Drops",
                 "start": 1662,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -6988,8 +7411,8 @@
                 "artist": "Rain Drops",
                 "start": 2031,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -6997,8 +7420,8 @@
                 "artist": "Rain Drops",
                 "start": 2319,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -7006,8 +7429,8 @@
                 "artist": "Rain Drops",
                 "start": 2504,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -7015,8 +7438,8 @@
                 "artist": "Rain Drops",
                 "start": 3162,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -7062,7 +7485,16 @@
             "踊り動画"
         ],
         "tags": [],
-        "songs": []
+        "songs": [
+            {
+                "title": "ほんまやで☆なんでやねん☆しらんけど",
+                "artist": "モナキ",
+                "start": 0,
+                "tags": [
+                    "カバー"
+                ]
+            }
+        ]
     },
     {
         "youtubeId": "qrPKacLcqhM",
@@ -7074,6 +7506,7 @@
             "歌動画"
         ],
         "keywords": [
+            "カバー曲",
             "歌動画"
         ],
         "tags": [],
@@ -7087,21 +7520,6 @@
                 ]
             }
         ]
-    },
-    {
-        "youtubeId": "LIpM5EpQxQ8",
-        "title": "がんばれ〜👍",
-        "channel": "緑仙 / Ryushen",
-        "date": "2026-04-16",
-        "thumbnail": "https://i.ytimg.com/vi/LIpM5EpQxQ8/mqdefault.jpg",
-        "category": [
-            "歌動画"
-        ],
-        "keywords": [
-            "歌動画"
-        ],
-        "tags": [],
-        "songs": []
     },
     {
         "youtubeId": "_alEzJhQsSg",
@@ -7368,6 +7786,30 @@
         ]
     },
     {
+        "youtubeId": "LIpM5EpQxQ8",
+        "title": "がんばれ〜👍",
+        "channel": "緑仙 / Ryushen",
+        "date": "2026-04-16",
+        "thumbnail": "https://i.ytimg.com/vi/LIpM5EpQxQ8/mqdefault.jpg",
+        "category": [
+            "歌動画"
+        ],
+        "keywords": [
+            "歌動画"
+        ],
+        "tags": [],
+        "songs": [
+            {
+                "title": "頑張りたいソング【轟はじめ/ReGLOSS】",
+                "artist": "@odamayonaise",
+                "start": 0,
+                "tags": [
+                    "カバー"
+                ]
+            }
+        ]
+    },
+    {
         "youtubeId": "JWQ5BA51tNA",
         "title": "【Lyric Video】コンパスは透明 / 緑仙",
         "channel": "緑仙 / Ryushen",
@@ -7523,7 +7965,16 @@
             "踊り動画"
         ],
         "tags": [],
-        "songs": []
+        "songs": [
+            {
+                "title": "最初はキュン！",
+                "artist": "Kento Nakajima",
+                "start": 0,
+                "tags": [
+                    "カバー"
+                ]
+            }
+        ]
     },
     {
         "youtubeId": "-MP8nGnrbOU",
@@ -7586,36 +8037,6 @@
         ]
     },
     {
-        "youtubeId": "-hitPisu8u8",
-        "title": "｢しあわせクッキー｣ 2nd LIVE TOUR「緑一色」 #緑仙 #live #Vtuber",
-        "channel": "緑仙 / Ryushen",
-        "date": "2026-04-08",
-        "thumbnail": "https://i.ytimg.com/vi/-hitPisu8u8/mqdefault.jpg",
-        "category": [
-            "公式切り抜き",
-            "歌動画"
-        ],
-        "keywords": [
-            "オリジナル曲",
-            "ライブ・イベント",
-            "緑仙2nd 緑一色"
-        ],
-        "tags": [
-            "歌",
-            "オリジナル"
-        ],
-        "songs": [
-            {
-                "title": "しあわせクッキー",
-                "artist": "緑仙",
-                "start": 0,
-                "tags": [
-                    "オリジナル"
-                ]
-            }
-        ]
-    },
-    {
         "youtubeId": "T-5MWU2afgs",
         "title": "#コンパスは透明 ノンクレジットオープニング公開中！",
         "channel": "緑仙 / Ryushen",
@@ -7637,6 +8058,36 @@
         "songs": [
             {
                 "title": "コンパスは透明",
+                "artist": "緑仙",
+                "start": 0,
+                "tags": [
+                    "オリジナル"
+                ]
+            }
+        ]
+    },
+    {
+        "youtubeId": "-hitPisu8u8",
+        "title": "｢しあわせクッキー｣ 2nd LIVE TOUR「緑一色」 #緑仙 #live #Vtuber",
+        "channel": "緑仙 / Ryushen",
+        "date": "2026-04-08",
+        "thumbnail": "https://i.ytimg.com/vi/-hitPisu8u8/mqdefault.jpg",
+        "category": [
+            "公式切り抜き",
+            "歌動画"
+        ],
+        "keywords": [
+            "オリジナル曲",
+            "ライブ・イベント",
+            "緑仙2nd 緑一色"
+        ],
+        "tags": [
+            "歌",
+            "オリジナル"
+        ],
+        "songs": [
+            {
+                "title": "しあわせクッキー",
                 "artist": "緑仙",
                 "start": 0,
                 "tags": [
@@ -7767,7 +8218,7 @@
             },
             {
                 "title": "〜",
-                "artist": "",
+                "artist": "ptf boi",
                 "start": 1380,
                 "tags": [
                     "カバー"
@@ -7775,7 +8226,7 @@
             },
             {
                 "title": "〜",
-                "artist": "",
+                "artist": "ptf boi",
                 "start": 1520,
                 "tags": [
                     "カバー"
@@ -7783,7 +8234,7 @@
             },
             {
                 "title": "〜",
-                "artist": "",
+                "artist": "ptf boi",
                 "start": 1525,
                 "tags": [
                     "カバー"
@@ -7791,7 +8242,7 @@
             },
             {
                 "title": "〜",
-                "artist": "",
+                "artist": "ptf boi",
                 "start": 1540,
                 "tags": [
                     "カバー"
@@ -7807,7 +8258,7 @@
             },
             {
                 "title": "〜",
-                "artist": "",
+                "artist": "ptf boi",
                 "start": 1555,
                 "tags": [
                     "カバー"
@@ -7815,10 +8266,39 @@
             },
             {
                 "title": "〜",
-                "artist": "",
+                "artist": "ptf boi",
                 "start": 1560,
                 "tags": [
                     "カバー"
+                ]
+            }
+        ]
+    },
+    {
+        "youtubeId": "I19AsJwfjV0",
+        "title": "【緑仙】「コンパスは透明」Official Audio（TVアニメ『最強の職業は勇者でも賢者でもなく鑑定士（仮）らしいですよ？』番組オープニング・テーマ）",
+        "channel": "緑仙 / Ryushen",
+        "date": "2026-04-03",
+        "thumbnail": "https://i.ytimg.com/vi/I19AsJwfjV0/mqdefault.jpg",
+        "category": [
+            "歌動画"
+        ],
+        "keywords": [
+            "オリジナル曲",
+            "ライブ・イベント",
+            "緑仙2nd 緑一色"
+        ],
+        "tags": [
+            "歌",
+            "オリジナル"
+        ],
+        "songs": [
+            {
+                "title": "コンパスは透明",
+                "artist": "緑仙",
+                "start": 0,
+                "tags": [
+                    "オリジナル"
                 ]
             }
         ]
@@ -7845,35 +8325,6 @@
         "songs": [
             {
                 "title": "天誅",
-                "artist": "緑仙",
-                "start": 0,
-                "tags": [
-                    "オリジナル"
-                ]
-            }
-        ]
-    },
-    {
-        "youtubeId": "I19AsJwfjV0",
-        "title": "【緑仙】「コンパスは透明」Official Audio（TVアニメ『最強の職業は勇者でも賢者でもなく鑑定士（仮）らしいですよ？』番組オープニング・テーマ）",
-        "channel": "緑仙 / Ryushen",
-        "date": "2026-04-03",
-        "thumbnail": "https://i.ytimg.com/vi/I19AsJwfjV0/mqdefault.jpg",
-        "category": [
-            "歌動画"
-        ],
-        "keywords": [
-            "オリジナル曲",
-            "ライブ・イベント",
-            "緑仙2nd 緑一色"
-        ],
-        "tags": [
-            "歌",
-            "オリジナル"
-        ],
-        "songs": [
-            {
-                "title": "コンパスは透明",
                 "artist": "緑仙",
                 "start": 0,
                 "tags": [
@@ -8172,26 +8623,11 @@
                 "artist": "こじらせハラスメント",
                 "start": 0,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             }
         ]
-    },
-    {
-        "youtubeId": "2jhxM5o2T6s",
-        "title": "｢おしゃかしゃま｣ 2nd LIVE TOUR「緑一色」 #緑仙 #live #Vtuber",
-        "channel": "緑仙 / Ryushen",
-        "date": "2026-03-31",
-        "thumbnail": "https://i.ytimg.com/vi/2jhxM5o2T6s/mqdefault.jpg",
-        "category": [
-            "歌動画"
-        ],
-        "keywords": [
-            "歌動画"
-        ],
-        "tags": [],
-        "songs": []
     },
     {
         "youtubeId": "nXbk5nMXdgg",
@@ -8219,49 +8655,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 0,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
-                ]
-            }
-        ]
-    },
-    {
-        "youtubeId": "HA8SoUC4opE",
-        "title": "#こじハラアイドルプロデュース『1←st→age』クロスフェード",
-        "channel": "弦月 藤士郎 / Genzuki Tojiro【にじさんじ】",
-        "date": "2026-03-31",
-        "thumbnail": "https://i.ytimg.com/vi/HA8SoUC4opE/mqdefault.jpg",
-        "category": [
-            "歌動画"
-        ],
-        "keywords": [
-            "こじらせハラスメント",
-            "ウィシェン",
-            "レヴィ・エリファ",
-            "七瀬すず菜",
-            "健屋花那",
-            "夕陽リリ",
-            "天宮こころ",
-            "小清水透",
-            "弦月藤士郎",
-            "戌亥とこ",
-            "早乙女ベリー",
-            "森中花咲",
-            "歌動画",
-            "珠乃井ナナ",
-            "相羽ういは",
-            "石神のぞみ",
-            "綺沙良",
-            "葉加瀬冬雪"
-        ],
-        "tags": [],
-        "songs": [
-            {
-                "title": "#こじハラアイドルプロデュース『1←st→age』クロスフェード",
-                "artist": "",
-                "start": 0,
-                "tags": [
-                    "カバー"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             }
         ]
@@ -8511,6 +8906,62 @@
         ]
     },
     {
+        "youtubeId": "2jhxM5o2T6s",
+        "title": "｢おしゃかしゃま｣ 2nd LIVE TOUR「緑一色」 #緑仙 #live #Vtuber",
+        "channel": "緑仙 / Ryushen",
+        "date": "2026-03-31",
+        "thumbnail": "https://i.ytimg.com/vi/2jhxM5o2T6s/mqdefault.jpg",
+        "category": [
+            "歌動画"
+        ],
+        "keywords": [
+            "歌動画"
+        ],
+        "tags": [],
+        "songs": []
+    },
+    {
+        "youtubeId": "HA8SoUC4opE",
+        "title": "#こじハラアイドルプロデュース『1←st→age』クロスフェード",
+        "channel": "弦月 藤士郎 / Genzuki Tojiro【にじさんじ】",
+        "date": "2026-03-31",
+        "thumbnail": "https://i.ytimg.com/vi/HA8SoUC4opE/mqdefault.jpg",
+        "category": [
+            "歌動画"
+        ],
+        "keywords": [
+            "こじらせハラスメント",
+            "ウィシェン",
+            "レヴィ・エリファ",
+            "七瀬すず菜",
+            "健屋花那",
+            "夕陽リリ",
+            "天宮こころ",
+            "小清水透",
+            "弦月藤士郎",
+            "戌亥とこ",
+            "早乙女ベリー",
+            "森中花咲",
+            "歌動画",
+            "珠乃井ナナ",
+            "相羽ういは",
+            "石神のぞみ",
+            "綺沙良",
+            "葉加瀬冬雪"
+        ],
+        "tags": [],
+        "songs": [
+            {
+                "title": "#こじハラアイドルプロデュース『1←st→age』クロスフェード",
+                "artist": "",
+                "start": 0,
+                "tags": [
+                    "カバー"
+                ]
+            }
+        ]
+    },
+    {
         "youtubeId": "fdDZ5jbBGgU",
         "title": "｢独善食｣ 2nd LIVE TOUR「緑一色」 #緑仙 #live #Vtuber",
         "channel": "緑仙 / Ryushen",
@@ -8524,35 +8975,6 @@
         ],
         "tags": [],
         "songs": []
-    },
-    {
-        "youtubeId": "B1mE-liok6w",
-        "title": "【FULL】アノニマスファンフアレ/ツミキ 【Covered by 緑仙 × 七海うらら】",
-        "channel": "七海うらら*歌channel",
-        "date": "2026-03-27",
-        "thumbnail": "https://i.ytimg.com/vi/B1mE-liok6w/mqdefault.jpg",
-        "category": [
-            "歌動画"
-        ],
-        "keywords": [
-            "カバー曲",
-            "七海うらら",
-            "歌動画"
-        ],
-        "tags": [
-            "歌",
-            "カバー"
-        ],
-        "songs": [
-            {
-                "title": "アノニマスファンフアレ",
-                "artist": "ツミキ",
-                "start": 0,
-                "tags": [
-                    "カバー"
-                ]
-            }
-        ]
     },
     {
         "youtubeId": "lz9eqnFQP-I",
@@ -8585,17 +9007,17 @@
         ]
     },
     {
-        "youtubeId": "kdt77GIxwnY",
-        "title": "【オリジナルMV】「好きだから。／ユイカ」【神楽めあ/緑仙】",
-        "channel": "神楽めあ / KaguraMea",
-        "date": "2026-03-26",
-        "thumbnail": "https://i.ytimg.com/vi/kdt77GIxwnY/mqdefault.jpg",
+        "youtubeId": "B1mE-liok6w",
+        "title": "【FULL】アノニマスファンフアレ/ツミキ 【Covered by 緑仙 × 七海うらら】",
+        "channel": "七海うらら*歌channel",
+        "date": "2026-03-27",
+        "thumbnail": "https://i.ytimg.com/vi/B1mE-liok6w/mqdefault.jpg",
         "category": [
             "歌動画"
         ],
         "keywords": [
             "カバー曲",
-            "神楽めあ",
+            "七海うらら",
             "歌動画"
         ],
         "tags": [
@@ -8604,8 +9026,8 @@
         ],
         "songs": [
             {
-                "title": "好きだから。",
-                "artist": "ユイカ",
+                "title": "アノニマスファンフアレ",
+                "artist": "ツミキ",
                 "start": 0,
                 "tags": [
                     "カバー"
@@ -8639,6 +9061,35 @@
                 "start": 0,
                 "tags": [
                     "オリジナル"
+                ]
+            }
+        ]
+    },
+    {
+        "youtubeId": "kdt77GIxwnY",
+        "title": "【オリジナルMV】「好きだから。／ユイカ」【神楽めあ/緑仙】",
+        "channel": "神楽めあ / KaguraMea",
+        "date": "2026-03-26",
+        "thumbnail": "https://i.ytimg.com/vi/kdt77GIxwnY/mqdefault.jpg",
+        "category": [
+            "歌動画"
+        ],
+        "keywords": [
+            "カバー曲",
+            "神楽めあ",
+            "歌動画"
+        ],
+        "tags": [
+            "歌",
+            "カバー"
+        ],
+        "songs": [
+            {
+                "title": "好きだから。",
+                "artist": "ユイカ",
+                "start": 0,
+                "tags": [
+                    "カバー"
                 ]
             }
         ]
@@ -8943,6 +9394,30 @@
         ]
     },
     {
+        "youtubeId": "o0CVVvG_t5g",
+        "title": "プロポーズ / 緑仙 Cover",
+        "channel": "緑仙 / Ryushen",
+        "date": "2026-03-01",
+        "thumbnail": "https://i.ytimg.com/vi/o0CVVvG_t5g/mqdefault.jpg",
+        "category": [
+            "歌動画"
+        ],
+        "keywords": [
+            "カバー曲",
+            "歌動画"
+        ],
+        "songs": [
+            {
+                "title": "プロポーズ",
+                "artist": "なとり",
+                "start": 0,
+                "tags": [
+                    "カバー"
+                ]
+            }
+        ]
+    },
+    {
         "youtubeId": "w20kHGfdHPI",
         "title": "足は上がる",
         "channel": "緑仙 / Ryushen",
@@ -8963,30 +9438,6 @@
             {
                 "title": "盛れミ・アモーレ",
                 "artist": "Juice=Juice",
-                "start": 0,
-                "tags": [
-                    "カバー"
-                ]
-            }
-        ]
-    },
-    {
-        "youtubeId": "o0CVVvG_t5g",
-        "title": "プロポーズ / 緑仙 Cover",
-        "channel": "緑仙 / Ryushen",
-        "date": "2026-03-01",
-        "thumbnail": "https://i.ytimg.com/vi/o0CVVvG_t5g/mqdefault.jpg",
-        "category": [
-            "歌動画"
-        ],
-        "keywords": [
-            "カバー曲",
-            "歌動画"
-        ],
-        "songs": [
-            {
-                "title": "プロポーズ",
-                "artist": "なとり",
                 "start": 0,
                 "tags": [
                     "カバー"
@@ -9145,7 +9596,16 @@
             "踊り動画"
         ],
         "tags": [],
-        "songs": []
+        "songs": [
+            {
+                "title": "お前の彼氏寝取ってやったの。",
+                "artist": "Яu-a",
+                "start": 0,
+                "tags": [
+                    "カバー"
+                ]
+            }
+        ]
     },
     {
         "youtubeId": "Vv_JyUD9qqM",
@@ -9168,6 +9628,34 @@
             {
                 "title": "チャイナアドバイス",
                 "artist": "相対性理論",
+                "start": 0,
+                "tags": [
+                    "カバー"
+                ]
+            }
+        ]
+    },
+    {
+        "youtubeId": "33aqxAFaBwg",
+        "title": "最近可愛いって言われるのが増えた🤔",
+        "channel": "緑仙 / Ryushen",
+        "date": "2026-02-22",
+        "thumbnail": "https://i.ytimg.com/vi/33aqxAFaBwg/mqdefault.jpg",
+        "category": [
+            "公式切り抜き",
+            "踊り動画"
+        ],
+        "tags": [
+            "踊",
+            "カバー"
+        ],
+        "keywords": [
+            "踊り動画"
+        ],
+        "songs": [
+            {
+                "title": "バチモリーナ",
+                "artist": "iON!",
                 "start": 0,
                 "tags": [
                     "カバー"
@@ -9201,36 +9689,8 @@
                 "artist": "こじらせハラスメントfeat.魔界ノりりむ",
                 "start": 0,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
-                ]
-            }
-        ]
-    },
-    {
-        "youtubeId": "33aqxAFaBwg",
-        "title": "最近可愛いって言われるのが増えた🤔",
-        "channel": "緑仙 / Ryushen",
-        "date": "2026-02-22",
-        "thumbnail": "https://i.ytimg.com/vi/33aqxAFaBwg/mqdefault.jpg",
-        "category": [
-            "公式切り抜き",
-            "踊り動画"
-        ],
-        "tags": [
-            "踊",
-            "カバー"
-        ],
-        "keywords": [
-            "踊り動画"
-        ],
-        "songs": [
-            {
-                "title": "バチモリーナ",
-                "artist": "iON!",
-                "start": 0,
-                "tags": [
-                    "カバー"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             }
         ]
@@ -9656,34 +10116,6 @@
         ]
     },
     {
-        "youtubeId": "GQRyeyZ-dv0",
-        "title": "ぷりきゅきゅとは",
-        "channel": "緑仙 / Ryushen",
-        "date": "2026-02-09",
-        "thumbnail": "https://i.ytimg.com/vi/GQRyeyZ-dv0/mqdefault.jpg",
-        "category": [
-            "公式切り抜き",
-            "踊り動画"
-        ],
-        "keywords": [
-            "踊り動画"
-        ],
-        "tags": [
-            "踊",
-            "カバー"
-        ],
-        "songs": [
-            {
-                "title": "ぷりきゅきゅ",
-                "artist": "CUTIE STREET",
-                "start": 0,
-                "tags": [
-                    "カバー"
-                ]
-            }
-        ]
-    },
-    {
         "youtubeId": "fAlY5Phuqe8",
         "title": "前髪を信じますか？",
         "channel": "緑仙 / Ryushen",
@@ -9712,11 +10144,11 @@
         ]
     },
     {
-        "youtubeId": "3dmGqzQQAAA",
-        "title": "滅！とは？",
+        "youtubeId": "GQRyeyZ-dv0",
+        "title": "ぷりきゅきゅとは",
         "channel": "緑仙 / Ryushen",
-        "date": "2026-02-08",
-        "thumbnail": "https://i.ytimg.com/vi/3dmGqzQQAAA/mqdefault.jpg",
+        "date": "2026-02-09",
+        "thumbnail": "https://i.ytimg.com/vi/GQRyeyZ-dv0/mqdefault.jpg",
         "category": [
             "公式切り抜き",
             "踊り動画"
@@ -9730,8 +10162,8 @@
         ],
         "songs": [
             {
-                "title": "好きすぎて滅！",
-                "artist": "M!LK",
+                "title": "ぷりきゅきゅ",
+                "artist": "CUTIE STREET",
                 "start": 0,
                 "tags": [
                     "カバー"
@@ -9756,6 +10188,34 @@
             {
                 "title": "ラブソング",
                 "artist": "マルシィ",
+                "start": 0,
+                "tags": [
+                    "カバー"
+                ]
+            }
+        ]
+    },
+    {
+        "youtubeId": "3dmGqzQQAAA",
+        "title": "滅！とは？",
+        "channel": "緑仙 / Ryushen",
+        "date": "2026-02-08",
+        "thumbnail": "https://i.ytimg.com/vi/3dmGqzQQAAA/mqdefault.jpg",
+        "category": [
+            "公式切り抜き",
+            "踊り動画"
+        ],
+        "keywords": [
+            "踊り動画"
+        ],
+        "tags": [
+            "踊",
+            "カバー"
+        ],
+        "songs": [
+            {
+                "title": "好きすぎて滅！",
+                "artist": "M!LK",
                 "start": 0,
                 "tags": [
                     "カバー"
@@ -9924,7 +10384,7 @@
         "songs": [
             {
                 "title": "Tuning",
-                "artist": "리아:p",
+                "artist": "Midnight Grand Orchestra",
                 "start": 0,
                 "tags": [
                     "カバー"
@@ -9951,6 +10411,57 @@
                 "start": 8620,
                 "tags": [
                     "カバー"
+                ]
+            }
+        ]
+    },
+    {
+        "youtubeId": "FQkK0ZT0PhI",
+        "title": "踊れオーケストラ / 緑仙×健屋花那 Cover",
+        "channel": "緑仙 / Ryushen",
+        "date": "2026-01-31",
+        "thumbnail": "https://i.ytimg.com/vi/FQkK0ZT0PhI/mqdefault.jpg",
+        "category": [
+            "歌動画"
+        ],
+        "keywords": [
+            "カバー曲",
+            "歌動画"
+        ],
+        "tags": [],
+        "songs": [
+            {
+                "title": "踊れオーケストラ",
+                "artist": "緑仙×健屋花那",
+                "start": 0,
+                "tags": [
+                    "オリジナル"
+                ]
+            }
+        ]
+    },
+    {
+        "youtubeId": "kWZNlWEstkw",
+        "title": "盛れ！ミ・アモーレ / 緑仙 Cover",
+        "channel": "緑仙 / Ryushen",
+        "date": "2026-01-29",
+        "thumbnail": "https://i.ytimg.com/vi/kWZNlWEstkw/mqdefault.jpg",
+        "category": [
+            "歌動画"
+        ],
+        "keywords": [
+            "カバー曲",
+            "歌動画",
+            "社築"
+        ],
+        "tags": [],
+        "songs": [
+            {
+                "title": "盛れ！ミ・アモーレ",
+                "artist": "緑仙",
+                "start": 0,
+                "tags": [
+                    "オリジナル"
                 ]
             }
         ]
@@ -10124,36 +10635,6 @@
         ]
     },
     {
-        "youtubeId": "DRAgjffK6Ig",
-        "title": "おやすみTaxi / 叶×三枝明那",
-        "channel": "七次元生徒会",
-        "date": "2026-01-21",
-        "thumbnail": "https://i.ytimg.com/vi/DRAgjffK6Ig/mqdefault.jpg",
-        "category": [
-            "歌動画"
-        ],
-        "keywords": [
-            "レオス・ヴィンセント",
-            "七次元生徒会",
-            "三枝明那",
-            "叶",
-            "周央サンゴ",
-            "樋口楓",
-            "歌動画"
-        ],
-        "tags": [],
-        "songs": [
-            {
-                "title": "おやすみTaxi",
-                "artist": "叶×三枝明那",
-                "start": 0,
-                "tags": [
-                    "カバー"
-                ]
-            }
-        ]
-    },
-    {
         "youtubeId": "Z_mDNeaL_n0",
         "title": "歌枠 ｜新しいアニソンを歌うよ、みんなの好きな曲を教えて～🎤",
         "channel": "緑仙",
@@ -10291,6 +10772,36 @@
                 "start": 3865,
                 "tags": [
                     "オリジナル"
+                ]
+            }
+        ]
+    },
+    {
+        "youtubeId": "DRAgjffK6Ig",
+        "title": "おやすみTaxi / 叶×三枝明那",
+        "channel": "七次元生徒会",
+        "date": "2026-01-21",
+        "thumbnail": "https://i.ytimg.com/vi/DRAgjffK6Ig/mqdefault.jpg",
+        "category": [
+            "歌動画"
+        ],
+        "keywords": [
+            "レオス・ヴィンセント",
+            "七次元生徒会",
+            "三枝明那",
+            "叶",
+            "周央サンゴ",
+            "樋口楓",
+            "歌動画"
+        ],
+        "tags": [],
+        "songs": [
+            {
+                "title": "おやすみTaxi",
+                "artist": "叶×三枝明那",
+                "start": 0,
+                "tags": [
+                    "カバー"
                 ]
             }
         ]
@@ -11118,6 +11629,21 @@
         ]
     },
     {
+        "youtubeId": "L4agXl1rdnE",
+        "title": "#緑仙 × #ヒトリエ コラボ楽曲「sleep sheep syndrome (feat. ヒトリエ)」リリックビデオ公開中③",
+        "channel": "緑仙 / Ryushen",
+        "date": "2025-12-17",
+        "thumbnail": "https://i.ytimg.com/vi/L4agXl1rdnE/mqdefault.jpg",
+        "category": [
+            "歌動画"
+        ],
+        "keywords": [
+            "歌動画"
+        ],
+        "tags": [],
+        "songs": []
+    },
+    {
         "youtubeId": "wJ4tKXo0hvE",
         "title": "なんでもないよ、 / 緑仙 Cover",
         "channel": "緑仙",
@@ -11349,6 +11875,21 @@
                 ]
             }
         ]
+    },
+    {
+        "youtubeId": "wh109WtkAmM",
+        "title": "#緑仙 × #ヒトリエ コラボ楽曲「sleep sheep syndrome (feat. ヒトリエ)」リリックビデオ公開中②",
+        "channel": "緑仙 / Ryushen",
+        "date": "2025-12-10",
+        "thumbnail": "https://i.ytimg.com/vi/wh109WtkAmM/mqdefault.jpg",
+        "category": [
+            "歌動画"
+        ],
+        "keywords": [
+            "歌動画"
+        ],
+        "tags": [],
+        "songs": []
     },
     {
         "youtubeId": "OmxGWb-uU3E",
@@ -11609,6 +12150,21 @@
         ]
     },
     {
+        "youtubeId": "g2kMJWJEbUQ",
+        "title": "#緑仙 × #ヒトリエ コラボ楽曲「sleep sheep syndrome (feat. ヒトリエ)」リリックビデオ公開中①",
+        "channel": "緑仙 / Ryushen",
+        "date": "2025-12-03",
+        "thumbnail": "https://i.ytimg.com/vi/g2kMJWJEbUQ/mqdefault.jpg",
+        "category": [
+            "歌動画"
+        ],
+        "keywords": [
+            "歌動画"
+        ],
+        "tags": [],
+        "songs": []
+    },
+    {
         "youtubeId": "DLtixgc426U",
         "title": "【MV】sleep sheep syndrome (feat.ヒトリエ) / 緑仙",
         "channel": "緑仙",
@@ -11829,6 +12385,21 @@
                 ]
             }
         ]
+    },
+    {
+        "youtubeId": "LNamZw5s9GA",
+        "title": "新曲「sleep sheep syndrome (feat. ヒトリエ)」#緑仙 × #ヒトリエ のコラボレーション楽曲公開が決定！",
+        "channel": "緑仙 / Ryushen",
+        "date": "2025-12-01",
+        "thumbnail": "https://i.ytimg.com/vi/LNamZw5s9GA/mqdefault.jpg",
+        "category": [
+            "歌動画"
+        ],
+        "keywords": [
+            "歌動画"
+        ],
+        "tags": [],
+        "songs": []
     },
     {
         "youtubeId": "jnW7EEJGT_g",
@@ -12150,6 +12721,29 @@
         ]
     },
     {
+        "youtubeId": "XG3Er7xAukY",
+        "title": "愛してみてよ減るもんじゃないし / 緑仙 Cover",
+        "channel": "緑仙",
+        "date": "2025-11-17",
+        "category": [
+            "歌動画"
+        ],
+        "keywords": [
+            "カバー曲",
+            "歌動画"
+        ],
+        "songs": [
+            {
+                "title": "愛してみてよ減るもんじゃないし",
+                "artist": "ねぐせ。",
+                "start": 0,
+                "tags": [
+                    "カバー"
+                ]
+            }
+        ]
+    },
+    {
         "youtubeId": "NAnNRnrq3zo",
         "title": "Silhouette",
         "channel": "Rain Drops - Topic",
@@ -12175,29 +12769,6 @@
             {
                 "title": "Silhouette",
                 "artist": "イカ娘ハンター",
-                "start": 0,
-                "tags": [
-                    "カバー"
-                ]
-            }
-        ]
-    },
-    {
-        "youtubeId": "XG3Er7xAukY",
-        "title": "愛してみてよ減るもんじゃないし / 緑仙 Cover",
-        "channel": "緑仙",
-        "date": "2025-11-17",
-        "category": [
-            "歌動画"
-        ],
-        "keywords": [
-            "カバー曲",
-            "歌動画"
-        ],
-        "songs": [
-            {
-                "title": "愛してみてよ減るもんじゃないし",
-                "artist": "ねぐせ。",
                 "start": 0,
                 "tags": [
                     "カバー"
@@ -13190,7 +13761,7 @@
         "songs": [
             {
                 "title": "OVERDRIVE",
-                "artist": "Coch",
+                "artist": "岩崎琢",
                 "start": 0,
                 "tags": [
                     "カバー"
@@ -15609,6 +16180,44 @@
         ]
     },
     {
+        "youtubeId": "hWKtgRnWmn4",
+        "title": "笹木監督へ🐼",
+        "channel": "緑仙 / Ryushen",
+        "date": "2025-07-25",
+        "category": [
+            "歌動画"
+        ],
+        "keywords": [
+            "Millie Parfait",
+            "カバー曲",
+            "ルイス・キャミー",
+            "一橋綾人",
+            "五十嵐梨花",
+            "先斗寧",
+            "夢追翔",
+            "弦月藤士郎",
+            "栞葉るり",
+            "渚トラウト",
+            "石神のぞみ",
+            "笹木咲",
+            "綺沙良",
+            "舞元啓介",
+            "가온（ガオン）",
+            "소나기（ソ・ナギ）",
+            "歌動画"
+        ],
+        "songs": [
+            {
+                "title": "RELAY",
+                "artist": "藤原美慶",
+                "start": 0,
+                "tags": [
+                    "カバー"
+                ]
+            }
+        ]
+    },
+    {
         "youtubeId": "2PHuxxGkT20",
         "title": "俺たちがどじゃ青年だ。 #にじ甲2025",
         "channel": "緑仙 / Ryushen",
@@ -15644,44 +16253,6 @@
                 "tags": [
                     "ぱんだ立どじゃ高校",
                     "オリジナル"
-                ]
-            }
-        ]
-    },
-    {
-        "youtubeId": "hWKtgRnWmn4",
-        "title": "笹木監督へ🐼",
-        "channel": "緑仙 / Ryushen",
-        "date": "2025-07-25",
-        "category": [
-            "歌動画"
-        ],
-        "keywords": [
-            "Millie Parfait",
-            "カバー曲",
-            "ルイス・キャミー",
-            "一橋綾人",
-            "五十嵐梨花",
-            "先斗寧",
-            "夢追翔",
-            "弦月藤士郎",
-            "栞葉るり",
-            "渚トラウト",
-            "石神のぞみ",
-            "笹木咲",
-            "綺沙良",
-            "舞元啓介",
-            "가온（ガオン）",
-            "소나기（ソ・ナギ）",
-            "歌動画"
-        ],
-        "songs": [
-            {
-                "title": "RELAY",
-                "artist": "藤原美慶",
-                "start": 0,
-                "tags": [
-                    "カバー"
                 ]
             }
         ]
@@ -15759,8 +16330,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 2117,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             },
             {
@@ -15768,8 +16339,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 2350,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             },
             {
@@ -15777,8 +16348,8 @@
                 "artist": "cresc.",
                 "start": 2551,
                 "tags": [
-                    "オリジナル",
-                    "cresc."
+                    "cresc.",
+                    "オリジナル"
                 ]
             },
             {
@@ -15786,8 +16357,8 @@
                 "artist": "解散GIG",
                 "start": 2889,
                 "tags": [
-                    "オリジナル",
-                    "解散GIG"
+                    "解散GIG",
+                    "オリジナル"
                 ]
             },
             {
@@ -17742,8 +18313,8 @@
                 "artist": "cresc.",
                 "start": 1717,
                 "tags": [
-                    "オリジナル",
-                    "cresc."
+                    "cresc.",
+                    "オリジナル"
                 ]
             },
             {
@@ -19625,8 +20196,8 @@
                 "artist": "Rain Drops",
                 "start": 281,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -19634,8 +20205,8 @@
                 "artist": "Rain Drops",
                 "start": 795,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -19643,8 +20214,8 @@
                 "artist": "Rain Drops",
                 "start": 1217,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -19652,8 +20223,8 @@
                 "artist": "Rain Drops",
                 "start": 1729,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -19661,8 +20232,8 @@
                 "artist": "Rain Drops",
                 "start": 2266,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -19670,8 +20241,8 @@
                 "artist": "Rain Drops",
                 "start": 2628,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -19679,8 +20250,8 @@
                 "artist": "Rain Drops",
                 "start": 3089,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -19688,8 +20259,8 @@
                 "artist": "Rain Drops",
                 "start": 3684,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -19697,8 +20268,8 @@
                 "artist": "Rain Drops",
                 "start": 4430,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -19721,8 +20292,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -20137,8 +20708,8 @@
                 "artist": "チームヘラクレス2024",
                 "start": 0,
                 "tags": [
-                    "チームヘラクレス",
-                    "オリジナル"
+                    "オリジナル",
+                    "チームヘラクレス"
                 ]
             }
         ]
@@ -21369,8 +21940,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 0,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             }
         ]
@@ -21393,8 +21964,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 0,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             }
         ]
@@ -22999,8 +23570,8 @@
                 "artist": "こじらせハラスメントfeat.魔界ノりりむ",
                 "start": 3111,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             }
         ]
@@ -23168,6 +23739,30 @@
                 "start": 0,
                 "tags": [
                     "オリジナル"
+                ]
+            }
+        ]
+    },
+    {
+        "youtubeId": "ebzZ7Avmjzs",
+        "title": "絶対零度 / 鷹嶺ルイ×緑仙 (cover)",
+        "channel": "緑仙 / Ryushen",
+        "date": "2024-11-27",
+        "category": [
+            "歌動画"
+        ],
+        "keywords": [
+            "カバー曲",
+            "歌動画",
+            "鷹嶺ルイ"
+        ],
+        "songs": [
+            {
+                "title": "絶対零度",
+                "artist": "なとり",
+                "start": 0,
+                "tags": [
+                    "カバー"
                 ]
             }
         ]
@@ -23342,30 +23937,6 @@
                 "title": "ミックスナッツ",
                 "artist": "Official髭男dism",
                 "start": 5185,
-                "tags": [
-                    "カバー"
-                ]
-            }
-        ]
-    },
-    {
-        "youtubeId": "ebzZ7Avmjzs",
-        "title": "絶対零度 / 鷹嶺ルイ×緑仙 (cover)",
-        "channel": "緑仙 / Ryushen",
-        "date": "2024-11-27",
-        "category": [
-            "歌動画"
-        ],
-        "keywords": [
-            "カバー曲",
-            "歌動画",
-            "鷹嶺ルイ"
-        ],
-        "songs": [
-            {
-                "title": "絶対零度",
-                "artist": "なとり",
-                "start": 0,
                 "tags": [
                     "カバー"
                 ]
@@ -23865,8 +24436,8 @@
                 "artist": "cresc.",
                 "start": 3014,
                 "tags": [
-                    "オリジナル",
-                    "cresc."
+                    "cresc.",
+                    "オリジナル"
                 ]
             }
         ]
@@ -24372,8 +24943,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 0,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             }
         ]
@@ -24398,8 +24969,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 0,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             }
         ]
@@ -24427,8 +24998,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 61,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             },
             {
@@ -24452,8 +25023,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 945,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             }
         ]
@@ -24538,8 +25109,8 @@
                 "artist": "cresc.",
                 "start": 1204,
                 "tags": [
-                    "オリジナル",
-                    "cresc."
+                    "cresc.",
+                    "オリジナル"
                 ]
             },
             {
@@ -27220,8 +27791,8 @@
                 "artist": "Rain Drops",
                 "start": 4729,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -27229,8 +27800,8 @@
                 "artist": "Rain Drops",
                 "start": 4924,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -27238,8 +27809,8 @@
                 "artist": "Rain Drops",
                 "start": 5172,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -27247,8 +27818,8 @@
                 "artist": "Rain Drops",
                 "start": 5386,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -30032,8 +30603,8 @@
                 "artist": "Rain Drops",
                 "start": 1366,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -30041,8 +30612,8 @@
                 "artist": "Rain Drops",
                 "start": 1612,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -30050,8 +30621,8 @@
                 "artist": "Rain Drops",
                 "start": 1861,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -30059,8 +30630,8 @@
                 "artist": "Rain Drops",
                 "start": 2082,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -30292,8 +30863,8 @@
                 "artist": "cresc.",
                 "start": 18953,
                 "tags": [
-                    "オリジナル",
-                    "cresc."
+                    "cresc.",
+                    "オリジナル"
                 ]
             },
             {
@@ -30301,8 +30872,8 @@
                 "artist": "cresc.",
                 "start": 19280,
                 "tags": [
-                    "オリジナル",
-                    "cresc."
+                    "cresc.",
+                    "オリジナル"
                 ]
             },
             {
@@ -30310,8 +30881,8 @@
                 "artist": "cresc.",
                 "start": 19548,
                 "tags": [
-                    "オリジナル",
-                    "cresc."
+                    "cresc.",
+                    "オリジナル"
                 ]
             },
             {
@@ -30519,8 +31090,8 @@
                 "artist": "cresc.",
                 "start": 30857,
                 "tags": [
-                    "オリジナル",
-                    "cresc."
+                    "cresc.",
+                    "オリジナル"
                 ]
             },
             {
@@ -30584,8 +31155,8 @@
                 "artist": "Rain Drops",
                 "start": 33371,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -30750,6 +31321,34 @@
                 "start": 0,
                 "tags": [
                     "カバー"
+                ]
+            }
+        ]
+    },
+    {
+        "youtubeId": "-OUkoDsEUv8",
+        "title": "イーシャンテン・オーバードーズ feat. ヘラクレス2023 松本吉弘/緑仙/空星きらめ #ヘラクレスオオマツモト【因幡はねる / ななしいんく】",
+        "channel": "因幡はねる / Haneru Channel【ななしいんく】",
+        "date": "2024-03-30",
+        "thumbnail": "https://i.ytimg.com/vi/-OUkoDsEUv8/mqdefault.jpg",
+        "category": [
+            "歌動画"
+        ],
+        "keywords": [
+            "みどねる",
+            "カバー曲",
+            "因幡はねる",
+            "松本吉弘",
+            "歌動画"
+        ],
+        "tags": [],
+        "songs": [
+            {
+                "title": "イーシャンテン・オーバードーズ feat. ヘラクレス2023 松本吉弘",
+                "artist": "緑仙/空星きらめ #ヘラクレスオオマツモト【因幡はねる / ななしいんく】",
+                "start": 0,
+                "tags": [
+                    "オリジナル"
                 ]
             }
         ]
@@ -30920,8 +31519,8 @@
                 "artist": "cresc.",
                 "start": 32,
                 "tags": [
-                    "オリジナル",
-                    "cresc."
+                    "cresc.",
+                    "オリジナル"
                 ]
             },
             {
@@ -30945,8 +31544,8 @@
                 "artist": "Rain Drops",
                 "start": 82,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -31070,8 +31669,8 @@
                 "artist": "cresc.",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "cresc."
+                    "cresc.",
+                    "オリジナル"
                 ]
             }
         ]
@@ -31129,8 +31728,8 @@
                 "artist": "解散GIG",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "解散GIG"
+                    "解散GIG",
+                    "オリジナル"
                 ]
             }
         ]
@@ -31545,8 +32144,8 @@
                 "artist": "Rain Drops",
                 "start": 302,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -31554,8 +32153,8 @@
                 "artist": "Rain Drops",
                 "start": 543,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -31563,8 +32162,8 @@
                 "artist": "Rain Drops",
                 "start": 730,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -31572,8 +32171,8 @@
                 "artist": "Rain Drops",
                 "start": 930,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -31581,8 +32180,8 @@
                 "artist": "Rain Drops",
                 "start": 1135,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -31590,8 +32189,8 @@
                 "artist": "Rain Drops",
                 "start": 1407,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -31599,8 +32198,8 @@
                 "artist": "Rain Drops",
                 "start": 1709,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -31608,8 +32207,8 @@
                 "artist": "Rain Drops",
                 "start": 2042,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -32297,8 +32896,8 @@
                 "artist": "cresc.",
                 "start": 28247,
                 "tags": [
-                    "オリジナル",
-                    "cresc."
+                    "cresc.",
+                    "オリジナル"
                 ]
             },
             {
@@ -32375,8 +32974,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 0,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             }
         ]
@@ -32404,8 +33003,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 0,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             }
         ]
@@ -32433,8 +33032,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 0,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             }
         ]
@@ -32490,8 +33089,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 0,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             }
         ]
@@ -32520,8 +33119,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 0,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             }
         ]
@@ -32642,8 +33241,8 @@
                 "artist": "解散GIG",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "解散GIG"
+                    "解散GIG",
+                    "オリジナル"
                 ]
             }
         ]
@@ -32675,8 +33274,8 @@
                 "artist": "解散GIG",
                 "start": 16761,
                 "tags": [
-                    "オリジナル",
-                    "解散GIG"
+                    "解散GIG",
+                    "オリジナル"
                 ]
             },
             {
@@ -34552,8 +35151,8 @@
                 "artist": "cresc.",
                 "start": 840,
                 "tags": [
-                    "オリジナル",
-                    "cresc."
+                    "cresc.",
+                    "オリジナル"
                 ]
             },
             {
@@ -35319,6 +35918,31 @@
         ]
     },
     {
+        "youtubeId": "Tr78bt0gFNY",
+        "title": "天誅 / 緑仙×雫 Cover",
+        "channel": "緑仙 / Ryushen",
+        "date": "2023-10-17",
+        "thumbnail": "https://i.ytimg.com/vi/Tr78bt0gFNY/mqdefault.jpg",
+        "category": [
+            "歌動画"
+        ],
+        "keywords": [
+            "カバー曲",
+            "歌動画"
+        ],
+        "tags": [],
+        "songs": [
+            {
+                "title": "天誅",
+                "artist": "緑仙×雫",
+                "start": 0,
+                "tags": [
+                    "オリジナル"
+                ]
+            }
+        ]
+    },
+    {
         "youtubeId": "75YwaTbZeGQ",
         "title": "【#アニソンカラオケ同好会】ゆけゆけ！！70年代アニメソング！！！🐼【にじさんじ | 緑仙 | 社築】",
         "channel": "緑仙",
@@ -35570,8 +36194,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 934,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             },
             {
@@ -37697,8 +38321,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 0,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             }
         ]
@@ -37733,8 +38357,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 0,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             }
         ]
@@ -37767,8 +38391,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 0,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             }
         ]
@@ -37801,8 +38425,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 0,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             }
         ]
@@ -38273,8 +38897,8 @@
                 "artist": "cresc.",
                 "start": 567,
                 "tags": [
-                    "オリジナル",
-                    "cresc."
+                    "cresc.",
+                    "オリジナル"
                 ]
             }
         ]
@@ -39065,8 +39689,8 @@
                 "artist": "ERRors (夕陽リリ, 緑仙, える)",
                 "start": 840,
                 "tags": [
-                    "オリジナル",
-                    "ERRors"
+                    "ERRors",
+                    "オリジナル"
                 ]
             },
             {
@@ -39549,8 +40173,8 @@
                 "artist": "Rain Drops",
                 "start": 162,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -39558,8 +40182,8 @@
                 "artist": "Rain Drops",
                 "start": 412,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -39567,8 +40191,8 @@
                 "artist": "Rain Drops",
                 "start": 609,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -39576,8 +40200,8 @@
                 "artist": "Rain Drops",
                 "start": 924,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -39585,8 +40209,8 @@
                 "artist": "Rain Drops",
                 "start": 1240,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -39594,8 +40218,8 @@
                 "artist": "Rain Drops",
                 "start": 1457,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -39603,8 +40227,8 @@
                 "artist": "Rain Drops",
                 "start": 1699,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -39612,8 +40236,8 @@
                 "artist": "Rain Drops",
                 "start": 1906,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -39621,8 +40245,8 @@
                 "artist": "Rain Drops",
                 "start": 2172,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -39630,8 +40254,8 @@
                 "artist": "Rain Drops",
                 "start": 2429,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -39639,8 +40263,8 @@
                 "artist": "Rain Drops",
                 "start": 2721,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -39648,8 +40272,8 @@
                 "artist": "Rain Drops",
                 "start": 2967,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -39657,8 +40281,8 @@
                 "artist": "Rain Drops",
                 "start": 3170,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -39666,8 +40290,8 @@
                 "artist": "Rain Drops",
                 "start": 3391,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -39675,8 +40299,8 @@
                 "artist": "Rain Drops",
                 "start": 3588,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -39684,8 +40308,8 @@
                 "artist": "Rain Drops",
                 "start": 3819,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -39693,8 +40317,8 @@
                 "artist": "Rain Drops",
                 "start": 4065,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -39702,8 +40326,8 @@
                 "artist": "Rain Drops",
                 "start": 4395,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -39711,8 +40335,8 @@
                 "artist": "Rain Drops",
                 "start": 4590,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -39720,8 +40344,8 @@
                 "artist": "三枝明那(Rain Drops)",
                 "start": 4860,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -39729,8 +40353,8 @@
                 "artist": "Rain Drops",
                 "start": 5080,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -39738,8 +40362,8 @@
                 "artist": "Rain Drops",
                 "start": 5438,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -39747,8 +40371,8 @@
                 "artist": "童田明治(Rain Drops)",
                 "start": 5873,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -39756,8 +40380,8 @@
                 "artist": "Rain Drops",
                 "start": 6094,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -39765,8 +40389,8 @@
                 "artist": "Rain Drops",
                 "start": 6456,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -39989,8 +40613,8 @@
                 "artist": "Rain Drops",
                 "start": 638,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -39998,8 +40622,8 @@
                 "artist": "Rain Drops",
                 "start": 843,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -40007,8 +40631,8 @@
                 "artist": "Rain Drops",
                 "start": 1093,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -40016,8 +40640,8 @@
                 "artist": "Rain Drops",
                 "start": 1407,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -40025,8 +40649,8 @@
                 "artist": "Rain Drops",
                 "start": 1625,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -40338,8 +40962,8 @@
                 "artist": "cresc.",
                 "start": 23085,
                 "tags": [
-                    "オリジナル",
-                    "cresc."
+                    "cresc.",
+                    "オリジナル"
                 ]
             },
             {
@@ -40347,8 +40971,8 @@
                 "artist": "cresc.",
                 "start": 23363,
                 "tags": [
-                    "オリジナル",
-                    "cresc."
+                    "cresc.",
+                    "オリジナル"
                 ]
             },
             {
@@ -40356,8 +40980,8 @@
                 "artist": "cresc.",
                 "start": 23644,
                 "tags": [
-                    "オリジナル",
-                    "cresc."
+                    "cresc.",
+                    "オリジナル"
                 ]
             },
             {
@@ -40429,8 +41053,8 @@
                 "artist": "Rain Drops",
                 "start": 26503,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -40438,8 +41062,8 @@
                 "artist": "Rain Drops",
                 "start": 26732,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -40447,8 +41071,8 @@
                 "artist": "Rain Drops",
                 "start": 26929,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -40456,8 +41080,8 @@
                 "artist": "Rain Drops",
                 "start": 27187,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -40465,8 +41089,8 @@
                 "artist": "Rain Drops",
                 "start": 27540,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -41079,8 +41703,8 @@
                 "artist": "cresc.",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "cresc."
+                    "cresc.",
+                    "オリジナル"
                 ]
             }
         ]
@@ -41138,8 +41762,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 65,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             },
             {
@@ -41163,8 +41787,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 1380,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             },
             {
@@ -41180,8 +41804,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 2798,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             },
             {
@@ -41189,8 +41813,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 3502,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             }
         ]
@@ -41240,8 +41864,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 0,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             }
         ]
@@ -41264,8 +41888,8 @@
                 "artist": "cresc.",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "cresc."
+                    "cresc.",
+                    "オリジナル"
                 ]
             }
         ]
@@ -41909,8 +42533,8 @@
                 "artist": "ERRors",
                 "start": 7976,
                 "tags": [
-                    "オリジナル",
-                    "ERRors"
+                    "ERRors",
+                    "オリジナル"
                 ]
             },
             {
@@ -42178,8 +42802,8 @@
                 "artist": "Rain Drops",
                 "start": 675,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -42187,8 +42811,8 @@
                 "artist": "Rain Drops",
                 "start": 1006,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -42196,8 +42820,8 @@
                 "artist": "Rain Drops",
                 "start": 1205,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -42641,8 +43265,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 0,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             }
         ]
@@ -44431,8 +45055,8 @@
                 "artist": "cresc.",
                 "start": 29722,
                 "tags": [
-                    "オリジナル",
-                    "cresc."
+                    "cresc.",
+                    "オリジナル"
                 ]
             },
             {
@@ -44811,8 +45435,8 @@
                 "artist": "cresc.",
                 "start": 1416,
                 "tags": [
-                    "オリジナル",
-                    "cresc."
+                    "cresc.",
+                    "オリジナル"
                 ]
             },
             {
@@ -44836,8 +45460,8 @@
                 "artist": "Rain Drops",
                 "start": 2166,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -44892,8 +45516,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -44922,8 +45546,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -44952,8 +45576,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -45025,8 +45649,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -45087,8 +45711,8 @@
                 "artist": "cresc.",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "cresc."
+                    "cresc.",
+                    "オリジナル"
                 ]
             }
         ]
@@ -46790,8 +47414,8 @@
                 "artist": "Rain Drops",
                 "start": 425,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -46799,8 +47423,8 @@
                 "artist": "Rain Drops",
                 "start": 658,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -46808,8 +47432,8 @@
                 "artist": "Rain Drops",
                 "start": 1036,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -46817,8 +47441,8 @@
                 "artist": "Rain Drops",
                 "start": 1306,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -46835,8 +47459,8 @@
                 "artist": "Rain Drops",
                 "start": 1950,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -46844,8 +47468,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 2302,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             },
             {
@@ -46853,8 +47477,8 @@
                 "artist": "Rain Drops",
                 "start": 2529,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -46871,8 +47495,8 @@
                 "artist": "Rain Drops",
                 "start": 3092,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -46880,8 +47504,8 @@
                 "artist": "Rain Drops",
                 "start": 3481,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -47299,8 +47923,8 @@
                 "artist": "ERRors (夕陽リリ, 緑仙, える)",
                 "start": 3059,
                 "tags": [
-                    "オリジナル",
-                    "ERRors"
+                    "ERRors",
+                    "オリジナル"
                 ]
             },
             {
@@ -47380,8 +48004,8 @@
                 "artist": "cresc.",
                 "start": 5864,
                 "tags": [
-                    "オリジナル",
-                    "cresc."
+                    "cresc.",
+                    "オリジナル"
                 ]
             },
             {
@@ -47700,8 +48324,8 @@
                 "artist": "Rain Drops",
                 "start": 2545,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -47709,8 +48333,8 @@
                 "artist": "Rain Drops",
                 "start": 3114,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -47774,8 +48398,8 @@
                 "artist": "cresc.",
                 "start": 2669,
                 "tags": [
-                    "オリジナル",
-                    "cresc."
+                    "cresc.",
+                    "オリジナル"
                 ]
             },
             {
@@ -47961,8 +48585,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 0,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             }
         ]
@@ -48275,8 +48899,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 2025,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             },
             {
@@ -48284,8 +48908,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 2316,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             }
         ]
@@ -48838,8 +49462,8 @@
                 "artist": "Rain Drops",
                 "start": 6399,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -48859,8 +49483,8 @@
                 "artist": "cresc.",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "cresc."
+                    "cresc.",
+                    "オリジナル"
                 ]
             }
         ]
@@ -48880,8 +49504,8 @@
                 "artist": "cresc.",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "cresc."
+                    "cresc.",
+                    "オリジナル"
                 ]
             }
         ]
@@ -48901,8 +49525,8 @@
                 "artist": "cresc.",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "cresc."
+                    "cresc.",
+                    "オリジナル"
                 ]
             }
         ]
@@ -48975,8 +49599,8 @@
                 "artist": "Rain Drops",
                 "start": 165,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -48984,8 +49608,8 @@
                 "artist": "Rain Drops",
                 "start": 524,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -48993,8 +49617,8 @@
                 "artist": "Rain Drops",
                 "start": 1281,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -49002,8 +49626,8 @@
                 "artist": "Rain Drops",
                 "start": 2262,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -49011,8 +49635,8 @@
                 "artist": "Rain Drops",
                 "start": 2628,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -49046,8 +49670,8 @@
                 "artist": "Rain Drops",
                 "start": 89,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -49225,8 +49849,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 0,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             }
         ]
@@ -49260,8 +49884,8 @@
                 "artist": "Rain Drops",
                 "start": 113,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -49439,8 +50063,8 @@
                 "artist": "Rain Drops",
                 "start": 94,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -49525,8 +50149,8 @@
                 "artist": "Rain Drops",
                 "start": 95,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -49848,8 +50472,8 @@
                 "artist": "Rain Drops",
                 "start": 92,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -50019,8 +50643,8 @@
                 "artist": "Rain Drops",
                 "start": 2682,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -50028,8 +50652,8 @@
                 "artist": "Rain Drops",
                 "start": 2930,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -50370,8 +50994,8 @@
                 "artist": "Rain Drops",
                 "start": 166,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -50379,8 +51003,8 @@
                 "artist": "Rain Drops",
                 "start": 434,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -50388,8 +51012,8 @@
                 "artist": "Rain Drops",
                 "start": 639,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -50397,8 +51021,8 @@
                 "artist": "Rain Drops",
                 "start": 883,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -50406,8 +51030,8 @@
                 "artist": "Rain Drops",
                 "start": 1109,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -50415,8 +51039,8 @@
                 "artist": "Rain Drops",
                 "start": 1315,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -50424,8 +51048,8 @@
                 "artist": "Rain Drops",
                 "start": 1613,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -50433,8 +51057,8 @@
                 "artist": "Rain Drops",
                 "start": 2215,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -50442,8 +51066,8 @@
                 "artist": "Rain Drops",
                 "start": 2615,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -50451,8 +51075,39 @@
                 "artist": "Rain Drops",
                 "start": 2948,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
+                ]
+            }
+        ]
+    },
+    {
+        "youtubeId": "2JAxMU04AAE",
+        "title": "トンデモワンダーズ / sasakure.‌UK (covered by Rain Drops)",
+        "channel": "Rain Drops",
+        "date": "2022-01-30",
+        "thumbnail": "https://i.ytimg.com/vi/2JAxMU04AAE/mqdefault.jpg",
+        "category": [
+            "歌動画"
+        ],
+        "keywords": [
+            "Rain Drops",
+            "える",
+            "カバー曲",
+            "ジョー・力一",
+            "三枝明那",
+            "歌動画",
+            "童田明治",
+            "鈴木勝"
+        ],
+        "tags": [],
+        "songs": [
+            {
+                "title": "トンデモワンダーズ",
+                "artist": "sasakure.‌UK",
+                "start": 0,
+                "tags": [
+                    "カバー"
                 ]
             }
         ]
@@ -50573,6 +51228,31 @@
                 "start": 4856,
                 "tags": [
                     "カバー"
+                ]
+            }
+        ]
+    },
+    {
+        "youtubeId": "-cNay-ok_N0",
+        "title": "ラブヘイト / 緑仙 Cover",
+        "channel": "緑仙 / Ryushen",
+        "date": "2022-01-24",
+        "thumbnail": "https://i.ytimg.com/vi/-cNay-ok_N0/mqdefault.jpg",
+        "category": [
+            "歌動画"
+        ],
+        "keywords": [
+            "カバー曲",
+            "歌動画"
+        ],
+        "tags": [],
+        "songs": [
+            {
+                "title": "ラブヘイト",
+                "artist": "緑仙",
+                "start": 0,
+                "tags": [
+                    "オリジナル"
                 ]
             }
         ]
@@ -50759,8 +51439,8 @@
                 "artist": "Rain Drops",
                 "start": 1,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -50768,8 +51448,8 @@
                 "artist": "Rain Drops",
                 "start": 86,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -50777,8 +51457,8 @@
                 "artist": "Rain Drops",
                 "start": 122,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -50786,8 +51466,8 @@
                 "artist": "Rain Drops",
                 "start": 151,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -50803,8 +51483,8 @@
                 "artist": "Rain Drops",
                 "start": 216,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -50812,8 +51492,8 @@
                 "artist": "Rain Drops",
                 "start": 267,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -50821,8 +51501,8 @@
                 "artist": "Rain Drops",
                 "start": 293,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -50830,8 +51510,8 @@
                 "artist": "Rain Drops",
                 "start": 327,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -50880,8 +51560,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -50902,8 +51582,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -50924,8 +51604,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -50946,8 +51626,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -50968,8 +51648,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -51500,8 +52180,8 @@
                 "artist": "Rain Drops",
                 "start": 1,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -51509,8 +52189,8 @@
                 "artist": "Rain Drops",
                 "start": 40,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -51518,8 +52198,8 @@
                 "artist": "Rain Drops",
                 "start": 122,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -51527,8 +52207,8 @@
                 "artist": "Rain Drops",
                 "start": 152,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -51536,8 +52216,8 @@
                 "artist": "Rain Drops",
                 "start": 257,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -51545,8 +52225,8 @@
                 "artist": "Rain Drops",
                 "start": 292,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -51575,8 +52255,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 0,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             }
         ]
@@ -51656,8 +52336,8 @@
                 "artist": "cresc.",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "cresc."
+                    "cresc.",
+                    "オリジナル"
                 ]
             }
         ]
@@ -52274,8 +52954,8 @@
                 "artist": "Rain Drops",
                 "start": 65,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -52283,8 +52963,8 @@
                 "artist": "Rain Drops",
                 "start": 297,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -52292,8 +52972,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 545,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             },
             {
@@ -52349,8 +53029,8 @@
                 "artist": "cresc.",
                 "start": 2293,
                 "tags": [
-                    "オリジナル",
-                    "cresc."
+                    "cresc.",
+                    "オリジナル"
                 ]
             }
         ]
@@ -52614,8 +53294,8 @@
                 "artist": "cresc.",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "cresc."
+                    "cresc.",
+                    "オリジナル"
                 ]
             }
         ]
@@ -53270,8 +53950,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 0,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             }
         ]
@@ -54196,8 +54876,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 0,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             }
         ]
@@ -54217,8 +54897,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 0,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             }
         ]
@@ -54247,8 +54927,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 0,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             }
         ]
@@ -54413,8 +55093,8 @@
                 "artist": "cresc.",
                 "start": 2514,
                 "tags": [
-                    "オリジナル",
-                    "cresc."
+                    "cresc.",
+                    "オリジナル"
                 ]
             }
         ]
@@ -54609,8 +55289,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -54641,8 +55321,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -54673,8 +55353,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -54705,8 +55385,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -54737,8 +55417,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -54769,8 +55449,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -54821,8 +55501,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -54853,8 +55533,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -54885,8 +55565,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -54906,8 +55586,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -55068,8 +55748,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -55322,8 +56002,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -55331,8 +56011,8 @@
                 "artist": "Rain Drops",
                 "start": 25,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -55340,8 +56020,8 @@
                 "artist": "Rain Drops",
                 "start": 58,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -55349,8 +56029,8 @@
                 "artist": "Rain Drops",
                 "start": 106,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -55358,8 +56038,8 @@
                 "artist": "Rain Drops",
                 "start": 171,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -55367,8 +56047,8 @@
                 "artist": "Rain Drops",
                 "start": 235,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -55376,8 +56056,8 @@
                 "artist": "Rain Drops",
                 "start": 265,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -55385,8 +56065,8 @@
                 "artist": "Rain Drops",
                 "start": 346,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -55394,8 +56074,8 @@
                 "artist": "Rain Drops",
                 "start": 368,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -55426,8 +56106,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -55713,7 +56393,7 @@
         "songs": [
             {
                 "title": "9月4日（土）",
-                "artist": "バンドハラスメント",
+                "artist": "",
                 "start": 1200,
                 "tags": [
                     "カバー"
@@ -55802,8 +56482,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -55827,8 +56507,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -56138,8 +56818,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -56213,29 +56893,6 @@
         ]
     },
     {
-        "youtubeId": "3IjuH4y2ErY",
-        "title": "サリシノハラ feat. 弦月藤士郎",
-        "channel": "緑仙",
-        "date": "2021-07-30",
-        "category": [
-            "歌動画"
-        ],
-        "keywords": [
-            "弦月藤士郎",
-            "未分類"
-        ],
-        "songs": [
-            {
-                "title": "サリシノハラ",
-                "artist": "みきとP",
-                "start": 0,
-                "tags": [
-                    "カバー"
-                ]
-            }
-        ]
-    },
-    {
         "youtubeId": "8089nQI8Uv0",
         "title": "【しゅきぴ】ねもぺろ from でんぱ組.inc「しゅきしゅきしゅきぴ♡がとまらないっ…！」歌ってみた【緑仙/相羽ういは/にじさんじ】",
         "channel": "緑仙 / Ryushen",
@@ -56253,6 +56910,29 @@
             {
                 "title": "しゅきしゅきしゅきぴ♡がとまらないっ…！",
                 "artist": "ねもぺろ from でんぱ組.inc",
+                "start": 0,
+                "tags": [
+                    "カバー"
+                ]
+            }
+        ]
+    },
+    {
+        "youtubeId": "3IjuH4y2ErY",
+        "title": "サリシノハラ feat. 弦月藤士郎",
+        "channel": "緑仙",
+        "date": "2021-07-30",
+        "category": [
+            "歌動画"
+        ],
+        "keywords": [
+            "弦月藤士郎",
+            "未分類"
+        ],
+        "songs": [
+            {
+                "title": "サリシノハラ",
+                "artist": "みきとP",
                 "start": 0,
                 "tags": [
                     "カバー"
@@ -56321,8 +57001,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -57778,8 +58458,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -57845,8 +58525,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -57945,8 +58625,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -57979,8 +58659,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -58156,15 +58836,16 @@
             },
             {
                 "title": "蜜ノ味 【2020.05.26】",
-                "artist": "",
+                "artist": "Rain Drops",
                 "start": 4062,
                 "tags": [
-                    "カバー"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
                 "title": "I LOVE… 【2020.03.09】",
-                "artist": "ツギネ",
+                "artist": "Official髭男dism",
                 "start": 4245,
                 "tags": [
                     "カバー"
@@ -59817,8 +60498,8 @@
                 "artist": "Rain Drops",
                 "start": 1686,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -59889,8 +60570,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -59921,8 +60602,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -60089,8 +60770,8 @@
                 "artist": "こじらせハラスメント",
                 "start": 0,
                 "tags": [
-                    "こじらせハラスメント",
-                    "オリジナル"
+                    "オリジナル",
+                    "こじらせハラスメント"
                 ]
             }
         ]
@@ -60118,8 +60799,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -61190,14 +61871,17 @@
         ]
     },
     {
-        "youtubeId": "sRVqXkThnlk",
-        "title": "【メンバー限定動画】三文小説の収録一発目の声",
-        "channel": "緑仙 / Ryushen",
+        "youtubeId": "fYkljl7xlF0",
+        "title": "三文小説 / King Gnu (covered by 緑仙)",
+        "channel": "緑仙",
         "date": "2021-03-04",
         "category": [
-            "歌配信"
+            "歌動画"
         ],
-        "keywords": [],
+        "keywords": [
+            "カバー曲",
+            "歌動画"
+        ],
         "songs": [
             {
                 "title": "三文小説",
@@ -61210,17 +61894,14 @@
         ]
     },
     {
-        "youtubeId": "fYkljl7xlF0",
-        "title": "三文小説 / King Gnu (covered by 緑仙)",
-        "channel": "緑仙",
+        "youtubeId": "sRVqXkThnlk",
+        "title": "【メンバー限定動画】三文小説の収録一発目の声",
+        "channel": "緑仙 / Ryushen",
         "date": "2021-03-04",
         "category": [
-            "歌動画"
+            "歌配信"
         ],
-        "keywords": [
-            "カバー曲",
-            "歌動画"
-        ],
+        "keywords": [],
         "songs": [
             {
                 "title": "三文小説",
@@ -62115,8 +62796,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -62398,8 +63079,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -62762,8 +63443,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -62794,8 +63475,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -62826,8 +63507,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -62858,8 +63539,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -62890,8 +63571,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -62911,8 +63592,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -62932,8 +63613,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -63441,8 +64122,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -64510,8 +65191,8 @@
                 "artist": "Rain Drops",
                 "start": 1651,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             },
             {
@@ -64519,8 +65200,8 @@
                 "artist": "Rain Drops",
                 "start": 2086,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -65030,8 +65711,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -65406,6 +66087,31 @@
         ]
     },
     {
+        "youtubeId": "0UuAmgo2CJ4",
+        "title": "フタリボシ (covered by いのるぱんだ)",
+        "channel": "緑仙 / Ryushen",
+        "date": "2020-07-07",
+        "category": [
+            "歌動画"
+        ],
+        "keywords": [
+            "いのるぱんだ",
+            "カバー曲",
+            "シスター・クレア",
+            "歌動画"
+        ],
+        "songs": [
+            {
+                "title": "フタリボシ",
+                "artist": "40mP",
+                "start": 0,
+                "tags": [
+                    "カバー"
+                ]
+            }
+        ]
+    },
+    {
         "youtubeId": "0uRcs3cRDF4",
         "title": "歌配信、深夜、ボカロ。何も起きないはずがなく…",
         "channel": "緑仙",
@@ -65559,31 +66265,6 @@
                 "title": "starlet",
                 "artist": "hayashi",
                 "start": 5915,
-                "tags": [
-                    "カバー"
-                ]
-            }
-        ]
-    },
-    {
-        "youtubeId": "0UuAmgo2CJ4",
-        "title": "フタリボシ (covered by いのるぱんだ)",
-        "channel": "緑仙 / Ryushen",
-        "date": "2020-07-07",
-        "category": [
-            "歌動画"
-        ],
-        "keywords": [
-            "いのるぱんだ",
-            "カバー曲",
-            "シスター・クレア",
-            "歌動画"
-        ],
-        "songs": [
-            {
-                "title": "フタリボシ",
-                "artist": "40mP",
-                "start": 0,
                 "tags": [
                     "カバー"
                 ]
@@ -66469,8 +67150,8 @@
                 "artist": "Rain Drops - 三枝明那",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -66493,8 +67174,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -66525,8 +67206,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -66583,8 +67264,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -66615,8 +67296,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -66647,8 +67328,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -66668,8 +67349,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -66689,8 +67370,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -66710,8 +67391,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -67868,8 +68549,8 @@
                 "artist": "Rain Drops",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "Rain Drops"
+                    "Rain Drops",
+                    "オリジナル"
                 ]
             }
         ]
@@ -69300,6 +69981,32 @@
         ]
     },
     {
+        "youtubeId": "V654oSE_yhE",
+        "title": "ロメオ / 夢追翔＆加賀美ハヤト with 緑仙 (Cover)",
+        "channel": "緑仙 / Ryushen",
+        "date": "2020-02-14",
+        "category": [
+            "歌動画"
+        ],
+        "keywords": [
+            "le jouet",
+            "カバー曲",
+            "加賀美ハヤト",
+            "夢追翔",
+            "歌動画"
+        ],
+        "songs": [
+            {
+                "title": "ロメオ",
+                "artist": "HoneyWorks",
+                "start": 0,
+                "tags": [
+                    "カバー"
+                ]
+            }
+        ]
+    },
+    {
         "youtubeId": "Bh2D_D9fz1k",
         "title": "緑仙と因幡はねる「かわE」byヤバイTシャツ屋さん #みどねる",
         "channel": "緑仙 / Ryushen",
@@ -69341,32 +70048,6 @@
             {
                 "title": "バレンタイン・キッス",
                 "artist": "国生さゆり",
-                "start": 0,
-                "tags": [
-                    "カバー"
-                ]
-            }
-        ]
-    },
-    {
-        "youtubeId": "V654oSE_yhE",
-        "title": "ロメオ / 夢追翔＆加賀美ハヤト with 緑仙 (Cover)",
-        "channel": "緑仙 / Ryushen",
-        "date": "2020-02-14",
-        "category": [
-            "歌動画"
-        ],
-        "keywords": [
-            "le jouet",
-            "カバー曲",
-            "加賀美ハヤト",
-            "夢追翔",
-            "歌動画"
-        ],
-        "songs": [
-            {
-                "title": "ロメオ",
-                "artist": "HoneyWorks",
                 "start": 0,
                 "tags": [
                     "カバー"
@@ -71743,8 +72424,8 @@
                 "artist": "ERRors(える, 夕陽リリ, 緑仙)",
                 "start": 0,
                 "tags": [
-                    "オリジナル",
-                    "ERRors"
+                    "ERRors",
+                    "オリジナル"
                 ]
             }
         ]
@@ -73940,6 +74621,29 @@
         ]
     },
     {
+        "youtubeId": "7pObaK-isfU",
+        "title": "The Beast. / スペクタクルP (covered by 緑仙)",
+        "channel": "緑仙",
+        "date": "2019-09-16",
+        "category": [
+            "歌動画"
+        ],
+        "keywords": [
+            "カバー曲",
+            "歌動画"
+        ],
+        "songs": [
+            {
+                "title": "The Beast.",
+                "artist": "スペクタクルP",
+                "start": 0,
+                "tags": [
+                    "カバー"
+                ]
+            }
+        ]
+    },
+    {
         "youtubeId": "LOIxo-vy0-g",
         "title": "【LIVE】ボカロうたうぜぜ【#緑仙】",
         "channel": "緑仙",
@@ -74061,29 +74765,6 @@
                 "title": "チェックエンチェイス",
                 "artist": "カラスヤサボウ, やうり",
                 "start": 3829,
-                "tags": [
-                    "カバー"
-                ]
-            }
-        ]
-    },
-    {
-        "youtubeId": "7pObaK-isfU",
-        "title": "The Beast. / スペクタクルP (covered by 緑仙)",
-        "channel": "緑仙",
-        "date": "2019-09-16",
-        "category": [
-            "歌動画"
-        ],
-        "keywords": [
-            "カバー曲",
-            "歌動画"
-        ],
-        "songs": [
-            {
-                "title": "The Beast.",
-                "artist": "スペクタクルP",
-                "start": 0,
                 "tags": [
                     "カバー"
                 ]
@@ -74843,6 +75524,34 @@
                 "title": "革命デュアリズム",
                 "artist": "水樹奈々×T.M.Revolution",
                 "start": 2117,
+                "tags": [
+                    "カバー"
+                ]
+            }
+        ]
+    },
+    {
+        "youtubeId": "xAICL3fiIYY",
+        "title": "【デレマス】Trancing Pulse 【にじさんじ/cresc.で歌ってみた】",
+        "channel": "シスター・クレア -SisterClaire-",
+        "date": "2019-08-23",
+        "thumbnail": "https://i.ytimg.com/vi/xAICL3fiIYY/mqdefault.jpg",
+        "category": [
+            "歌動画"
+        ],
+        "keywords": [
+            "cresc.",
+            "カバー曲",
+            "シスター・クレア",
+            "ドーラ",
+            "歌動画"
+        ],
+        "tags": [],
+        "songs": [
+            {
+                "title": "シスター・クレア",
+                "artist": "",
+                "start": 262,
                 "tags": [
                     "カバー"
                 ]

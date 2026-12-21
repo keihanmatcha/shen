@@ -1,5 +1,18 @@
 [
   {
+    "youtubeId": "n-kvSQq5DrY",
+    "title": "【雑談】雪だ",
+    "channel": "緑仙 / Ryushen",
+    "date": "2026-12-20",
+    "thumbnail": "https://i.ytimg.com/vi/n-kvSQq5DrY/mqdefault.jpg",
+    "category": [
+      "雑談"
+    ],
+    "keywords": [],
+    "tags": [],
+    "songs": []
+  },
+  {
     "youtubeId": "fZu2nKvkb04",
     "title": "食べる？食べない？どっち？ #3秒ルール",
     "channel": "七次元生徒会",
@@ -1651,7 +1664,7 @@
     "songs": [
       {
         "title": "ねぇ、このまま",
-        "artist": "七次元生徒会!",
+        "artist": "",
         "start": 0
       }
     ]
@@ -2517,7 +2530,7 @@
       },
       {
         "title": "ねぇ、このまま",
-        "artist": "七次元生徒会!",
+        "artist": "",
         "start": 122
       },
       {
@@ -4513,7 +4526,7 @@
       },
       {
         "title": "ビビデバ with 星街すいせい",
-        "artist": "失いP",
+        "artist": "タカオカミズキ",
         "start": 2760
       },
       {
@@ -4742,7 +4755,7 @@
       },
       {
         "title": "イージュー★ライダー with えま★おうがすと",
-        "artist": "accord355",
+        "artist": "奥田民生",
         "start": 6267
       }
     ]
@@ -4896,7 +4909,7 @@
     "songs": [
       {
         "title": "七次元生徒会、活動開始！",
-        "artist": "七次元生徒会!",
+        "artist": "",
         "start": 0
       }
     ]
@@ -4983,7 +4996,7 @@
       },
       {
         "title": "サリシノハラ",
-        "artist": "りぶ",
+        "artist": "みきとP",
         "start": 2498
       },
       {
@@ -6705,7 +6718,7 @@
       },
       {
         "title": "ビビデバ with 星街すいせい",
-        "artist": "失いP",
+        "artist": "タカオカミズキ",
         "start": 3741
       },
       {
@@ -8272,128 +8285,118 @@
     "tags": [],
     "songs": [
       {
-        "title": "木綿のハンカチーフ",
-        "artist": "太田裕美",
+        "title": "momen no handkerchief",
+        "artist": "Ōta Hiromi",
         "start": 246
       },
       {
-        "title": "二人静 -「天河伝説殺人事件」より",
-        "artist": "中森明菜",
-        "start": 514
-      },
-      {
-        "title": "スマイル・フォー・ミー",
-        "artist": "河合奈保子",
+        "title": "smile for me",
+        "artist": "Kawai Nahoko",
         "start": 864
       },
       {
-        "title": "僕笑っちゃいます",
-        "artist": "風見慎吾(現：風見しんご)",
+        "title": "boku waracchaimasu",
+        "artist": "Kazami Shingo",
         "start": 1086
       },
       {
-        "title": "どうにもとまらない",
-        "artist": "山本リンダ",
+        "title": "dōnimo tomaranai",
+        "artist": "Yamamoto Linda",
         "start": 1444
       },
       {
-        "title": "キャンディ",
-        "artist": "原田真二",
+        "title": "Candy",
+        "artist": "harada shinji",
         "start": 1640
       },
       {
-        "title": "うしろゆびさされ組",
-        "artist": "うしろゆびさされ組",
-        "start": 1869
-      },
-      {
-        "title": "青いスタスィオン",
-        "artist": "河合その子",
+        "title": "aoi station",
+        "artist": "kawai sonoko",
         "start": 2142
       },
       {
         "title": "SUMMER EYES",
-        "artist": "菊池桃子",
+        "artist": "kikuchi momoko",
         "start": 2412
       },
       {
-        "title": "わたしの首領",
-        "artist": "石野真子",
+        "title": "watashi no don",
+        "artist": "ishino mako",
         "start": 2639
       },
       {
-        "title": "思秋期",
-        "artist": "岩崎宏美",
+        "title": "shishūki",
+        "artist": "iwasaki hiromi",
         "start": 2837
       },
       {
-        "title": "人形の家",
-        "artist": "弘田三枝子",
+        "title": "ningyō no ie",
+        "artist": "hirota mieko",
         "start": 3100
       },
       {
-        "title": "銀河系まで飛んで行け！",
-        "artist": "キャンディーズ",
+        "title": "Gingakei Made Tondeike!",
+        "artist": "Candies",
         "start": 3392
       },
       {
-        "title": "雲のように風のように",
-        "artist": "佐野量子",
+        "title": "kumo no yō ni kaze no yō ni",
+        "artist": "sano ryōko",
         "start": 3690
       },
       {
-        "title": "レモネードの夏",
-        "artist": "松田聖子",
+        "title": "lemonade no natsu",
+        "artist": "matsuda seiko",
         "start": 3944
       },
       {
-        "title": "まちぶせ",
-        "artist": "三木聖子",
+        "title": "machibuse",
+        "artist": "miki seiko",
         "start": 4181
       },
       {
-        "title": "真夜中のドア～Stay With Me",
-        "artist": "松原みき",
+        "title": "mayonaka no door~ Stay With Me",
+        "artist": "matsubara miki",
         "start": 4422
       },
       {
-        "title": "ハイスクールララバイ",
-        "artist": "イモ欽トリオ",
+        "title": "High School Lullaby",
+        "artist": "imokin trio",
         "start": 4776
       },
       {
-        "title": "雨のプラネタリウム",
-        "artist": "原田知世",
+        "title": "ame no planetarium",
+        "artist": "harada tomoyo",
         "start": 5051
       },
       {
-        "title": "天使のボディーガード",
-        "artist": "ゆうゆ with おニャン子クラブ",
+        "title": "tenshi no bodyguard",
+        "artist": "Iwai Yukiko",
         "start": 5422
       },
       {
-        "title": "GOOD-BYE SEASON",
-        "artist": "森高千里",
+        "title": "GOOD - BYE SEASON",
+        "artist": "moritaka senri",
         "start": 5658
       },
       {
-        "title": "十戒 (1984)",
-        "artist": "中森明菜",
+        "title": "jikkai (1984)",
+        "artist": "nakamori akina",
         "start": 5929
       },
       {
-        "title": "フライディ・チャイナタウン",
-        "artist": "泰葉",
+        "title": "fly day chinatown",
+        "artist": "yasuha",
         "start": 6182
       },
       {
-        "title": "ギザギザハートの子守唄",
-        "artist": "チェッカーズ",
+        "title": "giza giza hāto no komoriuta",
+        "artist": "Checkers",
         "start": 6436
       },
       {
-        "title": "E気持",
-        "artist": "沖田浩之",
+        "title": "E kimochi",
+        "artist": "okita hiroyuki",
         "start": 6620
       }
     ]
@@ -10061,7 +10064,7 @@
       },
       {
         "title": "ブギーマン",
-        "artist": "Rain Drops",
+        "artist": "U-Ray",
         "start": 502
       },
       {
@@ -10076,7 +10079,7 @@
       },
       {
         "title": "魅惑の華",
-        "artist": "Rain Drops",
+        "artist": "",
         "start": 993
       },
       {
@@ -10086,22 +10089,22 @@
       },
       {
         "title": "セルフィーDimension",
-        "artist": "Rain Drops",
+        "artist": "",
         "start": 1368
       },
       {
         "title": "明日は日曜日",
-        "artist": "Rain Drops",
+        "artist": "",
         "start": 1662
       },
       {
         "title": "formula",
-        "artist": "ALPHA DRIVE ONE",
+        "artist": "Azarashi",
         "start": 2031
       },
       {
         "title": "蜜ノ味",
-        "artist": "Rain Drops",
+        "artist": "",
         "start": 2319
       },
       {
@@ -10717,22 +10720,22 @@
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 1380
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 1520
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 1525
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 1540
       },
       {
@@ -10742,12 +10745,12 @@
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 1555
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 1560
       }
     ]
@@ -11338,22 +11341,22 @@
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 1380
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 1520
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 1525
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 1540
       },
       {
@@ -11363,12 +11366,12 @@
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 1555
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 1560
       }
     ]
@@ -11453,17 +11456,17 @@
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 1020
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 1320
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 1350
       },
       {
@@ -11473,7 +11476,7 @@
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 1500
       }
     ]
@@ -12838,7 +12841,7 @@
       },
       {
         "title": "マリーゴールド with 水面まどか",
-        "artist": "あいみょん",
+        "artist": "ザ・ポリプテルス",
         "start": 6036
       },
       {
@@ -13754,83 +13757,133 @@
     "tags": [],
     "songs": [
       {
-        "title": "虹色のPuddle(全員) with 文野環,森中花咲,歌配信,立伝都々,竜胆尊",
-        "artist": "",
+        "title": "Hurrah!!",
+        "artist": "Nijisanji (Everyone)",
         "start": 119
       },
       {
-        "title": "Hurrah!!(全員) with 文野環,森中花咲,歌配信,立伝都々,竜胆尊",
-        "artist": "",
-        "start": 386
-      },
-      {
-        "title": "にぎにじたうん(森中花咲&文野環)",
-        "artist": "",
+        "title": "Nijiiro no Puddle",
+        "artist": "Nijisanji (Everyone)",
         "start": 609
       },
       {
-        "title": "ゲーム・ボーイ・アワー(緑仙)",
-        "artist": "",
+        "title": "Miraffle**",
+        "artist": "Petit Fleurs (Mikoto and Kazaki)",
         "start": 1176
       },
       {
-        "title": "放課後シャングリラ(緑仙)",
-        "artist": "",
+        "title": "Game Boy Hour",
+        "artist": "Yashiro Kizuku (Ryushen)",
+        "start": 1510
+      },
+      {
+        "title": "Koi no Oshiuri",
+        "artist": "Hoshikawa Sara (Mikoto)",
         "start": 1829
       },
       {
-        "title": "DONBURA KONBURA SPEAKERS(緑仙&文野環&立伝都々)",
-        "artist": "",
+        "title": "Hokago Shangri La",
+        "artist": "Uzuki Kou (Ryushen)",
+        "start": 2173
+      },
+      {
+        "title": "Shin Himawaring Night ~DOUKOKU da Mon~",
+        "artist": "Honma Himawari (Mikoto)",
+        "start": 2442
+      },
+      {
+        "title": "Delulu",
+        "artist": "Voltaction (Mikoto and Toto)",
+        "start": 2817
+      },
+      {
+        "title": "Attouteki Sonzaikan",
+        "artist": "Lulu and Debiru (Ryushen & Mikoto)",
         "start": 3095
       },
       {
-        "title": "Jam Jam(緑仙)",
-        "artist": "",
+        "title": "DONBURA KONBURA SPEAKERS",
+        "artist": "Ranunculus (Ryushen, Tamaki and Toto)",
+        "start": 3429
+      },
+      {
+        "title": "Night Spider",
+        "artist": "Trinity (Mikoto and Toto)",
         "start": 3789
       },
       {
-        "title": "Aimless Story(森中花咲)",
-        "artist": "",
+        "title": "Jam Jam",
+        "artist": "Kanae (Ryushen)",
         "start": 4049
       },
       {
-        "title": "ホントの足跡(文野環)",
-        "artist": "",
+        "title": "Aimless Story",
+        "artist": "Shizuka Rin (Kazaki)",
+        "start": 4285
+      },
+      {
+        "title": "Alche Miss Katrina",
+        "artist": "Ange Katrina (Mikoto)",
         "start": 4595
       },
       {
-        "title": "Abyssal Zone(緑仙&森中花咲&立伝都々)",
-        "artist": "",
+        "title": "Honto no Ashiato",
+        "artist": "Fumino Tamaki (Tamaki Herself)",
+        "start": 4807
+      },
+      {
+        "title": "Ittan STAY TONIGHT",
+        "artist": "Fuwa Minato (Mikoto and Toto)",
         "start": 5052
       },
       {
-        "title": "Bastet(文野環)",
-        "artist": "",
+        "title": "Abyssal Zone",
+        "artist": "Nornis (Ryushen, Kazaki and Toto)",
+        "start": 5260
+      },
+      {
+        "title": "Dokidoki Kyun! de Daiboso",
+        "artist": "Ayakaki (Mikoto and Toto while Tamaki was dancing)",
         "start": 5471
       },
       {
-        "title": "下剋上(緑仙)",
-        "artist": "一行P",
+        "title": "Diamond City Lights",
+        "artist": "Lazulight [First Chorus Only] (Mikoto)",
+        "start": 5687
+      },
+      {
+        "title": "Bestet",
+        "artist": "Fumino Tamaki (Tamaki Herself)",
         "start": 5797
       },
       {
-        "title": "Moon!(森中花咲)",
-        "artist": "",
+        "title": "Gekokujo",
+        "artist": "Morinaka Kazaki [First Chorus Only] (Ryushen)",
         "start": 5902
       },
       {
-        "title": "アンチグラビティ・ガール(立伝都々)",
-        "artist": "",
+        "title": "Moon!",
+        "artist": "Tsukino Mito [First Chorus Only] (Kazaki)",
         "start": 5992
       },
       {
-        "title": "Virtual to LIVE(全員) with 文野環,森中花咲,歌配信,立伝都々,竜胆尊",
-        "artist": "雪银",
+        "title": "Anti Gravity Girl",
+        "artist": "Tsukino Mito (Toto)",
+        "start": 6098
+      },
+      {
+        "title": "Im gonna be OK",
+        "artist": "TogaNoir [Toya, Gaku, Kanae, and Kuzuha] (Mikoto & Kazaki)",
+        "start": 6368
+      },
+      {
+        "title": "Mera Mera Heart",
+        "artist": "Air, Naru, Kakeru, and Kou (Ryushen & Mikoto)",
         "start": 6617
       },
       {
-        "title": "にじさんじの曲の奥深さを知りましたね。",
-        "artist": "",
+        "title": "Virtual to LIVE",
+        "artist": "Nijisanji (Everyone)",
         "start": 7027
       }
     ]
@@ -13873,7 +13926,7 @@
     "songs": [
       {
         "title": "Tuning",
-        "artist": "Midnight Grand Orchestra",
+        "artist": "리아:p",
         "start": 0
       }
     ]
@@ -15758,7 +15811,7 @@
       },
       {
         "title": "終演",
-        "artist": "ウマシカて",
+        "artist": "マスイ",
         "start": 720
       },
       {
@@ -15773,7 +15826,7 @@
       },
       {
         "title": "終演",
-        "artist": "ウマシカて",
+        "artist": "マスイ",
         "start": 940
       },
       {
@@ -16309,21 +16362,6 @@
       "夜見れな",
       "栞葉るり",
       "樋口楓"
-    ],
-    "tags": [],
-    "songs": []
-  },
-  {
-    "youtubeId": "0Pk-PmrwaKY",
-    "title": "#CDJ2526 出演決定！ #緑仙 去年の熱狂ステージをチラ見せ①",
-    "channel": "緑仙 / Ryushen",
-    "date": "2025-11-12",
-    "thumbnail": "https://i.ytimg.com/vi/0Pk-PmrwaKY/mqdefault.jpg",
-    "category": [
-      "未分類"
-    ],
-    "keywords": [
-      "CDJ2526"
     ],
     "tags": [],
     "songs": []
@@ -17302,7 +17340,7 @@
     "songs": [
       {
         "title": "OVERDRIVE",
-        "artist": "岩崎琢",
+        "artist": "Coch",
         "start": 0
       }
     ]
@@ -19692,9 +19730,29 @@
     "tags": [],
     "songs": [
       {
-        "title": "歌枠 ｜ 邦ロックカラオケ‼夏だ～～～～～～🐼💭",
-        "artist": "",
-        "start": 0
+        "title": "革命",
+        "artist": "andymori",
+        "start": 215
+      },
+      {
+        "title": "クラブナイト",
+        "artist": "andymori",
+        "start": 328
+      },
+      {
+        "title": "Lani",
+        "artist": "FOMARE",
+        "start": 614
+      },
+      {
+        "title": "ヨルヲムカエニ",
+        "artist": "kobore",
+        "start": 835
+      },
+      {
+        "title": "愛してみてよ減るもんじゃないし",
+        "artist": "ねぐせ。",
+        "start": 1057
       }
     ]
   },
@@ -20032,9 +20090,64 @@
     "tags": [],
     "songs": [
       {
-        "title": "俺たちがどじゃ青年だ。 #にじ甲2025",
+        "title": "🐼胸を焦がして走り出した",
         "artist": "",
-        "start": 0
+        "start": 61
+      },
+      {
+        "title": "🌈息を切らして風を呼んで",
+        "artist": "",
+        "start": 73
+      },
+      {
+        "title": "🌈意味を重ねてともに泣いて",
+        "artist": "",
+        "start": 93
+      },
+      {
+        "title": "🌈円を描いて肩を組んで",
+        "artist": "",
+        "start": 181
+      },
+      {
+        "title": "🌈塁を飛び立つ一縷の希望",
+        "artist": "",
+        "start": 201
+      },
+      {
+        "title": "🪄︎︎Just wanna reach you, won't fade away.",
+        "artist": "",
+        "start": 221
+      },
+      {
+        "title": "♥️🦋‪君が居たから続けたいんだ",
+        "artist": "",
+        "start": 230
+      },
+      {
+        "title": "(WOW OH OH OH……)",
+        "artist": "danierukunP",
+        "start": 241
+      },
+      {
+        "title": "背負った覚悟に",
+        "artist": "",
+        "start": 251
+      },
+      {
+        "title": "響いた歓声",
+        "artist": "",
+        "start": 256
+      },
+      {
+        "title": "🌈靴を汚して砂をあげて",
+        "artist": "",
+        "start": 293
+      },
+      {
+        "title": "(WOW OH OH OH……)",
+        "artist": "danierukunP",
+        "start": 316
       }
     ]
   },
@@ -25310,109 +25423,54 @@
     "tags": [],
     "songs": [
       {
-        "title": "命短し恋せよ乙女",
-        "artist": "MOSHIMO",
-        "start": 115
-      },
-      {
         "title": "コイスルオトメ",
-        "artist": "いきものがかり",
-        "start": 356
+        "artist": "ポンコツロマン, あすたりすく",
+        "start": 364
       },
       {
         "title": "気まぐれロマンティック",
-        "artist": "いきものがかり",
-        "start": 686
+        "artist": "ひつまぶP",
+        "start": 687
       },
       {
-        "title": "I LOVE...",
-        "artist": "Official髭男dism",
-        "start": 942
-      },
-      {
-        "title": "ブルーアンビエンス (feat.asmi)",
-        "artist": "Mrs. GREEN APPLE",
-        "start": 1236
+        "title": "ILOVE",
+        "artist": "大塩杭夢",
+        "start": 952
       },
       {
         "title": "CHE.R.RY",
-        "artist": "YUI",
-        "start": 1498
-      },
-      {
-        "title": "ノールス",
-        "artist": "シンガーズハイ",
-        "start": 1734
-      },
-      {
-        "title": "風吹けば恋",
-        "artist": "チャットモンチー",
-        "start": 1918
+        "artist": "yksb",
+        "start": 1508
       },
       {
         "title": "僕に彼女ができたんだ",
-        "artist": "SHISHAMO",
-        "start": 2161
-      },
-      {
-        "title": "君と夏フェス",
-        "artist": "SHISHAMO",
-        "start": 2365
-      },
-      {
-        "title": "君のバンド",
-        "artist": "コレサワ",
-        "start": 2607
+        "artist": "",
+        "start": 2176
       },
       {
         "title": "あたしを彼女にしたいなら",
-        "artist": "コレサワ",
+        "artist": "",
         "start": 2872
       },
       {
         "title": "ボーイフレンド",
-        "artist": "aiko",
-        "start": 3131
+        "artist": "グミ",
+        "start": 3148
       },
       {
         "title": "カブトムシ",
-        "artist": "aiko",
-        "start": 3427
-      },
-      {
-        "title": "トゥインクル",
-        "artist": "Junky",
-        "start": 3753
-      },
-      {
-        "title": "キャットフード",
-        "artist": "doriko",
-        "start": 3983
-      },
-      {
-        "title": "ロミオとシンデレラ",
-        "artist": "doriko",
-        "start": 4283
+        "artist": "yes",
+        "start": 3436
       },
       {
         "title": "君はロックを聴かない",
-        "artist": "あいみょん",
-        "start": 4581
+        "artist": "お吟",
+        "start": 4595
       },
       {
         "title": "愛を伝えたいだとか",
-        "artist": "あいみょん",
-        "start": 4841
-      },
-      {
-        "title": "イケナイ太陽",
-        "artist": "ORANGE RANGE",
-        "start": 5090
-      },
-      {
-        "title": "好き好き大好き",
-        "artist": "戸川純",
-        "start": 5343
+        "artist": "しゃべる帽子",
+        "start": 4844
       }
     ]
   },
@@ -25939,7 +25997,7 @@
       },
       {
         "title": "Pretender",
-        "artist": "Official髭男dism",
+        "artist": "DolphinE",
         "start": 6847
       },
       {
@@ -28249,13 +28307,7 @@
       "ライブイベント"
     ],
     "tags": [],
-    "songs": [
-      {
-        "title": "3rd MINI ALBUM『ゴチソウサマノススメ』2024年11月13日発売。\\n「イタダキマス」から始まり「ゴチソウサマ」で終わりを迎える「食」と「人生」をテーマに制作された音楽作品、ここに完結！\\nhttps://www.universal-music.co.jp/ryushen/3rd_al/\\n\\n※切り抜きの投稿に関して、連絡先を概要欄等に記載されている方のみ許可しています。\\n\\n\\n🐼￤グッズ",
-        "artist": "ボイス情報\\n￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\\n【にじさんじぷち2023】緑仙\\nhttps://shop.nijisanji.jp/s/niji/item/detail/SSZS-21003?ima=1704\\n\\n【Welcome Voice】緑仙\\n﻿https://shop.nijisanji.jp/s/niji/item/detail/dig-00904?ima=1719\\n\\n【緑仙】にじさんじマンスリーボイス【2020年4月～2021年3月期間】\\nhttps://shop.nijisanji.jp/s/niji/item/detail/dig-00645?ima=1719\\n\\n\\n📺￤活動情報\\n￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\\n\\nSong channel … https://www.youtube.com/channel/UCt5-0i4AVHXaWJrL8Wql3mw\\nGame channel … https://www.youtube.com/channel/UCTi_rzf5QIkXjhJjkbcAdTg\\n\\n公式HP … https://ryushen.pages.dev/\\n\\nmember … https://www.youtube.com/channel/UCt5-0i4AVHXaWJrL8Wql3mw/join\\nFan club … https://fanclub.nijisanji.jp/fanclubs/ryushen\\nAppleMusic … https://music.apple.com/jp/artist/%E7%B7%91%E4%BB%99/1453314533\\nTwitter … https://twitter.com/midori_2434\\n\\n感想ハッシュタグ：#緑仙の配信\\n\\n\\n🐼￤メンバーシップについて\\n￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\\n\\n特典①┃オリジナルバッジが名前の隣に付きます\\n特典②┃限定の絵文字が使えます\\n特典③┃雑談配信が視聴可能になります\\n特典④┃限定壁紙がゲットできます\\n\\n登録はこちら：https://www.youtube.com/channel/UCt5-0i4AVHXaWJrL8Wql3mw/join\\n\\n\\n💭￤その他情報・URLなど\\n￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\\n\\nにじさんじbooth：https://nijisanji.booth.pm/\\nにじさんじオフィシャルストア：https://shop.nijisanji.jp/\\nにじさんじ公式HP：https://www.nijisanji.jp/\\n✉Contact：https://www.nijisanji.jp/contact/\\n\\n※未成年者の視聴者の方々は、下記リンク先の注意事項もご覧ください。\\nhttps://www.anycolor.co.jp/notice-for-minors\\n\\n#雑談 #にじさんじ",
-        "start": 0
-      }
-    ]
+    "songs": []
   },
   {
     "youtubeId": "VvQBCj4z2dg",
@@ -29254,22 +29306,22 @@
       },
       {
         "title": "僕のこと",
-        "artist": "Mrs. GREEN APPLE",
+        "artist": "ペルソナ",
         "start": 1603
       },
       {
         "title": "I LOVE…",
-        "artist": "Official髭男dism",
+        "artist": "狸屋萬房",
         "start": 1741
       },
       {
         "title": "Pretender",
-        "artist": "Official髭男dism",
+        "artist": "DolphinE",
         "start": 2097
       },
       {
         "title": "長く短い祭",
-        "artist": "椎名林檎 & 浮雲",
+        "artist": "yuukiss",
         "start": 2541
       },
       {
@@ -29622,7 +29674,7 @@
       },
       {
         "title": "ビビデバ with 星街すいせい",
-        "artist": "失いP",
+        "artist": "タカオカミズキ",
         "start": 447
       },
       {
@@ -34666,19 +34718,39 @@
     "tags": [],
     "songs": [
       {
-        "title": "の叶高音ソロ",
+        "title": "ニコニコでかわいい",
         "artist": "",
-        "start": 139
+        "start": 12
       },
       {
-        "title": "のンゴ低音ソロ",
+        "title": "僕にしませんか？",
         "artist": "",
-        "start": 324
+        "start": 60
       },
       {
-        "title": "の明那儚げソロ",
+        "title": "かっこよすぎる",
         "artist": "",
-        "start": 337
+        "start": 93
+      },
+      {
+        "title": "わちゃわちゃ",
+        "artist": "",
+        "start": 131
+      },
+      {
+        "title": "声の艶がやばい",
+        "artist": "",
+        "start": 219
+      },
+      {
+        "title": "みどり先輩との相性良き",
+        "artist": "",
+        "start": 298
+      },
+      {
+        "title": "ここの流れ好き",
+        "artist": "",
+        "start": 330
       }
     ]
   },
@@ -35372,7 +35444,7 @@
     "songs": [
       {
         "title": "秘密のショコラ",
-        "artist": "こじらせハラスメント",
+        "artist": "",
         "start": 0
       }
     ]
@@ -35481,7 +35553,7 @@
     "songs": [
       {
         "title": "インターネットは最悪",
-        "artist": "こじらせハラスメント",
+        "artist": "",
         "start": 0
       }
     ]
@@ -35838,27 +35910,27 @@
         "start": 721
       },
       {
-        "title": "神様は死んだ、って",
-        "artist": "H3xagonP",
+        "title": "kamisama wa shinda, tte",
+        "artist": "",
         "start": 1014
       },
       {
-        "title": "バベル",
-        "artist": "ATOLS",
+        "title": "Babel",
+        "artist": "ひろやん",
         "start": 1261
       },
       {
-        "title": "美に入り彩を穿つ",
-        "artist": "TORA_V4",
+        "title": "Bi Ni Iri sai o ugatsu",
+        "artist": "",
         "start": 1397
       },
       {
-        "title": "青の一番星",
-        "artist": "snyorf",
+        "title": "ao no ichibanboshi",
+        "artist": "",
         "start": 1533
       },
       {
-        "title": "認めてくれなくたっていいよ",
+        "title": "mitomete kurenakutatte iiyo",
         "artist": "",
         "start": 1703
       },
@@ -35868,13 +35940,13 @@
         "start": 1935
       },
       {
-        "title": "チアリングレター",
+        "title": "Cheering Letter",
         "artist": "",
         "start": 2249
       },
       {
-        "title": "蒼い鳥",
-        "artist": "ぼか主",
+        "title": "Aoi Tori",
+        "artist": "",
         "start": 2539
       },
       {
@@ -36428,9 +36500,94 @@
     "tags": [],
     "songs": [
       {
-        "title": "「ジョークス」MV公開中‼",
-        "artist": "",
-        "start": 0
+        "title": "夢をかなえてドラえもん",
+        "artist": "mao",
+        "start": 128
+      },
+      {
+        "title": "ブルーバード",
+        "artist": "いきものがかり",
+        "start": 393
+      },
+      {
+        "title": "奈落の花",
+        "artist": "島みやえい子",
+        "start": 627
+      },
+      {
+        "title": "空色デイズ",
+        "artist": "中川翔子",
+        "start": 942
+      },
+      {
+        "title": "修羅",
+        "artist": "DOES",
+        "start": 1209
+      },
+      {
+        "title": "桃源郷エイリアン",
+        "artist": "serial TV drama",
+        "start": 1420
+      },
+      {
+        "title": "狂乱 Hey Kids!!",
+        "artist": "THE ORAL CIGARETTES",
+        "start": 1754
+      },
+      {
+        "title": "回レ!雪月花",
+        "artist": "ヒゲドライバー",
+        "start": 2021
+      },
+      {
+        "title": "かくしん的☆めたまるふぉ～ぜっ!",
+        "artist": "土間うまる",
+        "start": 2273
+      },
+      {
+        "title": "もってけ!セーラーふく",
+        "artist": "泉こなた, 柊かがみ, 柊つかさ, 高良みゆき",
+        "start": 2528
+      },
+      {
+        "title": "コネクト",
+        "artist": "ClariS",
+        "start": 2804
+      },
+      {
+        "title": "君の知らない物語",
+        "artist": "supercell",
+        "start": 3091
+      },
+      {
+        "title": "only my railgun",
+        "artist": "fripSide",
+        "start": 3445
+      },
+      {
+        "title": "渇いた叫び",
+        "artist": "FIELD OF VIEW",
+        "start": 4017
+      },
+      {
+        "title": "JOINT",
+        "artist": "川田まみ",
+        "start": 4294
+      },
+      {
+        "title": "ミックスナッツ",
+        "artist": "Official髭男dism",
+        "start": 4551
+      },
+      {
+        "title": "ちゅ、多様性。",
+        "artist": "ano",
+        "start": 4777
+      },
+      {
+        "title": "KICK BACK",
+        "artist": "米津玄師",
+        "start": 4980
       }
     ]
   },
@@ -41428,12 +41585,12 @@
       },
       {
         "title": "蜜ノ味",
-        "artist": "Rain Drops",
+        "artist": "",
         "start": 411
       },
       {
         "title": "シグナル",
-        "artist": "WANIMA",
+        "artist": "にすん。",
         "start": 608
       },
       {
@@ -41443,7 +41600,7 @@
       },
       {
         "title": "セルフィーDimension",
-        "artist": "Rain Drops",
+        "artist": "",
         "start": 1240
       },
       {
@@ -41458,12 +41615,12 @@
       },
       {
         "title": "白と嘘",
-        "artist": "Rain Drops",
+        "artist": "",
         "start": 1906
       },
       {
         "title": "ソワレ",
-        "artist": "星街すいせい",
+        "artist": "なまず",
         "start": 2173
       },
       {
@@ -41478,17 +41635,17 @@
       },
       {
         "title": "formula",
-        "artist": "ALPHA DRIVE ONE",
+        "artist": "Azarashi",
         "start": 2966
       },
       {
         "title": "ブギーマン",
-        "artist": "Rain Drops",
+        "artist": "U-Ray",
         "start": 3170
       },
       {
         "title": "魅惑の華",
-        "artist": "Rain Drops",
+        "artist": "",
         "start": 3390
       },
       {
@@ -41498,12 +41655,12 @@
       },
       {
         "title": "明日は日曜日",
-        "artist": "Rain Drops",
+        "artist": "",
         "start": 3818
       },
       {
         "title": "リフレインズ",
-        "artist": "Rain Drops",
+        "artist": "",
         "start": 4066
       },
       {
@@ -43420,214 +43577,379 @@
     "tags": [],
     "songs": [
       {
+        "title": "音入り　　(この先名前敬称略)",
+        "artist": "",
+        "start": 10
+      },
+      {
+        "title": "カメラ入り",
+        "artist": "",
+        "start": 60
+      },
+      {
         "title": "全力ブーメラン",
         "artist": "こじらせハラスメント",
-        "start": 66
+        "start": 65
       },
       {
-        "title": "ポーズ！！",
+        "title": "緑仙",
         "artist": "",
-        "start": 262
+        "start": 315
       },
       {
-        "title": "チョコ作って麻雀うってラジオ行った緑仙",
+        "title": "弦月藤士郎",
         "artist": "",
-        "start": 355
+        "start": 326
       },
       {
-        "title": "アフタヌーンティーの大根がハートにくり抜かれていた",
+        "title": "相羽ういは",
         "artist": "",
-        "start": 442
+        "start": 334
       },
       {
-        "title": "バレンタインは寝てた弦月",
+        "title": "ケツで媚びるな",
         "artist": "",
-        "start": 500
+        "start": 342
+      },
+      {
+        "title": "バレンタイン何したか",
+        "artist": "",
+        "start": 349
+      },
+      {
+        "title": "緑仙",
+        "artist": "",
+        "start": 354
+      },
+      {
+        "title": "ヌオー",
+        "artist": "",
+        "start": 384
+      },
+      {
+        "title": "相羽ういは",
+        "artist": "",
+        "start": 411
+      },
+      {
+        "title": "ドオーだった",
+        "artist": "",
+        "start": 415
+      },
+      {
+        "title": "アフタヌーンティーに大根",
+        "artist": "",
+        "start": 443
+      },
+      {
+        "title": "わかんないけど可愛くない",
+        "artist": "",
+        "start": 489
+      },
+      {
+        "title": "弦月藤士郎",
+        "artist": "",
+        "start": 498
+      },
+      {
+        "title": "そんなの沢山いるでしょ",
+        "artist": "",
+        "start": 546
       },
       {
         "title": "バレンタイン・キッス",
-        "artist": "国生 さゆり",
-        "start": 575
+        "artist": "織子",
+        "start": 569
       },
       {
-        "title": "ウインクしてくれるうーちゃん",
-        "artist": "",
-        "start": 602
-      },
-      {
-        "title": "弦月の手からチョコを取って食べる2人",
-        "artist": "",
-        "start": 625
-      },
-      {
-        "title": "カメラに向かってピースしてくれるこじハラちゃん",
-        "artist": "",
-        "start": 725
-      },
-      {
-        "title": "chocolate box (緑仙、弦月)",
+        "title": "chocolateBox　【弦月藤士郎＆緑仙】",
         "artist": "一億円P",
-        "start": 819
+        "start": 798
       },
       {
-        "title": "高音弦月",
+        "title": "掛け合い",
         "artist": "",
-        "start": 909
+        "start": 897
       },
       {
-        "title": "身長差!!",
-        "artist": "YOASO BIRU",
-        "start": 964
+        "title": "弦月一瞬のドアップ",
+        "artist": "",
+        "start": 915
       },
       {
-        "title": "ガチ恋距離！",
+        "title": "弦月ドアップ",
         "artist": "",
         "start": 991
       },
       {
-        "title": "すきっ！ (ういはちゃん)",
-        "artist": "ときめき♡宣伝部",
-        "start": 1056
-      },
-      {
-        "title": "fantasia衣装のうーちゃん",
+        "title": "すきっ！　【相羽ういは】",
         "artist": "",
-        "start": 1070
-      },
-      {
-        "title": "ぴょこぴょこしてるうーちゃん",
-        "artist": "",
-        "start": 1181
-      },
-      {
-        "title": "お顔近めのうーちゃん",
-        "artist": "",
-        "start": 1364
+        "start": 1055
       },
       {
         "title": "インターネットは最悪",
-        "artist": "こじらせハラスメント",
-        "start": 1375
-      },
-      {
-        "title": "後ろからケーキに座って登場",
         "artist": "",
-        "start": 1393
+        "start": 1380
       },
       {
-        "title": "セリフがバレンタイン仕様！？",
+        "title": "ういはちゃんソロ踊りパート的な",
         "artist": "",
-        "start": 1447
+        "start": 1502
       },
       {
-        "title": "弦月が寝落ちもちもちの動きしてる",
+        "title": "お話",
         "artist": "",
-        "start": 1476
+        "start": 1613
       },
       {
-        "title": "ここから立ち上がって踊る！",
+        "title": "気づいちゃった？",
         "artist": "",
-        "start": 1539
+        "start": 1635
       },
       {
-        "title": "3人が寄り添うように並ぶ",
+        "title": "数えてみなよ",
         "artist": "",
-        "start": 1593
+        "start": 1667
       },
       {
-        "title": "人数を数えるこじハラちゃん",
+        "title": "バレンタインらしい企画、理想のバレンタイン",
         "artist": "",
-        "start": 1671
+        "start": 1680
       },
       {
-        "title": "3を手で表す弦月",
+        "title": "誰が最初にやるか",
         "artist": "",
-        "start": 1707
+        "start": 1748
       },
       {
-        "title": "緑仙 (シチュ 動物園)",
+        "title": "ペンギンの骨格",
         "artist": "",
-        "start": 1901
+        "start": 1805
       },
       {
-        "title": "めちゃくちゃ動く弦月",
+        "title": "フラミンゴペンギンチョコレート",
         "artist": "",
-        "start": 2110
+        "start": 1827
       },
       {
-        "title": "弦月 (シチュ オカルト部の部長)",
-        "artist": "亮弦",
-        "start": 2165
-      },
-      {
-        "title": "オカルト部部長の動き",
+        "title": "緑仙　(動物園)",
         "artist": "",
-        "start": 2183
+        "start": 1895
       },
       {
-        "title": "ういはちゃん (シチュ 電車の隣)",
+        "title": "あ、猿だ。それは猿か？",
         "artist": "",
-        "start": 2320
+        "start": 1908
       },
       {
-        "title": "私の一番かわいいところ",
+        "title": "僕は猿じゃないよ~うわー",
         "artist": "",
-        "start": 2531
+        "start": 1950
       },
       {
-        "title": "最高に可愛いこじハラちゃん",
+        "title": "楽しそうだなあ人生",
         "artist": "",
-        "start": 2783
+        "start": 2042
       },
       {
-        "title": "大切なお知らせ (スペシャルゲスト ジョー･力一)",
-        "artist": "こじらせハラスメント",
+        "title": "動き草",
+        "artist": "",
+        "start": 2085
+      },
+      {
+        "title": "いつでも学生",
+        "artist": "",
+        "start": 2094
+      },
+      {
+        "title": "弦月アップ、動きマジで草",
+        "artist": "",
+        "start": 2101
+      },
+      {
+        "title": "増えたなあ",
+        "artist": "",
+        "start": 2124
+      },
+      {
+        "title": "弦月藤士郎　(オカルト部部長)",
+        "artist": "",
+        "start": 2162
+      },
+      {
+        "title": "ホラー",
+        "artist": "",
+        "start": 2182
+      },
+      {
+        "title": "あげる、食べなよッ！！",
+        "artist": "",
+        "start": 2192
+      },
+      {
+        "title": "相羽ういは　(電車)",
+        "artist": "",
+        "start": 2313
+      },
+      {
+        "title": "ういはちゃんの腰周りあたり",
+        "artist": "",
+        "start": 2333
+      },
+      {
+        "title": "ヤバ女",
+        "artist": "",
+        "start": 2356
+      },
+      {
+        "title": "ヤバ女がヤバ男と付き合ってる",
+        "artist": "",
+        "start": 2364
+      },
+      {
+        "title": "吊革に捕まってる2人",
+        "artist": "",
+        "start": 2388
+      },
+      {
+        "title": "ガシッ",
+        "artist": "",
+        "start": 2405
+      },
+      {
+        "title": "ビジネス",
+        "artist": "",
+        "start": 2470
+      },
+      {
+        "title": "さっき手繋がれた奴",
+        "artist": "",
+        "start": 2482
+      },
+      {
+        "title": "ハートを作る弦月",
+        "artist": "",
+        "start": 2507
+      },
+      {
+        "title": "わたしの一番可愛いところ",
+        "artist": "",
+        "start": 2527
+      },
+      {
+        "title": "足美",
+        "artist": "",
+        "start": 2789
+      },
+      {
+        "title": "大切なお知らせ",
+        "artist": "ぴぼ",
         "start": 2798
       },
       {
-        "title": "後ろ向きでふりふり",
+        "title": "筋肉",
         "artist": "",
-        "start": 2800
+        "start": 2844
       },
       {
-        "title": "三度目の正直にして待ちに待ったあの人が登場",
+        "title": "スペシャルゲスト",
+        "artist": "サカダケイ",
+        "start": 2985
+      },
+      {
+        "title": "スペシャルゲストはジョー・力一さん！、お話",
         "artist": "",
-        "start": 2986
+        "start": 3063
       },
       {
-        "title": "緊張しちゃうよー！のうーちゃん",
+        "title": "ケツ触ってた",
         "artist": "",
-        "start": 3305
+        "start": 3094
       },
       {
-        "title": "奇妙な動きをし始める2人",
+        "title": "本当に大切なお知らせ",
         "artist": "",
-        "start": 3445
+        "start": 3243
       },
       {
-        "title": "後ろからひょこひょこするこじハラちゃん",
+        "title": "1つ目",
         "artist": "",
-        "start": 3475
+        "start": 3244
       },
       {
-        "title": "秘密のショコラ",
-        "artist": "こじらせハラスメント",
-        "start": 3499
-      },
-      {
-        "title": "おしゃれをするこじハラちゃん",
+        "title": "制作中ですｯ！！",
         "artist": "",
-        "start": 3515
+        "start": 3279
       },
       {
-        "title": "わーお！",
+        "title": "2つ目",
         "artist": "",
-        "start": 3560
+        "start": 3317
       },
       {
-        "title": "寄り添う弦月",
+        "title": "SRだったお知らせ",
+        "artist": "",
+        "start": 3340
+      },
+      {
+        "title": "お話",
+        "artist": "",
+        "start": 3353
+      },
+      {
+        "title": "リスナーさんを手玉にとってる",
+        "artist": "",
+        "start": 3363
+      },
+      {
+        "title": "始まる前まで寝てた弦月",
+        "artist": "",
+        "start": 3388
+      },
+      {
+        "title": "困ったらあれやればいい部長",
+        "artist": "",
+        "start": 3438
+      },
+      {
+        "title": "皆も…",
+        "artist": "",
+        "start": 3457
+      },
+      {
+        "title": "チラチラチラチラ",
+        "artist": "",
+        "start": 3470
+      },
+      {
+        "title": "秘密のショコラ (新曲)",
+        "artist": "",
+        "start": 3492
+      },
+      {
+        "title": "最後までチラってる緑仙",
+        "artist": "",
+        "start": 3495
+      },
+      {
+        "title": "かわいい",
+        "artist": "Esp feЯ",
+        "start": 3571
+      },
+      {
+        "title": "動き何",
+        "artist": "",
+        "start": 3582
+      },
+      {
+        "title": "励まし弦月",
         "artist": "",
         "start": 3600
+      },
+      {
+        "title": "ライブ終了、手書きメッセージ的なやつ",
+        "artist": "",
+        "start": 3740
       }
     ]
   },
@@ -44079,79 +44401,134 @@
         "start": 60
       },
       {
-        "title": "Mr.Music with 企画,弦月藤士郎,渡会雲雀,西園チグサ,西弦緑渡",
-        "artist": "れるりり",
+        "title": "「Mr.Music」",
+        "artist": "",
         "start": 208
       },
       {
-        "title": "夜咄ディセイブ",
-        "artist": "渡会さん",
+        "title": "「夜咄ディセイブ」",
+        "artist": "",
         "start": 623
       },
       {
-        "title": "ミルククラウン・オン・ソーネチカ",
-        "artist": "弦月さん",
-        "start": 939
+        "title": "ひばの最近ついた優しい嘘",
+        "artist": "",
+        "start": 848
       },
       {
-        "title": "嗚呼、素晴らしきニャン生",
-        "artist": "緑仙さん・西園さん",
-        "start": 1291
+        "title": "「ミルククラウン・オン・ソーネチカ」",
+        "artist": "",
+        "start": 938
       },
       {
-        "title": "脳漿炸裂ガール",
-        "artist": "弦月さん・渡会さん",
+        "title": "「嗚呼、素晴らしきニャン生」　緑仙　西園チグサ",
+        "artist": "",
+        "start": 1289
+      },
+      {
+        "title": "「脳漿炸裂ガール」　弦月藤士郎　渡会雲雀",
+        "artist": "",
         "start": 1642
       },
       {
-        "title": "聖槍爆裂ボーイ",
-        "artist": "緑仙さん",
-        "start": 1936
+        "title": "おげんと目を合わせるひば",
+        "artist": "",
+        "start": 1740
       },
       {
-        "title": "ホシアイ",
-        "artist": "渡会さん",
-        "start": 2260
+        "title": "「聖槍爆裂ボーイ」",
+        "artist": "",
+        "start": 1932
       },
       {
-        "title": "1925",
-        "artist": "西園さん",
-        "start": 2690
+        "title": "おげんと一緒に揺れようとして合わないひば",
+        "artist": "",
+        "start": 2097
       },
       {
-        "title": "ノンブレス・オブリージュ",
-        "artist": "弦月さん",
-        "start": 3161
+        "title": "「ホシアイ」",
+        "artist": "",
+        "start": 2259
       },
       {
-        "title": "リモコン with 企画,弦月藤士郎,渡会雲雀,西園チグサ,西弦緑渡",
-        "artist": "じーざすP, ワンダフル★オポチュニティ！",
-        "start": 3564
+        "title": "「1925 」",
+        "artist": "",
+        "start": 2689
       },
       {
-        "title": "しわ",
-        "artist": "渡会さん",
-        "start": 4500
+        "title": "テロップミスを目撃した緑仙とひば",
+        "artist": "",
+        "start": 2817
       },
       {
-        "title": "なりすましゲンガー",
-        "artist": "弦月さん・西園さん",
-        "start": 5272
+        "title": "テロップミスを消すスタッフさんを目撃し笑い合う緑仙とひば",
+        "artist": "",
+        "start": 2839
       },
       {
-        "title": "チュルリラ・チュルリラ・ダッダッダ！",
-        "artist": "西園さん",
-        "start": 5603
+        "title": "２人に説明する",
+        "artist": "",
+        "start": 2884
       },
       {
-        "title": "Good Morning, Polar Night",
-        "artist": "弦月さん",
-        "start": 5993
+        "title": "「ノンブレス・オブリージュ」",
+        "artist": "",
+        "start": 3159
       },
       {
-        "title": "Blessing with 企画,弦月藤士郎,渡会雲雀,西園チグサ,西弦緑渡",
-        "artist": "halyosy",
+        "title": "「リモコン」",
+        "artist": "",
+        "start": 3563
+      },
+      {
+        "title": "合わせるひば",
+        "artist": "",
+        "start": 4347
+      },
+      {
+        "title": "「しわ 」",
+        "artist": "",
+        "start": 4502
+      },
+      {
+        "title": "ちぐちゃんの可愛いミスを笑う緑仙とひば",
+        "artist": "",
+        "start": 5068
+      },
+      {
+        "title": "「なりすましゲンガー」　弦月藤士郎　西園チグサ",
+        "artist": "",
+        "start": 5271
+      },
+      {
+        "title": "一緒に揺れる緑仙とひば",
+        "artist": "",
+        "start": 5461
+      },
+      {
+        "title": "「チュルリラ・チュルリラ・ダッダッダ！」",
+        "artist": "",
+        "start": 5602
+      },
+      {
+        "title": "「Good Morning, Polar Night」",
+        "artist": "",
+        "start": 5992
+      },
+      {
+        "title": "「Blessing」",
+        "artist": "",
         "start": 6463
+      },
+      {
+        "title": "歌割りアイコンタクトするひばとおげん",
+        "artist": "",
+        "start": 6578
+      },
+      {
+        "title": "ハモるひばとおげん",
+        "artist": "",
+        "start": 6867
       }
     ]
   },
@@ -44563,234 +44940,254 @@
     "tags": [],
     "songs": [
       {
-        "title": "藍ヨリ青ク",
-        "artist": "緑仙",
+        "title": "緑仙　藍ヨリ青ク",
+        "artist": "",
         "start": 182
       },
       {
-        "title": "エンダー",
-        "artist": "緑仙",
-        "start": 442
+        "title": "緑仙　エンダー",
+        "artist": "",
+        "start": 444
       },
       {
-        "title": "Subtitle",
-        "artist": "Official髭男dism",
-        "start": 1451
+        "title": "緑仙　リフレインズ",
+        "artist": "",
+        "start": 676
       },
       {
-        "title": "犬かキャットかで死ぬまで喧嘩しよう!",
-        "artist": "Official髭男dism",
+        "title": "緑仙　魅惑の華",
+        "artist": "",
+        "start": 1016
+      },
+      {
+        "title": "緑仙　ミスティック",
+        "artist": "マインワールド",
+        "start": 1205
+      },
+      {
+        "title": "緑仙　サブタイトル",
+        "artist": "",
+        "start": 1452
+      },
+      {
+        "title": "緑仙　犬かキャットかで死ぬまで喧嘩しよう",
+        "artist": "",
         "start": 1771
       },
       {
-        "title": "異端なスター",
-        "artist": "Official髭男dism",
+        "title": "緑仙　異端なスター",
+        "artist": "",
         "start": 2010
       },
       {
-        "title": "ミックスナッツ",
-        "artist": "Official髭男dism",
+        "title": "緑仙　ミックスナッツ",
+        "artist": "",
         "start": 2312
       },
       {
-        "title": "「ひとりで生きられそう」って それってねぇ、褒めているの?",
-        "artist": "Juice=Juice",
+        "title": "緑仙　イジワルしないで抱きしめてよ",
+        "artist": "",
+        "start": 2546
+      },
+      {
+        "title": "緑仙　『ひとりで生きられそう』って、それってねぇ、誉めてるの？",
+        "artist": "",
         "start": 2558
       },
       {
-        "title": "イジワルしないで 抱きしめてよ",
-        "artist": "Juice=Juice",
-        "start": 2786
-      },
-      {
-        "title": "夢幻クライマックス",
-        "artist": "℃-ute",
+        "title": "緑仙　夢幻クライマックス",
+        "artist": "",
         "start": 3053
       },
       {
-        "title": "少女レイ",
-        "artist": "みきとP",
+        "title": "天ヶ瀬むゆちゃん登場",
+        "artist": "",
+        "start": 3300
+      },
+      {
+        "title": "天ヶ瀬　少女レイ",
+        "artist": "",
         "start": 3440
       },
       {
-        "title": "potatoになっていく",
-        "artist": "Neru",
+        "title": "緑仙　potatoになっていく",
+        "artist": "",
         "start": 3741
       },
       {
-        "title": "夜に駆ける",
-        "artist": "YOASOBI",
+        "title": "天ヶ瀬　夜にかける",
+        "artist": "",
         "start": 3945
       },
       {
-        "title": "幽霊東京",
-        "artist": "Ayase",
-        "start": 4223
+        "title": "緑仙　幽霊東京",
+        "artist": "",
+        "start": 4225
       },
       {
-        "title": "ダーリンダンス",
-        "artist": "かいりきベア",
+        "title": "天ヶ瀬　ダーリンダンス",
+        "artist": "",
         "start": 4445
       },
       {
-        "title": "旅の途中",
-        "artist": "清浦夏実",
+        "title": "緑仙　旅の途中",
+        "artist": "",
         "start": 5017
       },
       {
-        "title": "チュープリ",
-        "artist": "ZOC",
+        "title": "天ヶ瀬　チュープリ",
+        "artist": "",
         "start": 5675
       },
       {
-        "title": "グリズリーに襲われたら♡",
-        "artist": "神宿",
+        "title": "緑仙　グリスリーに襲われたら",
+        "artist": "",
         "start": 5955
       },
       {
-        "title": "赤いスイートピー",
-        "artist": "松田聖子",
+        "title": "天ヶ瀬　赤いスイートピー",
+        "artist": "",
         "start": 6242
       },
       {
-        "title": "DONBURA KONBURA SPEAKERS",
-        "artist": "Ranunculus",
+        "title": "天ヶ瀬　DONBURA KONBURA SPEAKERS",
+        "artist": "",
         "start": 6479
       },
       {
-        "title": "冒険でしょでしょ?",
-        "artist": "涼宮ハルヒ(平野綾)",
+        "title": "緑仙　冒険でしょでしょ？",
+        "artist": "",
         "start": 6879
       },
       {
-        "title": "風のレジェンズ",
-        "artist": "KYOKO",
+        "title": "緑仙　風のレジェンズ",
+        "artist": "",
         "start": 7151
       },
       {
-        "title": "青空のナミダ",
-        "artist": "高橋瞳",
+        "title": "緑仙　青空のナミダ",
+        "artist": "",
         "start": 7444
       },
       {
-        "title": "約束",
-        "artist": "MUCC",
+        "title": "緑仙　約束",
+        "artist": "",
         "start": 7758
       },
       {
-        "title": "ダンスホール Mrs. GREEN APPLE",
+        "title": "ドーラちゃん、レヴィンエリファちゃん登場",
+        "artist": "",
+        "start": 8017
+      },
+      {
+        "title": "レヴィン　ダンスホール",
         "artist": "",
         "start": 8388
       },
       {
-        "title": "エゴロック",
-        "artist": "すりぃ",
+        "title": "緑仙　エゴロック",
+        "artist": "",
         "start": 8604
       },
       {
-        "title": "禁断のパンセ",
-        "artist": "石塚早織",
+        "title": "レヴィン　禁断のパンセ",
+        "artist": "",
         "start": 8753
       },
       {
-        "title": "ときめきの導火線",
-        "artist": "今野友加里",
+        "title": "緑仙　ときめきの導火線",
+        "artist": "",
         "start": 8997
       },
       {
-        "title": "ヘミソフィア",
-        "artist": "坂本真綾",
+        "title": "ドーラ　ヘミソフィア",
+        "artist": "",
         "start": 9260
       },
       {
-        "title": "鯨",
-        "artist": "Buzy",
+        "title": "レヴィン　？",
+        "artist": "",
         "start": 9518
       },
       {
-        "title": "Here",
-        "artist": "JUNNA",
+        "title": "ドーラ　Here",
+        "artist": "",
         "start": 9846
       },
       {
         "title": "君＝花",
-        "artist": "pigstar",
+        "artist": "vio",
         "start": 10120
       },
       {
-        "title": "こんなに近くで...",
-        "artist": "Crystal Kay",
+        "title": "こんな近くで…",
+        "artist": "",
         "start": 10423
       },
       {
         "title": "心と体",
-        "artist": "植田真梨恵",
+        "artist": "",
         "start": 10678
       },
       {
         "title": "Overdose",
-        "artist": "なとり",
+        "artist": "kazu",
         "start": 10934
       },
       {
         "title": "祝福",
-        "artist": "YOASOBI",
+        "artist": "やなが みゆき",
         "start": 11274
       },
       {
-        "title": "A DECLARATION OF ×××",
-        "artist": "RAISE A SUILEN",
+        "title": "A  DECLATION OF ×××",
+        "artist": "",
         "start": 11534
       },
       {
         "title": "残酷な天使のテーゼ",
-        "artist": "高橋洋子",
+        "artist": "ryo",
         "start": 12048
       },
       {
         "title": "さぁ",
-        "artist": "SURFACE",
+        "artist": "松田トキ",
         "start": 12397
       },
       {
         "title": "残酷な天使のテーゼ",
-        "artist": "高橋洋子",
+        "artist": "ryo",
         "start": 12696
       },
       {
         "title": "YOU GET TO BURNING",
-        "artist": "松澤由美",
+        "artist": "リュウ",
         "start": 13190
       },
       {
         "title": "太陽がまた輝くとき",
-        "artist": "高橋ひろ",
+        "artist": "musao",
         "start": 13449
       },
       {
         "title": "FLYING IN THE SKY",
-        "artist": "鵜島仁文",
+        "artist": "PTaka",
         "start": 13774
       },
       {
         "title": "メリッサ",
-        "artist": "ポルノグラフィティ",
+        "artist": "まさき",
         "start": 14077
       },
       {
         "title": "City Hunter～愛よ消えないで～",
-        "artist": "小比類巻かほる",
+        "artist": "木村貴志",
         "start": 14567
       },
       {
-        "title": "BEYOND THE TIME (メビウスの宇宙を越えて)",
-        "artist": "TM NETWORK",
-        "start": 14887
-      },
-      {
-        "title": "君は僕に似ている",
-        "artist": "See-Saw",
-        "start": 15384
+        "title": "健屋花那　残響賛歌",
+        "artist": "",
+        "start": 20145
       }
     ]
   },
@@ -51964,12 +52361,12 @@
     "songs": [
       {
         "title": "明日は日曜日",
-        "artist": "Rain Drops",
+        "artist": "",
         "start": 165
       },
       {
         "title": "セルフィーDimension",
-        "artist": "Rain Drops",
+        "artist": "",
         "start": 435
       },
       {
@@ -51984,17 +52381,17 @@
       },
       {
         "title": "formula",
-        "artist": "ALPHA DRIVE ONE",
+        "artist": "Azarashi",
         "start": 1109
       },
       {
         "title": "シグナル",
-        "artist": "WANIMA",
+        "artist": "にすん。",
         "start": 1314
       },
       {
         "title": "魅惑の華",
-        "artist": "Rain Drops",
+        "artist": "",
         "start": 1673
       },
       {
@@ -52865,7 +53262,7 @@
     "songs": [
       {
         "title": "セルフィーDimension",
-        "artist": "Rain Drops",
+        "artist": "",
         "start": 1
       },
       {
@@ -52880,12 +53277,12 @@
       },
       {
         "title": "ソワレ",
-        "artist": "星街すいせい",
+        "artist": "なまず",
         "start": 93
       },
       {
         "title": "白と嘘",
-        "artist": "Rain Drops",
+        "artist": "",
         "start": 122
       },
       {
@@ -52900,12 +53297,12 @@
       },
       {
         "title": "ACUTE",
-        "artist": "黒うさP feat.実谷なな×that×リツカ",
+        "artist": "黒うさP",
         "start": 203
       },
       {
         "title": "シグナル",
-        "artist": "WANIMA",
+        "artist": "にすん。",
         "start": 227
       },
       {
@@ -52915,7 +53312,7 @@
       },
       {
         "title": "リフレインズ",
-        "artist": "Rain Drops",
+        "artist": "",
         "start": 292
       }
     ]
@@ -54519,7 +54916,7 @@
       },
       {
         "title": "Pretender",
-        "artist": "Official髭男dism",
+        "artist": "DolphinE",
         "start": 4076
       },
       {
@@ -54534,7 +54931,7 @@
       },
       {
         "title": "エヴァーグリーン",
-        "artist": "緑仙",
+        "artist": "平田義久, imie",
         "start": 5050
       },
       {
@@ -55667,7 +56064,7 @@
     "songs": [
       {
         "title": "Formula",
-        "artist": "ALPHA DRIVE ONE",
+        "artist": "Azarashi",
         "start": 0
       }
     ]
@@ -56407,7 +56804,7 @@
       },
       {
         "title": "formula",
-        "artist": "ALPHA DRIVE ONE",
+        "artist": "Azarashi",
         "start": 24
       },
       {
@@ -56417,7 +56814,7 @@
       },
       {
         "title": "ブギーマン",
-        "artist": "Rain Drops",
+        "artist": "U-Ray",
         "start": 58
       },
       {
@@ -56427,7 +56824,7 @@
       },
       {
         "title": "蜜ノ味（Re:ver）",
-        "artist": "Rain Drops",
+        "artist": "",
         "start": 88
       },
       {
@@ -56437,7 +56834,7 @@
       },
       {
         "title": "魅惑の華",
-        "artist": "Rain Drops",
+        "artist": "",
         "start": 106
       },
       {
@@ -56457,7 +56854,7 @@
       },
       {
         "title": "明日は日曜日",
-        "artist": "Rain Drops",
+        "artist": "",
         "start": 172
       },
       {
@@ -56487,7 +56884,7 @@
       },
       {
         "title": "リフレインズ",
-        "artist": "Rain Drops",
+        "artist": "",
         "start": 265
       },
       {
@@ -56654,74 +57051,79 @@
     "tags": [],
     "songs": [
       {
-        "title": "1　ブルーウォーター",
+        "title": "▶ブルーウォーター",
         "artist": "",
         "start": 1
       },
       {
-        "title": "2　冒険者たち",
+        "title": "▶冒険者たち",
         "artist": "",
-        "start": 85
+        "start": 88
       },
       {
-        "title": "3　ハートを磨くっきゃない",
+        "title": "▶ハートを磨くっきゃない",
         "artist": "",
-        "start": 126
+        "start": 124
       },
       {
-        "title": "4　HEAVEN",
+        "title": "▶HEAVEN",
         "artist": "",
-        "start": 158
+        "start": 157
       },
       {
-        "title": "5　プラチナ",
+        "title": "▶プラチナ",
         "artist": "",
-        "start": 192
+        "start": 191
       },
       {
-        "title": "6　ハートのつばさ",
+        "title": "▶ハートのつばさ",
         "artist": "",
         "start": 232
       },
       {
-        "title": "7　僕らのメッセージ",
+        "title": "▶僕らのメッセージ",
         "artist": "",
-        "start": 258
+        "start": 257
       },
       {
-        "title": "8　さらば碧き面影",
+        "title": "▶さらば碧き面影",
         "artist": "",
-        "start": 309
+        "start": 310
       },
       {
-        "title": "9　鯨",
+        "title": "▶鯨",
         "artist": "",
-        "start": 340
+        "start": 339
       },
       {
-        "title": "10　Aikoi",
+        "title": "▶Aikoi",
         "artist": "",
         "start": 373
       },
       {
-        "title": "11　味 楽る！ミミカ ナンバーワン",
+        "title": "▶味楽る！ミミカ ナンバーワン",
         "artist": "",
-        "start": 433
+        "start": 435
       },
       {
-        "title": "12　プリズム",
+        "title": "▶プリズム",
         "artist": "",
-        "start": 447
+        "start": 446
       },
       {
-        "title": "13　キッチンはマイステージ",
+        "title": "▶キッチンはマイステージ",
         "artist": "",
-        "start": 487
+        "start": 488
       },
       {
-        "title": "14　Zzz",
+        "title": "▶Zzz",
         "artist": "",
-        "start": 512
+        "start": 513
+      },
+      {
+        "title": "▶終わり",
+        "artist": "",
+        "start": 545
       }
     ]
   },
@@ -57407,9 +57809,144 @@
     "tags": [],
     "songs": [
       {
-        "title": "はこちら",
+        "title": "BIN",
+        "artist": "C",
+        "start": 31
+      },
+      {
+        "title": "ｕ",
+        "artist": "しゃー",
+        "start": 240
+      },
+      {
+        "title": "他人事の音がする",
+        "artist": "あめのむらくもP",
+        "start": 455
+      },
+      {
+        "title": "フラジール",
+        "artist": "椎名もた",
+        "start": 711
+      },
+      {
+        "title": "言って。",
+        "artist": "バロン",
+        "start": 980
+      },
+      {
+        "title": "キライ・キライ・ジガヒダイ",
+        "artist": "zambashon",
+        "start": 1224
+      },
+      {
+        "title": "Prayer  X",
+        "artist": "うにまろ",
+        "start": 1440
+      },
+      {
+        "title": "空中分解",
+        "artist": "Nanasi",
+        "start": 1638
+      },
+      {
+        "title": "福寿草",
+        "artist": "ぐにょ",
+        "start": 1700
+      },
+      {
+        "title": "トウキョウト・ロック・シティ",
+        "artist": "ライブP",
+        "start": 1975
+      },
+      {
+        "title": "ヤツメ穴",
+        "artist": "ころんば",
+        "start": 2317
+      },
+      {
+        "title": "月のワルツ",
+        "artist": "Ne-Ho",
+        "start": 2541
+      },
+      {
+        "title": "孤独の宗教",
+        "artist": "しゅどう",
+        "start": 2822
+      },
+      {
+        "title": "愛して愛して愛して",
+        "artist": "きくお",
+        "start": 3012
+      },
+      {
+        "title": "猛独が襲う",
+        "artist": "一二三",
+        "start": 3269
+      },
+      {
+        "title": "愛欲のプリズナー",
+        "artist": "ひとしずくP, やま△",
+        "start": 3520
+      },
+      {
+        "title": "逆光のフリューゲル",
         "artist": "",
-        "start": 0
+        "start": 3724
+      },
+      {
+        "title": "悪魔の踊り方",
+        "artist": "キタニタツヤ",
+        "start": 4034
+      },
+      {
+        "title": "マトリョシカ",
+        "artist": "ハチ",
+        "start": 4274
+      },
+      {
+        "title": "東京テディベア",
+        "artist": "Neru, おればななP",
+        "start": 4475
+      },
+      {
+        "title": "阿吽のビーツ",
+        "artist": "羽生まゐご",
+        "start": 4668
+      },
+      {
+        "title": "スイートマジック",
+        "artist": "じゃんきー",
+        "start": 4876
+      },
+      {
+        "title": "ベノム",
+        "artist": "かいりきベア",
+        "start": 5091
+      },
+      {
+        "title": "ジョジョ〜その血の記憶〜",
+        "artist": "",
+        "start": 5292
+      },
+      {
+        "title": "エバ",
+        "artist": "柊キライ",
+        "start": 5558
+      },
+      {
+        "title": "花に雨を、君に歌を",
+        "artist": "ユリイ・カノン",
+        "start": 5788
+      },
+      {
+        "title": "右肩の蝶",
+        "artist": "のりぴー",
+        "start": 6045
+      },
+      {
+        "title": "エヴァーグリーン",
+        "artist": "平田義久, imie",
+        "start": 6315
       }
     ]
   },
@@ -58805,12 +59342,12 @@
       },
       {
         "title": "蜜ノ味 【2020.05.26】",
-        "artist": "Rain Drops",
+        "artist": "",
         "start": 4062
       },
       {
         "title": "I LOVE… 【2020.03.09】",
-        "artist": "Official髭男dism",
+        "artist": "狸屋萬房",
         "start": 4245
       },
       {
@@ -59946,7 +60483,7 @@
       },
       {
         "title": "(",
-        "artist": "pageninetynine",
+        "artist": "全てを騙る時雨に。",
         "start": 1278
       },
       {
@@ -60717,7 +61254,7 @@
     "songs": [
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 859
       },
       {
@@ -60727,7 +61264,7 @@
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 1231
       },
       {
@@ -60737,12 +61274,12 @@
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 1790
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 2221
       },
       {
@@ -60752,7 +61289,7 @@
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 3232
       },
       {
@@ -60762,7 +61299,7 @@
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 3802
       },
       {
@@ -60772,7 +61309,7 @@
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 4294
       },
       {
@@ -60782,7 +61319,7 @@
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 5002
       },
       {
@@ -60792,7 +61329,7 @@
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 5289
       },
       {
@@ -60802,7 +61339,7 @@
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 5858
       },
       {
@@ -60812,7 +61349,7 @@
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 6713
       },
       {
@@ -60822,7 +61359,7 @@
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 7300
       },
       {
@@ -60832,7 +61369,7 @@
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 7873
       },
       {
@@ -66095,7 +66632,7 @@
     "songs": [
       {
         "title": "エヴァーグリーン",
-        "artist": "緑仙",
+        "artist": "平田義久, imie",
         "start": 0
       }
     ]
@@ -66700,17 +67237,27 @@
       {
         "title": "ファンサ",
         "artist": "雪剣士",
-        "start": 0
+        "start": 1
+      },
+      {
+        "title": "(",
+        "artist": "全てを騙る時雨に。",
+        "start": 13
       },
       {
         "title": "パンダヒーロー",
         "artist": "ハチ",
-        "start": 13
+        "start": 18
+      },
+      {
+        "title": "(",
+        "artist": "全てを騙る時雨に。",
+        "start": 48
       },
       {
         "title": "マトリョシカ",
         "artist": "ハチ",
-        "start": 48
+        "start": 52
       },
       {
         "title": "ヘドニストの幸福な食卓",
@@ -66720,32 +67267,52 @@
       {
         "title": "傘",
         "artist": "",
-        "start": 99
+        "start": 108
+      },
+      {
+        "title": "(",
+        "artist": "全てを騙る時雨に。",
+        "start": 137
       },
       {
         "title": "帝国少女",
         "artist": "R Sound Design",
-        "start": 128
+        "start": 145
+      },
+      {
+        "title": "(",
+        "artist": "全てを騙る時雨に。",
+        "start": 162
       },
       {
         "title": "エバ",
         "artist": "柊キライ",
-        "start": 161
+        "start": 176
+      },
+      {
+        "title": "(",
+        "artist": "全てを騙る時雨に。",
+        "start": 190
       },
       {
         "title": "ジャンキーナイトタウンオーケストラ",
         "artist": "すりぃ",
-        "start": 188
+        "start": 196
+      },
+      {
+        "title": "(",
+        "artist": "全てを騙る時雨に。",
+        "start": 217
       },
       {
         "title": "エヴァーグリーン",
-        "artist": "緑仙",
-        "start": 217
+        "artist": "平田義久, imie",
+        "start": 230
       },
       {
         "title": "イツライ",
         "artist": "",
-        "start": 268
+        "start": 274
       }
     ]
   },
@@ -69791,7 +70358,7 @@
       },
       {
         "title": "Pretender",
-        "artist": "Official髭男dism",
+        "artist": "DolphinE",
         "start": 1067
       },
       {
@@ -69921,7 +70488,7 @@
     "songs": [
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 103
       },
       {
@@ -69931,7 +70498,7 @@
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 253
       },
       {
@@ -69941,7 +70508,7 @@
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 301
       },
       {
@@ -69951,7 +70518,7 @@
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 545
       },
       {
@@ -69961,17 +70528,17 @@
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 994
       },
       {
         "title": "愛を伝えたいだとか",
-        "artist": "あいみょん",
+        "artist": "しゃべる帽子",
         "start": 1210
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 1469
       },
       {
@@ -69981,7 +70548,7 @@
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 1585
       },
       {
@@ -69991,7 +70558,7 @@
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 1960
       },
       {
@@ -70001,7 +70568,7 @@
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 2107
       },
       {
@@ -70011,7 +70578,7 @@
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 2289
       },
       {
@@ -70021,7 +70588,7 @@
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 2626
       },
       {
@@ -70031,7 +70598,7 @@
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 2900
       },
       {
@@ -70041,7 +70608,7 @@
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 3209
       },
       {
@@ -70051,7 +70618,7 @@
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 3339
       },
       {
@@ -70061,7 +70628,7 @@
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 3657
       },
       {
@@ -70071,7 +70638,7 @@
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 4012
       },
       {
@@ -70081,7 +70648,7 @@
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 4111
       },
       {
@@ -70091,7 +70658,7 @@
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 4675
       },
       {
@@ -70101,7 +70668,7 @@
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 4906
       },
       {
@@ -70111,7 +70678,7 @@
       },
       {
         "title": "〜",
-        "artist": "ptf boi",
+        "artist": "",
         "start": 5244
       },
       {
@@ -70863,7 +71430,7 @@
       },
       {
         "title": "マリーゴールド",
-        "artist": "あいみょん",
+        "artist": "ザ・ポリプテルス",
         "start": 2268
       },
       {
@@ -73525,9 +74092,29 @@
     "tags": [],
     "songs": [
       {
-        "title": "邦ロックリレー配信 ver.緑仙",
-        "artist": "",
-        "start": 0
+        "title": "キャンドルの灯を",
+        "artist": "9mm Parabellum Bullet",
+        "start": 416
+      },
+      {
+        "title": "The Revolutionary",
+        "artist": "9mm Parabellum Bullet",
+        "start": 580
+      },
+      {
+        "title": "陽炎",
+        "artist": "フジファブリック",
+        "start": 783
+      },
+      {
+        "title": "テレキャスター･ストライプ",
+        "artist": "ポルカドットスティングレイ",
+        "start": 1083
+      },
+      {
+        "title": "君と夏フェス",
+        "artist": "SHISHAMO",
+        "start": 1313
       }
     ]
   },
@@ -75448,7 +76035,7 @@
       },
       {
         "title": "サリシノハラ",
-        "artist": "りぶ",
+        "artist": "みきとP",
         "start": 468
       },
       {
@@ -76253,7 +76840,7 @@
       },
       {
         "title": "ただ君に晴れ",
-        "artist": "ヨルシカ",
+        "artist": "なき",
         "start": 826
       },
       {
@@ -80417,7 +81004,7 @@
       },
       {
         "title": "バレンタイン・キッス",
-        "artist": "国生 さゆり",
+        "artist": "織子",
         "start": 9526
       },
       {
@@ -81344,7 +81931,7 @@
       },
       {
         "title": "イージュー★ライダー with えま★おうがすと",
-        "artist": "accord355",
+        "artist": "奥田民生",
         "start": 16649
       }
     ]
@@ -81650,7 +82237,7 @@
       },
       {
         "title": "愛を伝えたいだとか",
-        "artist": "あいみょん",
+        "artist": "しゃべる帽子",
         "start": 2097
       },
       {
@@ -82055,7 +82642,7 @@
       },
       {
         "title": "長く短い祭",
-        "artist": "椎名林檎 & 浮雲",
+        "artist": "yuukiss",
         "start": 12307
       },
       {
@@ -82724,7 +83311,7 @@
       },
       {
         "title": "本能",
-        "artist": "椎名林檎",
+        "artist": "うどんゲルゲ",
         "start": 4974
       },
       {
